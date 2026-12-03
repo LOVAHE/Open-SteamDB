@@ -222,11 +222,160 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T14:08:14.416Z",
+      "change_number": 41780117,
+      "changes": [
+        {
+          "after": "3835",
+          "before": "3843",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/1"
+        },
+        {
+          "after": "5923",
+          "before": "6730",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/10"
+        },
+        {
+          "after": "4136",
+          "before": "1662",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/11"
+        },
+        {
+          "after": "1651",
+          "before": "1708",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/12"
+        },
+        {
+          "after": "7332",
+          "before": "9",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/13"
+        },
+        {
+          "after": "1742",
+          "before": "4252",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/14"
+        },
+        {
+          "after": "4182",
+          "before": "5547",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/15"
+        },
+        {
+          "after": "1719",
+          "before": "1697",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/16"
+        },
+        {
+          "after": "5363",
+          "before": "4115",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/17"
+        },
+        {
+          "after": "4345",
+          "before": "19",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/18"
+        },
+        {
+          "after": "4667",
+          "before": "7481",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/19"
+        },
+        {
+          "after": "1774",
+          "before": "3859",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/2"
+        },
+        {
+          "after": "1708",
+          "before": "3835",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/3"
+        },
+        {
+          "after": "9",
+          "before": "1663",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/4"
+        },
+        {
+          "after": "4252",
+          "before": "3839",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/5"
+        },
+        {
+          "after": "19",
+          "before": "1685",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/6"
+        },
+        {
+          "after": "3813",
+          "before": "1774",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/7"
+        },
+        {
+          "after": "4637",
+          "before": "353880",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/8"
+        },
+        {
+          "after": "4791",
+          "before": "3814",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/9"
+        },
+        {
+          "before": "https://trello.com/b/BSflEz6f/polygone-roadmap",
+          "op": "remove",
+          "path": "/appinfo/extended/homepage"
+        },
+        {
+          "after": {
+            "0": {
+              "addpath": "",
+              "os": "MacOS",
+              "oscompare": "=",
+              "root": "WinAppDataLocalLow",
+              "useinstead": "MacAppSupport"
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides"
+        },
+        {
+          "after": {
+            "path": "PyroSoft Productions/San Gangrena",
+            "pattern": "*.json",
+            "root": "WinAppDataLocalLow"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles/1"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41777500,
+      "change_number": 41780117,
       "data": {
         "appinfo": {
           "common": {
@@ -333,25 +482,25 @@
             "store_asset_mtime": "1795832084",
             "store_tags": {
               "0": "1659",
-              "1": "3843",
-              "2": "3859",
-              "3": "3835",
-              "4": "1663",
-              "5": "3839",
-              "6": "1685",
-              "7": "1774",
-              "8": "353880",
-              "9": "3814",
-              "10": "6730",
-              "11": "1662",
-              "12": "1708",
-              "13": "9",
-              "14": "4252",
-              "15": "5547",
-              "16": "1697",
-              "17": "4115",
-              "18": "19",
-              "19": "7481"
+              "1": "3835",
+              "2": "1774",
+              "3": "1708",
+              "4": "9",
+              "5": "4252",
+              "6": "19",
+              "7": "3813",
+              "8": "4637",
+              "9": "4791",
+              "10": "5923",
+              "11": "4136",
+              "12": "1651",
+              "13": "7332",
+              "14": "1742",
+              "15": "4182",
+              "16": "1719",
+              "17": "5363",
+              "18": "4345",
+              "19": "4667"
             },
             "supported_languages": {
               "english": {
@@ -366,17 +515,30 @@
           },
           "extended": {
             "developer": "MikeTheTech",
-            "homepage": "https://trello.com/b/BSflEz6f/polygone-roadmap",
             "publisher": "MikeTheTech"
           },
           "ufs": {
             "maxnumfiles": "1000",
             "quota": "1000000000",
+            "rootoverrides": {
+              "0": {
+                "addpath": "",
+                "os": "MacOS",
+                "oscompare": "=",
+                "root": "WinAppDataLocalLow",
+                "useinstead": "MacAppSupport"
+              }
+            },
             "savefiles": {
               "0": {
                 "path": "polygone/Saved",
                 "pattern": "*.sav",
                 "root": "WinAppDataLocal"
+              },
+              "1": {
+                "path": "PyroSoft Productions/San Gangrena",
+                "pattern": "*.json",
+                "root": "WinAppDataLocalLow"
               }
             }
           }
@@ -435,11 +597,11 @@
           }
         }
       },
-      "observed_at": "2026-12-03T09:08:25.251Z",
+      "observed_at": "2026-12-03T14:08:14.416Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T09:08:25.251Z"
+  "updated_at": "2026-12-03T14:08:14.416Z"
 }
