@@ -352,11 +352,72 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T20:08:13.731Z",
+      "change_number": 41801708,
+      "changes": [
+        {
+          "after": "1",
+          "before": "25",
+          "op": "replace",
+          "path": "/appinfo/common/genres/0"
+        },
+        {
+          "after": "25",
+          "before": "23",
+          "op": "replace",
+          "path": "/appinfo/common/genres/1"
+        },
+        {
+          "after": "23",
+          "before": "3",
+          "op": "replace",
+          "path": "/appinfo/common/genres/2"
+        },
+        {
+          "after": "3",
+          "op": "add",
+          "path": "/appinfo/common/genres/3"
+        },
+        {
+          "after": "27125552",
+          "before": "27118679",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796327356,
+          "before": 1796309112,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796327356,
+          "before": 1796309112,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6306431405165778768",
+          "before": "1163032781361906476",
+          "op": "replace",
+          "path": "/depots/depots/3018191/manifests/public"
+        },
+        {
+          "after": "1125480521383703470",
+          "before": "4454443706183611017",
+          "op": "replace",
+          "path": "/depots/depots/3018192/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41790420,
+      "change_number": 41801708,
       "data": {
         "appinfo": {
           "common": {
@@ -392,9 +453,10 @@
             "community_visible_stats": "1",
             "controller_support": "full",
             "genres": {
-              "0": "25",
-              "1": "23",
-              "2": "3"
+              "0": "1",
+              "1": "25",
+              "2": "23",
+              "3": "3"
             },
             "header_image": {
               "english": "1ac319d594578769695b858b5019df01dac21330/header.jpg",
@@ -601,9 +663,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27118679",
-              "timebuildupdated": 1796309112,
-              "timeupdated": 1796309112
+              "buildid": "27125552",
+              "timebuildupdated": 1796327356,
+              "timeupdated": 1796327356
             }
           },
           "depots": {
@@ -612,7 +674,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "1163032781361906476"
+                "public": "6306431405165778768"
               }
             },
             "3018192": {
@@ -620,17 +682,17 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "4454443706183611017"
+                "public": "1125480521383703470"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T15:53:24.785Z",
+      "observed_at": "2026-12-03T20:08:13.731Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T15:53:24.785Z"
+  "updated_at": "2026-12-03T20:08:13.731Z"
 }

@@ -318,11 +318,73 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T20:08:13.731Z",
+      "change_number": 41781130,
+      "changes": [
+        {
+          "after": {
+            "maxnumfiles": "10",
+            "quota": "10000000",
+            "rootoverrides": {
+              "0": {
+                "addpath": "unity3d/",
+                "os": "Linux",
+                "oscompare": "=",
+                "root": "WinAppDataLocalLow",
+                "useinstead": "LinuxXdgConfigHome"
+              }
+            },
+            "savefiles": {
+              "0": {
+                "path": "Ice to meet you company/Ice to meet you/save/{64BitSteamID}",
+                "pattern": "*.json",
+                "root": "WinAppDataLocalLow"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs"
+        },
+        {
+          "after": "27111184",
+          "before": "27088696",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796289338,
+          "before": 1796218245,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796289474,
+          "before": 1796218344,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "8101368766877172754",
+          "before": "1195690290576193762",
+          "op": "replace",
+          "path": "/depots/depots/5380921/manifests/public"
+        },
+        {
+          "after": "7050833504138887556",
+          "before": "1438189945135513021",
+          "op": "replace",
+          "path": "/depots/depots/5380922/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41748430,
+      "change_number": 41781130,
       "data": {
         "appinfo": {
           "common": {
@@ -485,14 +547,34 @@
           "extended": {
             "developer": "SGC-gamedev",
             "publisher": "SGC-gamedev"
+          },
+          "ufs": {
+            "maxnumfiles": "10",
+            "quota": "10000000",
+            "rootoverrides": {
+              "0": {
+                "addpath": "unity3d/",
+                "os": "Linux",
+                "oscompare": "=",
+                "root": "WinAppDataLocalLow",
+                "useinstead": "LinuxXdgConfigHome"
+              }
+            },
+            "savefiles": {
+              "0": {
+                "path": "Ice to meet you company/Ice to meet you/save/{64BitSteamID}",
+                "pattern": "*.json",
+                "root": "WinAppDataLocalLow"
+              }
+            }
           }
         },
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27088696",
-              "timebuildupdated": 1796218245,
-              "timeupdated": 1796218344
+              "buildid": "27111184",
+              "timebuildupdated": 1796289338,
+              "timeupdated": 1796289474
             }
           },
           "depots": {
@@ -510,7 +592,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "1195690290576193762"
+                "public": "8101368766877172754"
               }
             },
             "5380922": {
@@ -519,17 +601,17 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "1438189945135513021"
+                "public": "7050833504138887556"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T15:23:23.613Z",
+      "observed_at": "2026-12-03T20:08:13.731Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T15:23:23.613Z"
+  "updated_at": "2026-12-03T20:08:13.731Z"
 }

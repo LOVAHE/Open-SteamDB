@@ -1,8 +1,8 @@
 {
   "appid": 5380920,
   "source": "steam_pics",
-  "updated_at": "2026-12-02T15:23:23.613Z",
-  "change_number": 41748430,
+  "updated_at": "2026-12-03T20:08:13.731Z",
+  "change_number": 41781130,
   "data": {
     "common": {
       "associations": {
@@ -164,6 +164,26 @@
     },
     "config": {
       "installdir": "ICE TO MEET YOU"
+    },
+    "ufs": {
+      "maxnumfiles": "10",
+      "quota": "10000000",
+      "rootoverrides": {
+        "0": {
+          "addpath": "unity3d/",
+          "os": "Linux",
+          "oscompare": "=",
+          "root": "WinAppDataLocalLow",
+          "useinstead": "LinuxXdgConfigHome"
+        }
+      },
+      "savefiles": {
+        "0": {
+          "path": "Ice to meet you company/Ice to meet you/save/{64BitSteamID}",
+          "pattern": "*.json",
+          "root": "WinAppDataLocalLow"
+        }
+      }
     }
   }
 }
