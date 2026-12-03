@@ -297,11 +297,80 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T09:08:25.251Z",
+      "change_number": 41767697,
+      "changes": [
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/category/category_28"
+        },
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/category/category_57"
+        },
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/category/category_58"
+        },
+        {
+          "after": "full",
+          "op": "add",
+          "path": "/appinfo/common/controller_support"
+        },
+        {
+          "after": "macos64,macosapplesilicon",
+          "before": "",
+          "op": "replace",
+          "path": "/appinfo/common/osextended"
+        },
+        {
+          "after": "windows,macos",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "27102826",
+          "before": "26911973",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796258817,
+          "before": 1795581319,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796258964,
+          "before": 1795581388,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "4649516140048739941",
+          "before": "6421142782030102496",
+          "op": "replace",
+          "path": "/depots/depots/5048141/manifests/public"
+        },
+        {
+          "after": "930404835893086515",
+          "op": "add",
+          "path": "/depots/depots/5048142/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41730432,
+      "change_number": 41767697,
       "data": {
         "appinfo": {
           "common": {
@@ -319,6 +388,9 @@
               "category_2": "1",
               "category_22": "1",
               "category_23": "1",
+              "category_28": "1",
+              "category_57": "1",
+              "category_58": "1",
               "category_62": "1",
               "category_66": "1",
               "category_67": "1",
@@ -331,6 +403,7 @@
             "clienticon": "95c7d2af0706b69728286043405e4eeca962b925",
             "community_hub_visible": "1",
             "community_visible_stats": "1",
+            "controller_support": "full",
             "genres": {
               "0": "4",
               "1": "23",
@@ -427,8 +500,8 @@
               "schinese": "炼金奇妙物语"
             },
             "osarch": "",
-            "osextended": "",
-            "oslist": "windows",
+            "osextended": "macos64,macosapplesilicon",
+            "oslist": "windows,macos",
             "primary_genre": "2",
             "review_percentage": "91",
             "review_score": "8",
@@ -539,9 +612,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26911973",
-              "timebuildupdated": 1795581319,
-              "timeupdated": 1795581388
+              "buildid": "27102826",
+              "timebuildupdated": 1796258817,
+              "timeupdated": 1796258964
             }
           },
           "depots": {
@@ -550,23 +623,25 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "6421142782030102496"
+                "public": "4649516140048739941"
               }
             },
             "5048142": {
               "config": {
                 "oslist": "macos"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "930404835893086515"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T06:53:19.758Z",
+      "observed_at": "2026-12-03T09:08:25.251Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T06:53:19.758Z"
+  "updated_at": "2026-12-03T09:08:25.251Z"
 }

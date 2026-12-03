@@ -377,11 +377,80 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T09:08:25.251Z",
+      "change_number": 41778477,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27110290",
+            "description": "Experimental builds for testing upcoming updates & fixes. WARNING: May cause irreversible corruption to your saves!",
+            "timebuildupdated": 1796286621,
+            "timeupdated": 1796286624
+          },
+          "op": "add",
+          "path": "/depots/branches/beta"
+        },
+        {
+          "after": "27110290",
+          "before": "27086333",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796286621,
+          "before": 1796211769,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796288536,
+          "before": 1796212923,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6887491864908271822",
+          "op": "add",
+          "path": "/depots/depots/4729051/manifests/beta"
+        },
+        {
+          "after": "6887491864908271822",
+          "before": "2844679610279812735",
+          "op": "replace",
+          "path": "/depots/depots/4729051/manifests/public"
+        },
+        {
+          "after": "8463511078536256006",
+          "op": "add",
+          "path": "/depots/depots/4729052/manifests/beta"
+        },
+        {
+          "after": "8463511078536256006",
+          "before": "2140941781465964747",
+          "op": "replace",
+          "path": "/depots/depots/4729052/manifests/public"
+        },
+        {
+          "after": "8378919627268671721",
+          "op": "add",
+          "path": "/depots/depots/4729053/manifests/beta"
+        },
+        {
+          "after": "8378919627268671721",
+          "before": "348131581269014702",
+          "op": "replace",
+          "path": "/depots/depots/4729053/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41741166,
+      "change_number": 41778477,
       "data": {
         "appinfo": {
           "common": {
@@ -595,10 +664,16 @@
         },
         "depots": {
           "branches": {
+            "beta": {
+              "buildid": "27110290",
+              "description": "Experimental builds for testing upcoming updates & fixes. WARNING: May cause irreversible corruption to your saves!",
+              "timebuildupdated": 1796286621,
+              "timeupdated": 1796286624
+            },
             "public": {
-              "buildid": "27086333",
-              "timebuildupdated": 1796211769,
-              "timeupdated": 1796212923
+              "buildid": "27110290",
+              "timebuildupdated": 1796286621,
+              "timeupdated": 1796288536
             }
           },
           "depots": {
@@ -607,7 +682,8 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "2844679610279812735"
+                "beta": "6887491864908271822",
+                "public": "6887491864908271822"
               }
             },
             "4729052": {
@@ -615,7 +691,8 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "2140941781465964747"
+                "beta": "8463511078536256006",
+                "public": "8463511078536256006"
               }
             },
             "4729053": {
@@ -623,17 +700,18 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "348131581269014702"
+                "beta": "8378919627268671721",
+                "public": "8378919627268671721"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T12:38:21.090Z",
+      "observed_at": "2026-12-03T09:08:25.251Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T12:38:21.090Z"
+  "updated_at": "2026-12-03T09:08:25.251Z"
 }

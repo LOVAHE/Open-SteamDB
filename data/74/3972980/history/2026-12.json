@@ -484,11 +484,82 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T09:08:25.251Z",
+      "change_number": 41777687,
+      "changes": [
+        {
+          "before": {
+            "buildid": "27089248",
+            "description": "The next version, before default",
+            "timebuildupdated": 1796219655,
+            "timeupdated": 1796219731
+          },
+          "op": "remove",
+          "path": "/depots/branches/next_version_tester"
+        },
+        {
+          "after": "27081425",
+          "before": "26967583",
+          "op": "replace",
+          "path": "/depots/branches/prev_stableish/buildid"
+        },
+        {
+          "after": 1796197255,
+          "before": 1795766535,
+          "op": "replace",
+          "path": "/depots/branches/prev_stableish/timebuildupdated"
+        },
+        {
+          "after": 1796197320,
+          "before": 1795766556,
+          "op": "replace",
+          "path": "/depots/branches/prev_stableish/timeupdated"
+        },
+        {
+          "after": "27110335",
+          "before": "27081425",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796286772,
+          "before": 1796197255,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796286845,
+          "before": 1796197320,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "before": "986812140908018346",
+          "op": "remove",
+          "path": "/depots/depots/3972981/manifests/next_version_tester"
+        },
+        {
+          "after": "1380124094982946608",
+          "before": "6704139624721765447",
+          "op": "replace",
+          "path": "/depots/depots/3972981/manifests/prev_stableish"
+        },
+        {
+          "after": "3152605045248887490",
+          "before": "1380124094982946608",
+          "op": "replace",
+          "path": "/depots/depots/3972981/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41745188,
+      "change_number": 41777687,
       "data": {
         "appinfo": {
           "common": {
@@ -749,40 +820,33 @@
         },
         "depots": {
           "branches": {
-            "next_version_tester": {
-              "buildid": "27089248",
-              "description": "The next version, before default",
-              "timebuildupdated": 1796219655,
-              "timeupdated": 1796219731
-            },
             "prev_stableish": {
-              "buildid": "26967583",
-              "description": "The previous most stable version.",
-              "timebuildupdated": 1795766535,
-              "timeupdated": 1795766556
-            },
-            "public": {
               "buildid": "27081425",
+              "description": "The previous most stable version.",
               "timebuildupdated": 1796197255,
               "timeupdated": 1796197320
+            },
+            "public": {
+              "buildid": "27110335",
+              "timebuildupdated": 1796286772,
+              "timeupdated": 1796286845
             }
           },
           "depots": {
             "3972981": {
               "manifests": {
-                "next_version_tester": "986812140908018346",
-                "prev_stableish": "6704139624721765447",
-                "public": "1380124094982946608"
+                "prev_stableish": "1380124094982946608",
+                "public": "3152605045248887490"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T14:08:31.745Z",
+      "observed_at": "2026-12-03T09:08:25.251Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T14:08:31.745Z"
+  "updated_at": "2026-12-03T09:08:25.251Z"
 }
