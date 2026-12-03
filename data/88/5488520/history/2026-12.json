@@ -239,11 +239,83 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T21:53:40.369Z",
+      "change_number": 41772817,
+      "changes": [
+        {
+          "after": "windows,macos,linux",
+          "before": "windows,linux",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": {
+            "os": "MacOS",
+            "oscompare": "=",
+            "pathtransforms": {
+              "0": {
+                "find": "Godot/app_userdata/Flume",
+                "replace": "Godot/app_userdata/Flume"
+              }
+            },
+            "root": "WinAppDataRoaming",
+            "useinstead": "MacAppSupport"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides/1"
+        },
+        {
+          "after": "27107202",
+          "before": "27051218",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796274699,
+          "before": 1796101943,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796274750,
+          "before": 1796102130,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "1791084096159595734",
+          "before": "7542472699549996074",
+          "op": "replace",
+          "path": "/depots/depots/5488521/manifests/public"
+        },
+        {
+          "after": "2750583112876212017",
+          "before": "3590922498771380483",
+          "op": "replace",
+          "path": "/depots/depots/5488522/manifests/public"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "macos"
+            },
+            "manifests": {
+              "public": "2991259539116705263"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/5488523"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41684014,
+      "change_number": 41772817,
       "data": {
         "appinfo": {
           "common": {
@@ -353,7 +425,7 @@
             "name": "Flume",
             "osarch": "64",
             "osextended": "",
-            "oslist": "windows,linux",
+            "oslist": "windows,macos,linux",
             "primary_genre": "2",
             "small_capsule": {
               "english": "4d386a323796204a961c59790f82baacde84a149/capsule_231x87.jpg"
@@ -428,6 +500,18 @@
                 },
                 "root": "WinAppDataRoaming",
                 "useinstead": "LinuxXdgDataHome"
+              },
+              "1": {
+                "os": "MacOS",
+                "oscompare": "=",
+                "pathtransforms": {
+                  "0": {
+                    "find": "Godot/app_userdata/Flume",
+                    "replace": "Godot/app_userdata/Flume"
+                  }
+                },
+                "root": "WinAppDataRoaming",
+                "useinstead": "MacAppSupport"
               }
             },
             "savefiles": {
@@ -442,9 +526,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27051218",
-              "timebuildupdated": 1796101943,
-              "timeupdated": 1796102130
+              "buildid": "27107202",
+              "timebuildupdated": 1796274699,
+              "timeupdated": 1796274750
             }
           },
           "depots": {
@@ -454,7 +538,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "7542472699549996074"
+                "public": "1791084096159595734"
               }
             },
             "5488522": {
@@ -463,17 +547,25 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "3590922498771380483"
+                "public": "2750583112876212017"
+              }
+            },
+            "5488523": {
+              "config": {
+                "oslist": "macos"
+              },
+              "manifests": {
+                "public": "2991259539116705263"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-01T18:12:30.322Z",
+      "observed_at": "2026-12-03T21:53:40.369Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-01T18:12:30.322Z"
+  "updated_at": "2026-12-03T21:53:40.369Z"
 }

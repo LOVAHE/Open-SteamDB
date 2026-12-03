@@ -299,11 +299,102 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T21:53:40.369Z",
+      "change_number": 41804874,
+      "changes": [
+        {
+          "after": "1796064704",
+          "before": "1796025600",
+          "op": "replace",
+          "path": "/appinfo/common/steam_release_date"
+        },
+        {
+          "after": {
+            "0": {
+              "addpath": "",
+              "os": "MacOS",
+              "oscompare": "=",
+              "root": "WinAppDataRoaming",
+              "useinstead": "MacAppSupport"
+            },
+            "1": {
+              "os": "Linux",
+              "oscompare": "=",
+              "pathtransforms": {
+                "0": {
+                  "find": "Godot/app_userdata/Fortnight Before Christmas",
+                  "replace": "godot/app_userdata/Fortnight Before Christmas"
+                }
+              },
+              "root": "WinAppDataRoaming",
+              "useinstead": "LinuxXdgDataHome"
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides"
+        },
+        {
+          "after": "27126543",
+          "before": "27041657",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796330340,
+          "before": 1796070345,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796331922,
+          "before": 1796070445,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": {
+            "osarch": "64",
+            "oslist": "windows"
+          },
+          "op": "add",
+          "path": "/depots/depots/5557981/config"
+        },
+        {
+          "after": {
+            "config": {
+              "osarch": "64",
+              "oslist": "macos"
+            },
+            "manifests": {
+              "public": "4593972691455612093"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/5557982"
+        },
+        {
+          "after": {
+            "config": {
+              "osarch": "64",
+              "oslist": "linux"
+            },
+            "manifests": {
+              "public": "2777605578028047764"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/5557983"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41669833,
+      "change_number": 41804874,
       "data": {
         "appinfo": {
           "common": {
@@ -432,7 +523,7 @@
             "small_capsule": {
               "english": "7a5b8b96dc837b50603fceebf9907378c7942d38/capsule_231x87.jpg"
             },
-            "steam_release_date": "1796025600",
+            "steam_release_date": "1796064704",
             "store_asset_mtime": "1794573317",
             "store_tags": {
               "0": "9",
@@ -563,6 +654,27 @@
           "ufs": {
             "maxnumfiles": "20",
             "quota": "10000000",
+            "rootoverrides": {
+              "0": {
+                "addpath": "",
+                "os": "MacOS",
+                "oscompare": "=",
+                "root": "WinAppDataRoaming",
+                "useinstead": "MacAppSupport"
+              },
+              "1": {
+                "os": "Linux",
+                "oscompare": "=",
+                "pathtransforms": {
+                  "0": {
+                    "find": "Godot/app_userdata/Fortnight Before Christmas",
+                    "replace": "godot/app_userdata/Fortnight Before Christmas"
+                  }
+                },
+                "root": "WinAppDataRoaming",
+                "useinstead": "LinuxXdgDataHome"
+              }
+            },
             "savefiles": {
               "0": {
                 "path": "Godot/app_userdata/Fortnight Before Christmas",
@@ -575,25 +687,47 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27041657",
-              "timebuildupdated": 1796070345,
-              "timeupdated": 1796070445
+              "buildid": "27126543",
+              "timebuildupdated": 1796330340,
+              "timeupdated": 1796331922
             }
           },
           "depots": {
             "5557981": {
+              "config": {
+                "osarch": "64",
+                "oslist": "windows"
+              },
               "manifests": {
                 "public": "5228881205391756411"
+              }
+            },
+            "5557982": {
+              "config": {
+                "osarch": "64",
+                "oslist": "macos"
+              },
+              "manifests": {
+                "public": "4593972691455612093"
+              }
+            },
+            "5557983": {
+              "config": {
+                "osarch": "64",
+                "oslist": "linux"
+              },
+              "manifests": {
+                "public": "2777605578028047764"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T21:38:25.118Z",
+      "observed_at": "2026-12-03T21:53:40.369Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T21:38:25.118Z"
+  "updated_at": "2026-12-03T21:53:40.369Z"
 }

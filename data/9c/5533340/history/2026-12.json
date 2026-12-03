@@ -225,11 +225,65 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T21:53:40.369Z",
+      "change_number": 41801867,
+      "changes": [
+        {
+          "after": "100",
+          "op": "add",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "7",
+          "op": "add",
+          "path": "/appinfo/common/review_score"
+        },
+        {
+          "after": "1794516282",
+          "before": "1796025600",
+          "op": "replace",
+          "path": "/appinfo/common/steam_release_date"
+        },
+        {
+          "after": "27125660",
+          "before": "26999011",
+          "op": "replace",
+          "path": "/depots/branches/beta/buildid"
+        },
+        {
+          "after": 1796327653,
+          "before": 1795893336,
+          "op": "replace",
+          "path": "/depots/branches/beta/timebuildupdated"
+        },
+        {
+          "after": 1796327653,
+          "before": 1795893336,
+          "op": "replace",
+          "path": "/depots/branches/beta/timeupdated"
+        },
+        {
+          "after": "744758488529193444",
+          "before": "5609736450977817475",
+          "op": "replace",
+          "path": "/depots/depots/5533341/manifests/beta"
+        },
+        {
+          "after": "1827868716123671214",
+          "before": "5748221355147816635",
+          "op": "replace",
+          "path": "/depots/depots/5533342/manifests/beta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41719685,
+      "change_number": 41801867,
       "data": {
         "appinfo": {
           "common": {
@@ -327,10 +381,12 @@
             "oslist": "windows,linux",
             "parent": "5364560",
             "primary_genre": "23",
+            "review_percentage": "100",
+            "review_score": "7",
             "small_capsule": {
               "english": "29bb81dee878629b079472318901ed5586567d7b/capsule_231x87.jpg"
             },
-            "steam_release_date": "1796025600",
+            "steam_release_date": "1794516282",
             "store_asset_mtime": "1793746197",
             "supported_languages": {
               "english": {
@@ -355,10 +411,10 @@
         "depots": {
           "branches": {
             "beta": {
-              "buildid": "26999011",
+              "buildid": "27125660",
               "description": "Beta branch",
-              "timebuildupdated": 1795893336,
-              "timeupdated": 1795893336
+              "timebuildupdated": 1796327653,
+              "timeupdated": 1796327653
             },
             "public": {
               "buildid": "26999011",
@@ -373,7 +429,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "beta": "5609736450977817475",
+                "beta": "744758488529193444",
                 "public": "5609736450977817475"
               }
             },
@@ -383,18 +439,18 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "beta": "5748221355147816635",
+                "beta": "1827868716123671214",
                 "public": "5748221355147816635"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T13:38:23.203Z",
+      "observed_at": "2026-12-03T21:53:40.369Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T13:38:23.203Z"
+  "updated_at": "2026-12-03T21:53:40.369Z"
 }

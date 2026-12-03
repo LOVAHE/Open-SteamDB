@@ -1,8 +1,8 @@
 {
   "appid": 5557980,
   "source": "steam_pics",
-  "updated_at": "2026-12-02T21:38:25.118Z",
-  "change_number": 41669833,
+  "updated_at": "2026-12-03T21:53:40.369Z",
+  "change_number": 41804874,
   "data": {
     "common": {
       "associations": {
@@ -130,7 +130,7 @@
       "small_capsule": {
         "english": "7a5b8b96dc837b50603fceebf9907378c7942d38/capsule_231x87.jpg"
       },
-      "steam_release_date": "1796025600",
+      "steam_release_date": "1796064704",
       "store_asset_mtime": "1794573317",
       "store_tags": {
         "0": "9",
@@ -261,6 +261,27 @@
     "ufs": {
       "maxnumfiles": "20",
       "quota": "10000000",
+      "rootoverrides": {
+        "0": {
+          "addpath": "",
+          "os": "MacOS",
+          "oscompare": "=",
+          "root": "WinAppDataRoaming",
+          "useinstead": "MacAppSupport"
+        },
+        "1": {
+          "os": "Linux",
+          "oscompare": "=",
+          "pathtransforms": {
+            "0": {
+              "find": "Godot/app_userdata/Fortnight Before Christmas",
+              "replace": "godot/app_userdata/Fortnight Before Christmas"
+            }
+          },
+          "root": "WinAppDataRoaming",
+          "useinstead": "LinuxXdgDataHome"
+        }
+      },
       "savefiles": {
         "0": {
           "path": "Godot/app_userdata/Fortnight Before Christmas",
