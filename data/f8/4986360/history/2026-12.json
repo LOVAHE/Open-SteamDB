@@ -239,11 +239,59 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T17:08:20.273Z",
+      "change_number": 41786251,
+      "changes": [
+        {
+          "before": {
+            "subtitles": "true",
+            "supported": "true"
+          },
+          "op": "remove",
+          "path": "/appinfo/common/supported_languages/brazilian"
+        },
+        {
+          "after": {
+            "subtitles": "true",
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/portuguese"
+        },
+        {
+          "after": "27115837",
+          "before": "27087987",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796302168,
+          "before": 1796216458,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796302340,
+          "before": 1796216500,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "250640177752334391",
+          "before": "7540282462946957614",
+          "op": "replace",
+          "path": "/depots/depots/4986361/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41743678,
+      "change_number": 41786251,
       "data": {
         "appinfo": {
           "common": {
@@ -359,10 +407,6 @@
               "14": "4182"
             },
             "supported_languages": {
-              "brazilian": {
-                "subtitles": "true",
-                "supported": "true"
-              },
               "english": {
                 "full_audio": "true",
                 "subtitles": "true",
@@ -377,6 +421,10 @@
                 "supported": "true"
               },
               "polish": {
+                "subtitles": "true",
+                "supported": "true"
+              },
+              "portuguese": {
                 "subtitles": "true",
                 "supported": "true"
               },
@@ -410,9 +458,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27087987",
-              "timebuildupdated": 1796216458,
-              "timeupdated": 1796216500
+              "buildid": "27115837",
+              "timebuildupdated": 1796302168,
+              "timeupdated": 1796302340
             }
           },
           "depots": {
@@ -422,17 +470,17 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "7540282462946957614"
+                "public": "250640177752334391"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T13:53:26.275Z",
+      "observed_at": "2026-12-03T17:08:20.273Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T13:53:26.275Z"
+  "updated_at": "2026-12-03T17:08:20.273Z"
 }

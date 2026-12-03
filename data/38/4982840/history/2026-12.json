@@ -265,11 +265,54 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T17:08:20.273Z",
+      "change_number": 41792279,
+      "changes": [
+        {
+          "after": {
+            "0": {
+              "path": "TidyWizardPackage/Saved/SaveGames",
+              "pattern": "TidyWizardSave.sav",
+              "root": "WinAppDataLocal"
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles"
+        },
+        {
+          "after": "27119686",
+          "before": "27090127",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796311754,
+          "before": 1796221966,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796312043,
+          "before": 1796224658,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "941768394185474133",
+          "before": "1141441928887920900",
+          "op": "replace",
+          "path": "/depots/depots/4982841/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41778332,
+      "change_number": 41792279,
       "data": {
         "appinfo": {
           "common": {
@@ -455,15 +498,22 @@
           },
           "ufs": {
             "maxnumfiles": "100",
-            "quota": "10000000"
+            "quota": "10000000",
+            "savefiles": {
+              "0": {
+                "path": "TidyWizardPackage/Saved/SaveGames",
+                "pattern": "TidyWizardSave.sav",
+                "root": "WinAppDataLocal"
+              }
+            }
           }
         },
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27090127",
-              "timebuildupdated": 1796221966,
-              "timeupdated": 1796224658
+              "buildid": "27119686",
+              "timebuildupdated": 1796311754,
+              "timeupdated": 1796312043
             }
           },
           "depots": {
@@ -501,17 +551,17 @@
             },
             "4982841": {
               "manifests": {
-                "public": "1141441928887920900"
+                "public": "941768394185474133"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T13:23:24.780Z",
+      "observed_at": "2026-12-03T17:08:20.273Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T13:23:24.780Z"
+  "updated_at": "2026-12-03T17:08:20.273Z"
 }
