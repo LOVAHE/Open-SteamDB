@@ -206,11 +206,34 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T18:12:29.379Z",
+      "change_number": 41779421,
+      "changes": [
+        {
+          "before": {
+            "buildid": "27001709",
+            "description": "Internal testing on GFN",
+            "timebuildupdated": 1795906043,
+            "timeupdated": 1796166002
+          },
+          "op": "remove",
+          "path": "/depots/branches/gfntest"
+        },
+        {
+          "before": "7264112659077092719",
+          "op": "remove",
+          "path": "/depots/depots/5116851/manifests/gfntest"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41719374,
+      "change_number": 41779421,
       "data": {
         "appinfo": {
           "common": {
@@ -372,12 +395,6 @@
         },
         "depots": {
           "branches": {
-            "gfntest": {
-              "buildid": "27001709",
-              "description": "Internal testing on GFN",
-              "timebuildupdated": 1795906043,
-              "timeupdated": 1796166002
-            },
             "public": {
               "buildid": "26588578",
               "timebuildupdated": 1794392192,
@@ -387,18 +404,17 @@
           "depots": {
             "5116851": {
               "manifests": {
-                "gfntest": "7264112659077092719",
                 "public": "8364449753687655289"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-01T23:08:21.761Z",
+      "observed_at": "2026-12-03T18:12:29.379Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-01T23:08:21.761Z"
+  "updated_at": "2026-12-03T18:12:29.379Z"
 }
