@@ -326,11 +326,60 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T22:08:32.361Z",
+      "change_number": 41796525,
+      "changes": [
+        {
+          "after": "windows,linux",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/workshop_visible"
+        },
+        {
+          "after": "27122495",
+          "before": "27095543",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796318597,
+          "before": 1796236239,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796318736,
+          "before": 1796236512,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "606683310029645304",
+          "before": "3045176105277519917",
+          "op": "replace",
+          "path": "/depots/depots/5583781/manifests/public"
+        },
+        {
+          "after": "3052643059643594546",
+          "before": "5143793924335585669",
+          "op": "replace",
+          "path": "/depots/depots/5583782/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41755733,
+      "change_number": 41796525,
       "data": {
         "appinfo": {
           "common": {
@@ -438,7 +487,7 @@
             "name": "Times and Ages",
             "osarch": "64",
             "osextended": "",
-            "oslist": "windows",
+            "oslist": "windows,linux",
             "primary_genre": "2",
             "small_capsule": {
               "english": "6dd3db420961aa69fd08106c0ff7ff1c384666e3/capsule_231x87.jpg"
@@ -475,7 +524,8 @@
                 "supported": "true"
               }
             },
-            "type": "Game"
+            "type": "Game",
+            "workshop_visible": "1"
           },
           "config": {
             "installdir": "Times and Ages"
@@ -504,9 +554,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27095543",
-              "timebuildupdated": 1796236239,
-              "timeupdated": 1796236512
+              "buildid": "27122495",
+              "timebuildupdated": 1796318597,
+              "timeupdated": 1796318736
             }
           },
           "depots": {
@@ -515,7 +565,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "3045176105277519917"
+                "public": "606683310029645304"
               }
             },
             "5583782": {
@@ -523,17 +573,17 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "5143793924335585669"
+                "public": "3052643059643594546"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T18:38:25.874Z",
+      "observed_at": "2026-12-03T22:08:32.361Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T18:38:25.874Z"
+  "updated_at": "2026-12-03T22:08:32.361Z"
 }
