@@ -329,11 +329,53 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T16:38:21.128Z",
+      "change_number": 41794269,
+      "changes": [
+        {
+          "after": "22",
+          "op": "add",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "4",
+          "op": "add",
+          "path": "/appinfo/common/review_score"
+        },
+        {
+          "after": "27120172",
+          "before": "27111706",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796312914,
+          "before": 1796290803,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796313673,
+          "before": 1796291120,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6464227544663023161",
+          "before": "8082764411092047449",
+          "op": "replace",
+          "path": "/depots/depots/4855891/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41782819,
+      "change_number": 41794269,
       "data": {
         "appinfo": {
           "common": {
@@ -490,6 +532,8 @@
             "osextended": "",
             "oslist": "windows",
             "primary_genre": "2",
+            "review_percentage": "22",
+            "review_score": "4",
             "small_capsule": {
               "brazilian": "4a9a95addda39ad18a1e600db3cab86e7a0b6bf1/capsule_231x87_brazilian.jpg",
               "english": "af3e417072ce1c783d158560772d070d6a63dca7/capsule_231x87.jpg",
@@ -632,9 +676,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27111706",
-              "timebuildupdated": 1796290803,
-              "timeupdated": 1796291120
+              "buildid": "27120172",
+              "timebuildupdated": 1796312914,
+              "timeupdated": 1796313673
             }
           },
           "depots": {
@@ -643,17 +687,17 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "8082764411092047449"
+                "public": "6464227544663023161"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T13:23:24.780Z",
+      "observed_at": "2026-12-03T16:38:21.128Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T13:23:24.780Z"
+  "updated_at": "2026-12-03T16:38:21.128Z"
 }
