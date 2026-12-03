@@ -235,11 +235,67 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T08:53:26.183Z",
+      "change_number": 41777206,
+      "changes": [
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/languages/brazilian"
+        },
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/languages/german"
+        },
+        {
+          "after": {
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/brazilian"
+        },
+        {
+          "after": {
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/german"
+        },
+        {
+          "after": "27108788",
+          "before": "27077536",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796281056,
+          "before": 1796181364,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796285129,
+          "before": 1796183690,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "5442637335571856526",
+          "before": "2339402028315290502",
+          "op": "replace",
+          "path": "/depots/depots/5036971/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41727372,
+      "change_number": 41777206,
       "data": {
         "appinfo": {
           "common": {
@@ -278,7 +334,9 @@
             },
             "icon": "da343ac58b16cb8ec18a3e2f1d9106ae8f1a3c39",
             "languages": {
+              "brazilian": "1",
               "english": "1",
+              "german": "1",
               "latam": "1",
               "spanish": "1"
             },
@@ -371,7 +429,13 @@
               "19": "4695"
             },
             "supported_languages": {
+              "brazilian": {
+                "supported": "true"
+              },
               "english": {
+                "supported": "true"
+              },
+              "german": {
                 "supported": "true"
               },
               "latam": {
@@ -422,25 +486,25 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27077536",
-              "timebuildupdated": 1796181364,
-              "timeupdated": 1796183690
+              "buildid": "27108788",
+              "timebuildupdated": 1796281056,
+              "timeupdated": 1796285129
             }
           },
           "depots": {
             "5036971": {
               "manifests": {
-                "public": "2339402028315290502"
+                "public": "5442637335571856526"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T06:53:19.758Z",
+      "observed_at": "2026-12-03T08:53:26.183Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T06:53:19.758Z"
+  "updated_at": "2026-12-03T08:53:26.183Z"
 }
