@@ -261,11 +261,61 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T13:23:24.780Z",
+      "change_number": 41784964,
+      "changes": [
+        {
+          "after": "windows,macos",
+          "before": "windows,macos,linux",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "27115050",
+          "before": "27088802",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796300054,
+          "before": 1796218515,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796300074,
+          "before": 1796218726,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "windows",
+          "before": "windows,linux",
+          "op": "replace",
+          "path": "/depots/depots/2371451/config/oslist"
+        },
+        {
+          "after": "3147689318029302516",
+          "before": "4293488625843690359",
+          "op": "replace",
+          "path": "/depots/depots/2371451/manifests/public"
+        },
+        {
+          "after": "3438637241338217721",
+          "before": "329936990251850618",
+          "op": "replace",
+          "path": "/depots/depots/2371452/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41749183,
+      "change_number": 41784964,
       "data": {
         "appinfo": {
           "common": {
@@ -361,7 +411,7 @@
             "name": "Ocean Explorer",
             "osarch": "64",
             "osextended": "macos64,macosapplesilicon",
-            "oslist": "windows,macos,linux",
+            "oslist": "windows,macos",
             "primary_genre": "25",
             "small_capsule": {
               "english": "9c144e0124f07bcf2650637ba64a6bddd2461b64/capsule_231x87.jpg"
@@ -436,18 +486,18 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27088802",
-              "timebuildupdated": 1796218515,
-              "timeupdated": 1796218726
+              "buildid": "27115050",
+              "timebuildupdated": 1796300054,
+              "timeupdated": 1796300074
             }
           },
           "depots": {
             "2371451": {
               "config": {
-                "oslist": "windows,linux"
+                "oslist": "windows"
               },
               "manifests": {
-                "public": "4293488625843690359"
+                "public": "3147689318029302516"
               }
             },
             "2371452": {
@@ -455,17 +505,17 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "329936990251850618"
+                "public": "3438637241338217721"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T15:53:51.104Z",
+      "observed_at": "2026-12-03T13:23:24.780Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T15:53:51.104Z"
+  "updated_at": "2026-12-03T13:23:24.780Z"
 }
