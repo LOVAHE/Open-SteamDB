@@ -205,11 +205,55 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T15:23:18.816Z",
+      "change_number": 41785342,
+      "changes": [
+        {
+          "after": "10",
+          "before": "0",
+          "op": "replace",
+          "path": "/appinfo/ufs/maxnumfiles"
+        },
+        {
+          "after": "999999996",
+          "before": "0",
+          "op": "replace",
+          "path": "/appinfo/ufs/quota"
+        },
+        {
+          "after": "27115074",
+          "before": "27094857",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796300103,
+          "before": 1796234157,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796300272,
+          "before": 1796234575,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6233213328777533346",
+          "before": "5762192187165590531",
+          "op": "replace",
+          "path": "/depots/depots/4075191/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41754511,
+      "change_number": 41785342,
       "data": {
         "appinfo": {
           "common": {
@@ -351,32 +395,32 @@
             "publisher": "Ridzuan"
           },
           "ufs": {
-            "maxnumfiles": "0",
-            "quota": "0"
+            "maxnumfiles": "10",
+            "quota": "999999996"
           }
         },
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27094857",
-              "timebuildupdated": 1796234157,
-              "timeupdated": 1796234575
+              "buildid": "27115074",
+              "timebuildupdated": 1796300103,
+              "timeupdated": 1796300272
             }
           },
           "depots": {
             "4075191": {
               "manifests": {
-                "public": "5762192187165590531"
+                "public": "6233213328777533346"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T18:12:31.194Z",
+      "observed_at": "2026-12-03T15:23:18.816Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T18:12:31.194Z"
+  "updated_at": "2026-12-03T15:23:18.816Z"
 }

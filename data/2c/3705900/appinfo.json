@@ -1,8 +1,8 @@
 {
   "appid": 3705900,
   "source": "steam_pics",
-  "updated_at": "2026-12-02T20:23:22.979Z",
-  "change_number": 41758992,
+  "updated_at": "2026-12-03T15:23:18.816Z",
+  "change_number": 41790607,
   "data": {
     "common": {
       "associations": {
@@ -210,38 +210,43 @@
       "publisher": "Studio 14b"
     },
     "config": {
-      "installdir": "POTUS Simulator"
+      "installdir": "President Simulator"
     },
     "ufs": {
       "maxnumfiles": "40",
       "quota": "10000000",
+      "rootoverrides": {
+        "0": {
+          "os": "MacOS",
+          "oscompare": "=",
+          "pathtransforms": {
+            "0": {
+              "find": "Studio14b/PresidentSim/{64BitSteamID}",
+              "replace": "unity.Studio14b.PresidentSim/{64BitSteamID}"
+            }
+          },
+          "root": "WinAppDataLocalLow",
+          "useinstead": "MacAppSupport"
+        },
+        "1": {
+          "os": "Linux",
+          "oscompare": "=",
+          "pathtransforms": {
+            "0": {
+              "find": "Studio14b/PresidentSim/{64BitSteamID}",
+              "replace": "unity3d/Studio14b/PresidentSim/{64BitSteamID}"
+            }
+          },
+          "root": "WinAppDataLocalLow",
+          "useinstead": "LinuxXdgConfigHome"
+        }
+      },
       "savefiles": {
         "0": {
           "path": "Studio14b/PresidentSim/{64BitSteamID}",
           "pattern": "*",
-          "platforms": {
-            "1": "Windows"
-          },
           "recursive": "1",
           "root": "WinAppDataLocalLow"
-        },
-        "1": {
-          "path": "unity.Studio14b.PresidentSim/{64BitSteamID}",
-          "pattern": "*",
-          "platforms": {
-            "1": "MacOS"
-          },
-          "recursive": "1",
-          "root": "MacAppSupport"
-        },
-        "2": {
-          "path": "unity3d/Studio14b/PresidentSim/{64BitSteamID}",
-          "pattern": "*",
-          "platforms": {
-            "1": "Linux"
-          },
-          "recursive": "1",
-          "root": "LinuxXdgConfigHome"
         }
       }
     }
