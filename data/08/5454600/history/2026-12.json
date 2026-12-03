@@ -210,11 +210,79 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T21:08:41.574Z",
+      "change_number": 41804861,
+      "changes": [
+        {
+          "after": "100",
+          "op": "add",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "7",
+          "op": "add",
+          "path": "/appinfo/common/review_score"
+        },
+        {
+          "after": {
+            "buildid": "27127072",
+            "description": "Test builds before release",
+            "timebuildupdated": 1796331888,
+            "timeupdated": 1796332030
+          },
+          "op": "add",
+          "path": "/depots/branches/development"
+        },
+        {
+          "after": "27102766",
+          "before": "27059165",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796258586,
+          "before": 1796128588,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796260186,
+          "before": 1796128956,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "5125816097302230883",
+          "op": "add",
+          "path": "/depots/depots/5454601/manifests/development"
+        },
+        {
+          "after": "1065381987133817844",
+          "before": "2658125093900109077",
+          "op": "replace",
+          "path": "/depots/depots/5454601/manifests/public"
+        },
+        {
+          "after": "8785626759444690640",
+          "op": "add",
+          "path": "/depots/depots/5454602/manifests/development"
+        },
+        {
+          "after": "1507864520341804515",
+          "before": "8731467288898417580",
+          "op": "replace",
+          "path": "/depots/depots/5454602/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41709826,
+      "change_number": 41804861,
       "data": {
         "appinfo": {
           "common": {
@@ -305,6 +373,8 @@
             "osextended": "macosapplesilicon,macosnotarized",
             "oslist": "windows,macos",
             "primary_genre": "3",
+            "review_percentage": "100",
+            "review_score": "7",
             "small_capsule": {
               "english": "cdca3ceb5a48b39ca50e488d910bb40722192536/capsule_231x87.jpg"
             },
@@ -377,10 +447,16 @@
         },
         "depots": {
           "branches": {
+            "development": {
+              "buildid": "27127072",
+              "description": "Test builds before release",
+              "timebuildupdated": 1796331888,
+              "timeupdated": 1796332030
+            },
             "public": {
-              "buildid": "27059165",
-              "timebuildupdated": 1796128588,
-              "timeupdated": 1796128956
+              "buildid": "27102766",
+              "timebuildupdated": 1796258586,
+              "timeupdated": 1796260186
             }
           },
           "depots": {
@@ -397,7 +473,8 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "2658125093900109077"
+                "development": "5125816097302230883",
+                "public": "1065381987133817844"
               }
             },
             "5454602": {
@@ -405,17 +482,18 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "8731467288898417580"
+                "development": "8785626759444690640",
+                "public": "1507864520341804515"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T03:53:12.956Z",
+      "observed_at": "2026-12-03T21:08:41.574Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T03:53:12.956Z"
+  "updated_at": "2026-12-03T21:08:41.574Z"
 }

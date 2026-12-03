@@ -282,11 +282,61 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T21:08:41.574Z",
+      "change_number": 41778506,
+      "changes": [
+        {
+          "after": "27110144",
+          "before": "27098956",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796286143,
+          "before": 1796246289,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796288570,
+          "before": 1796246572,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "windows"
+            },
+            "manifests": {
+              "public": "2949322724431756516"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/5451423"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "macos"
+            },
+            "manifests": {
+              "public": "8508769438057086748"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/5451424"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41761060,
+      "change_number": 41778506,
       "data": {
         "appinfo": {
           "common": {
@@ -453,9 +503,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27098956",
-              "timebuildupdated": 1796246289,
-              "timeupdated": 1796246572
+              "buildid": "27110144",
+              "timebuildupdated": 1796286143,
+              "timeupdated": 1796288570
             }
           },
           "depots": {
@@ -482,15 +532,31 @@
               "manifests": {
                 "public": "944202441276214150"
               }
+            },
+            "5451423": {
+              "config": {
+                "oslist": "windows"
+              },
+              "manifests": {
+                "public": "2949322724431756516"
+              }
+            },
+            "5451424": {
+              "config": {
+                "oslist": "macos"
+              },
+              "manifests": {
+                "public": "8508769438057086748"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T21:23:29.698Z",
+      "observed_at": "2026-12-03T21:08:41.574Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T21:23:29.698Z"
+  "updated_at": "2026-12-03T21:08:41.574Z"
 }
