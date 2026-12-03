@@ -567,11 +567,57 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T20:53:28.952Z",
+      "change_number": 41802701,
+      "changes": [
+        {
+          "after": {
+            "name": "Ready or Not",
+            "type": "franchise"
+          },
+          "op": "add",
+          "path": "/appinfo/common/associations/2"
+        },
+        {
+          "after": "1844910,3015760,3174120,4224910,5326990,5354180",
+          "before": "1844910,3015760,3174120,4224910,5326990",
+          "op": "replace",
+          "path": "/appinfo/extended/listofdlc"
+        },
+        {
+          "after": "27084019",
+          "before": "25784851",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796205273,
+          "before": 1791396816,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796328088,
+          "before": 1791910836,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "2906142471496211064",
+          "before": "4023769974246946252",
+          "op": "replace",
+          "path": "/depots/depots/1144201/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41791931,
+      "change_number": 41802701,
       "data": {
         "appinfo": {
           "common": {
@@ -583,6 +629,10 @@
               "1": {
                 "name": "VOID Interactive",
                 "type": "publisher"
+              },
+              "2": {
+                "name": "Ready or Not",
+                "type": "franchise"
               }
             },
             "category": {
@@ -837,7 +887,7 @@
           "extended": {
             "developer": "VOID Interactive",
             "homepage": "https://voidinteractive.net",
-            "listofdlc": "1844910,3015760,3174120,4224910,5326990",
+            "listofdlc": "1844910,3015760,3174120,4224910,5326990,5354180",
             "publisher": "VOID Interactive"
           },
           "ufs": {
@@ -866,9 +916,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "25784851",
-              "timebuildupdated": 1791396816,
-              "timeupdated": 1791910836
+              "buildid": "27084019",
+              "timebuildupdated": 1796205273,
+              "timeupdated": 1796328088
             }
           },
           "depots": {
@@ -903,13 +953,13 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "4023769974246946252"
+                "public": "2906142471496211064"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T15:53:24.785Z",
+      "observed_at": "2026-12-03T20:53:28.952Z",
       "tracked": true
     },
     "steam_store": {
@@ -1096,5 +1146,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T15:53:24.785Z"
+  "updated_at": "2026-12-03T20:53:28.952Z"
 }

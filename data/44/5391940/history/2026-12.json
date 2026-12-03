@@ -283,11 +283,64 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-03T20:53:28.952Z",
+      "change_number": 41768831,
+      "changes": [
+        {
+          "after": "93",
+          "before": "92",
+          "op": "replace",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "27103024",
+          "before": "26731634",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796259581,
+          "before": 1794922555,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796262229,
+          "before": 1794922843,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "before": {
+            "buildid": "27100997",
+            "description": "Public Beta - Test upcoming features and updates",
+            "timebuildupdated": 1796252630,
+            "timeupdated": 1796252752
+          },
+          "op": "remove",
+          "path": "/depots/branches/public_beta"
+        },
+        {
+          "after": "5808269584461761947",
+          "before": "6322431451142950253",
+          "op": "replace",
+          "path": "/depots/depots/5391941/manifests/public"
+        },
+        {
+          "before": "1030299434607809164",
+          "op": "remove",
+          "path": "/depots/depots/5391941/manifests/public_beta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41763997,
+      "change_number": 41768831,
       "data": {
         "appinfo": {
           "common": {
@@ -386,7 +439,7 @@
             "osextended": "",
             "oslist": "windows",
             "primary_genre": "70",
-            "review_percentage": "92",
+            "review_percentage": "93",
             "review_score": "7",
             "small_capsule": {
               "english": "b2181a17de0dc812e2cd2b783c5fa3814fb76791/capsule_231x87.jpg"
@@ -475,15 +528,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26731634",
-              "timebuildupdated": 1794922555,
-              "timeupdated": 1794922843
-            },
-            "public_beta": {
-              "buildid": "27100997",
-              "description": "Public Beta - Test upcoming features and updates",
-              "timebuildupdated": 1796252630,
-              "timeupdated": 1796252752
+              "buildid": "27103024",
+              "timebuildupdated": 1796259581,
+              "timeupdated": 1796262229
             }
           },
           "depots": {
@@ -492,8 +539,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "6322431451142950253",
-                "public_beta": "1030299434607809164"
+                "public": "5808269584461761947"
               }
             },
             "5398170": {
@@ -513,11 +559,11 @@
           }
         }
       },
-      "observed_at": "2026-12-02T23:08:25.297Z",
+      "observed_at": "2026-12-03T20:53:28.952Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T23:08:25.297Z"
+  "updated_at": "2026-12-03T20:53:28.952Z"
 }
