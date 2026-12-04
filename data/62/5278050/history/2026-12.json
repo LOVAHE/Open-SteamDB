@@ -290,11 +290,42 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T11:53:23.897Z",
+      "change_number": 41819314,
+      "changes": [
+        {
+          "after": "27130332",
+          "before": "26330315",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796342354,
+          "before": 1793382582,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796346547,
+          "before": 1793382668,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6048360755670312594",
+          "op": "add",
+          "path": "/depots/depots/5278053/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41808910,
+      "change_number": 41819314,
       "data": {
         "appinfo": {
           "common": {
@@ -445,9 +476,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26330315",
-              "timebuildupdated": 1793382582,
-              "timeupdated": 1793382668
+              "buildid": "27130332",
+              "timebuildupdated": 1796342354,
+              "timeupdated": 1796346547
             }
           },
           "depots": {
@@ -479,16 +510,18 @@
               "config": {
                 "oslist": "linux"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "6048360755670312594"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T23:38:23.836Z",
+      "observed_at": "2026-12-04T11:53:23.897Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T23:38:23.836Z"
+  "updated_at": "2026-12-04T11:53:23.897Z"
 }

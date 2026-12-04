@@ -458,11 +458,87 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T11:53:23.897Z",
+      "change_number": 41826531,
+      "changes": [
+        {
+          "after": "macos64,macosapplesilicon,macosnotarized",
+          "before": "",
+          "op": "replace",
+          "path": "/appinfo/common/osextended"
+        },
+        {
+          "after": "windows,macos,linux",
+          "before": "windows,linux",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "unity3d/",
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides/0/addpath"
+        },
+        {
+          "before": {
+            "0": {
+              "find": "Andari Games/MarsClicker/Saves",
+              "replace": "unity3d/Andari Games/MarsClicker/Saves"
+            }
+          },
+          "op": "remove",
+          "path": "/appinfo/ufs/rootoverrides/0/pathtransforms"
+        },
+        {
+          "after": {
+            "addpath": "",
+            "os": "MacOS",
+            "oscompare": "=",
+            "root": "WinAppDataLocalLow",
+            "useinstead": "MacAppSupport"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides/1"
+        },
+        {
+          "after": "27141626",
+          "before": "26808604",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796382563,
+          "before": 1795170050,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796383612,
+          "before": 1795170475,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "macos"
+            },
+            "manifests": {
+              "public": "5405627005875221513"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/3272973"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41713860,
+      "change_number": 41826531,
       "data": {
         "appinfo": {
           "common": {
@@ -598,8 +674,8 @@
               "schinese": "Mars Clicker - (火星点击器)"
             },
             "osarch": "",
-            "osextended": "",
-            "oslist": "windows,linux",
+            "osextended": "macos64,macosapplesilicon,macosnotarized",
+            "oslist": "windows,macos,linux",
             "primary_genre": "4",
             "small_capsule": {
               "english": "bca4f50ae3e59b0ee556c405ad4358fcc46ff274/capsule_231x87.jpg",
@@ -737,16 +813,18 @@
             "quota": "10485760",
             "rootoverrides": {
               "0": {
+                "addpath": "unity3d/",
                 "os": "Linux",
                 "oscompare": "=",
-                "pathtransforms": {
-                  "0": {
-                    "find": "Andari Games/MarsClicker/Saves",
-                    "replace": "unity3d/Andari Games/MarsClicker/Saves"
-                  }
-                },
                 "root": "WinAppDataLocalLow",
                 "useinstead": "LinuxXdgConfigHome"
+              },
+              "1": {
+                "addpath": "",
+                "os": "MacOS",
+                "oscompare": "=",
+                "root": "WinAppDataLocalLow",
+                "useinstead": "MacAppSupport"
               }
             },
             "savefiles": {
@@ -761,9 +839,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26808604",
-              "timebuildupdated": 1795170050,
-              "timeupdated": 1795170475
+              "buildid": "27141626",
+              "timebuildupdated": 1796382563,
+              "timeupdated": 1796383612
             }
           },
           "depots": {
@@ -782,15 +860,23 @@
               "manifests": {
                 "public": "7948721822209461631"
               }
+            },
+            "3272973": {
+              "config": {
+                "oslist": "macos"
+              },
+              "manifests": {
+                "public": "5405627005875221513"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-01T20:08:18.538Z",
+      "observed_at": "2026-12-04T11:53:23.897Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-01T20:08:18.538Z"
+  "updated_at": "2026-12-04T11:53:23.897Z"
 }
