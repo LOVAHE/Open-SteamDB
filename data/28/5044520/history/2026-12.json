@@ -214,11 +214,79 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T12:38:25.175Z",
+      "change_number": 41827893,
+      "changes": [
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/category/category_22"
+        },
+        {
+          "after": "64",
+          "before": "",
+          "op": "replace",
+          "path": "/appinfo/common/osarch"
+        },
+        {
+          "after": "macos64,macosapplesilicon",
+          "before": "",
+          "op": "replace",
+          "path": "/appinfo/common/osextended"
+        },
+        {
+          "after": "windows,macos",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "27142668",
+          "before": "26996187",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796385755,
+          "before": 1795880675,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796386094,
+          "before": 1795881001,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": {
+            "oslist": "windows,linux"
+          },
+          "op": "add",
+          "path": "/depots/depots/5044521/config"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "macos"
+            },
+            "manifests": {
+              "public": "7563410782131358"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/5044522"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41825526,
+      "change_number": 41827893,
       "data": {
         "appinfo": {
           "common": {
@@ -234,6 +302,7 @@
             },
             "category": {
               "category_2": "1",
+              "category_22": "1",
               "category_62": "1"
             },
             "clienticon": "1d30a5780919f48bd3ed96ef125441061ac6a0a1",
@@ -331,9 +400,9 @@
               "japanese": "海獣オデッセイ",
               "schinese": "海兽奇航"
             },
-            "osarch": "",
-            "osextended": "",
-            "oslist": "windows",
+            "osarch": "64",
+            "osextended": "macos64,macosapplesilicon",
+            "oslist": "windows,macos",
             "primary_genre": "4",
             "small_capsule": {
               "english": "43739576460141798081e8640188c128a5d51dc4/capsule_231x87.jpg",
@@ -405,25 +474,36 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26996187",
-              "timebuildupdated": 1795880675,
-              "timeupdated": 1795881001
+              "buildid": "27142668",
+              "timebuildupdated": 1796385755,
+              "timeupdated": 1796386094
             }
           },
           "depots": {
             "5044521": {
+              "config": {
+                "oslist": "windows,linux"
+              },
               "manifests": {
                 "public": "4599106641609772149"
+              }
+            },
+            "5044522": {
+              "config": {
+                "oslist": "macos"
+              },
+              "manifests": {
+                "public": "7563410782131358"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-04T11:38:19.360Z",
+      "observed_at": "2026-12-04T12:38:25.175Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T11:38:19.360Z"
+  "updated_at": "2026-12-04T12:38:25.175Z"
 }

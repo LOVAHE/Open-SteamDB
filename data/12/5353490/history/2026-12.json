@@ -286,11 +286,62 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T12:38:25.175Z",
+      "change_number": 41818122,
+      "changes": [
+        {
+          "after": "macos64,macosapplesilicon,macosnotarized",
+          "before": "",
+          "op": "replace",
+          "path": "/appinfo/common/osextended"
+        },
+        {
+          "after": "windows,macos",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "27120085",
+          "before": "27107133",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796312704,
+          "before": 1796274466,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796365211,
+          "before": 1796274606,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": {
+            "oslist": "windows"
+          },
+          "op": "add",
+          "path": "/depots/depots/5353491/config"
+        },
+        {
+          "after": "3699967925095399007",
+          "before": "4837368843488081066",
+          "op": "replace",
+          "path": "/depots/depots/5353492/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41772756,
+      "change_number": 41818122,
       "data": {
         "appinfo": {
           "common": {
@@ -394,8 +445,8 @@
             },
             "name": "Shooting Birds Carnival",
             "osarch": "64",
-            "osextended": "",
-            "oslist": "windows",
+            "osextended": "macos64,macosapplesilicon,macosnotarized",
+            "oslist": "windows,macos",
             "primary_genre": "4",
             "small_capsule": {
               "english": "874f09efa4596b13628fb1f55cf1c98b7b1175e7/capsule_231x87.jpg"
@@ -471,13 +522,16 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27107133",
-              "timebuildupdated": 1796274466,
-              "timeupdated": 1796274606
+              "buildid": "27120085",
+              "timebuildupdated": 1796312704,
+              "timeupdated": 1796365211
             }
           },
           "depots": {
             "5353491": {
+              "config": {
+                "oslist": "windows"
+              },
               "manifests": {
                 "public": "7638476847730683455"
               }
@@ -488,17 +542,17 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "4837368843488081066"
+                "public": "3699967925095399007"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T20:08:13.731Z",
+      "observed_at": "2026-12-04T12:38:25.175Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T20:08:13.731Z"
+  "updated_at": "2026-12-04T12:38:25.175Z"
 }
