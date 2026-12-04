@@ -214,11 +214,56 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T18:38:20.510Z",
+      "change_number": 41841762,
+      "changes": [
+        {
+          "after": {
+            "0": {
+              "addpath": "",
+              "os": "MacOS",
+              "oscompare": "=",
+              "root": "WinAppDataRoaming",
+              "useinstead": "MacAppSupport"
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides"
+        },
+        {
+          "before": {
+            "1": "Windows"
+          },
+          "op": "remove",
+          "path": "/appinfo/ufs/savefiles/0/platforms"
+        },
+        {
+          "after": {
+            "oslist": "windows"
+          },
+          "op": "add",
+          "path": "/depots/depots/5225711/config"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "macos"
+            },
+            "manifests": {}
+          },
+          "op": "add",
+          "path": "/depots/depots/5225712"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41793950,
+      "change_number": 41841762,
       "data": {
         "appinfo": {
           "common": {
@@ -382,13 +427,19 @@
           "ufs": {
             "maxnumfiles": "20",
             "quota": "67108864",
+            "rootoverrides": {
+              "0": {
+                "addpath": "",
+                "os": "MacOS",
+                "oscompare": "=",
+                "root": "WinAppDataRoaming",
+                "useinstead": "MacAppSupport"
+              }
+            },
             "savefiles": {
               "0": {
                 "path": "Regnare/saves",
                 "pattern": "storage.json",
-                "platforms": {
-                  "1": "Windows"
-                },
                 "root": "WinAppDataRoaming"
               }
             }
@@ -412,18 +463,27 @@
               "sharedinstall": true
             },
             "5225711": {
+              "config": {
+                "oslist": "windows"
+              },
               "manifests": {
                 "public": "5557200821637498827"
               }
+            },
+            "5225712": {
+              "config": {
+                "oslist": "macos"
+              },
+              "manifests": {}
             }
           }
         }
       },
-      "observed_at": "2026-12-04T16:53:22.219Z",
+      "observed_at": "2026-12-04T18:38:20.510Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T16:53:22.219Z"
+  "updated_at": "2026-12-04T18:38:20.510Z"
 }

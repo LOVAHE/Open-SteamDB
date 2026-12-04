@@ -1,8 +1,8 @@
 {
   "appid": 5225710,
   "source": "steam_pics",
-  "updated_at": "2026-12-04T16:53:22.219Z",
-  "change_number": 41793950,
+  "updated_at": "2026-12-04T18:38:20.510Z",
+  "change_number": 41841762,
   "data": {
     "common": {
       "associations": {
@@ -165,13 +165,19 @@
     "ufs": {
       "maxnumfiles": "20",
       "quota": "67108864",
+      "rootoverrides": {
+        "0": {
+          "addpath": "",
+          "os": "MacOS",
+          "oscompare": "=",
+          "root": "WinAppDataRoaming",
+          "useinstead": "MacAppSupport"
+        }
+      },
       "savefiles": {
         "0": {
           "path": "Regnare/saves",
           "pattern": "storage.json",
-          "platforms": {
-            "1": "Windows"
-          },
           "root": "WinAppDataRoaming"
         }
       }
