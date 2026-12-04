@@ -1,8 +1,8 @@
 {
   "appid": 5044520,
   "source": "steam_pics",
-  "updated_at": "2026-12-04T12:38:25.175Z",
-  "change_number": 41827893,
+  "updated_at": "2026-12-04T14:38:15.163Z",
+  "change_number": 41830426,
   "data": {
     "common": {
       "associations": {
@@ -18,11 +18,18 @@
       "category": {
         "category_2": "1",
         "category_22": "1",
+        "category_23": "1",
+        "category_28": "1",
+        "category_55": "1",
+        "category_56": "1",
+        "category_57": "1",
+        "category_58": "1",
         "category_62": "1"
       },
       "clienticon": "1d30a5780919f48bd3ed96ef125441061ac6a0a1",
       "community_hub_visible": "1",
       "community_visible_stats": "1",
+      "controller_support": "full",
       "genres": {
         "0": "4",
         "1": "23",
@@ -184,6 +191,55 @@
     },
     "config": {
       "installdir": "SeaBeastOdyssey"
+    },
+    "ufs": {
+      "maxnumfiles": "20",
+      "quota": "50000000",
+      "rootoverrides": {
+        "0": {
+          "os": "Windows",
+          "oscompare": "=",
+          "pathtransforms": {
+            "0": {
+              "find": "SavesDir",
+              "replace": "AltheaGames/Sea Beast Odyssey"
+            }
+          },
+          "root": "gameinstall",
+          "useinstead": "WinAppDataLocalLow"
+        },
+        "1": {
+          "os": "MacOS",
+          "oscompare": "=",
+          "pathtransforms": {
+            "0": {
+              "find": "SavesDir",
+              "replace": "AltheaGames/Sea Beast Odyssey"
+            }
+          },
+          "root": "gameinstall",
+          "useinstead": "MacAppSupport"
+        },
+        "2": {
+          "os": "Linux",
+          "oscompare": "=",
+          "pathtransforms": {
+            "0": {
+              "find": "SavesDir",
+              "replace": "unity3d/AltheaGames/Sea Beast Odyssey"
+            }
+          },
+          "root": "gameinstall",
+          "useinstead": "LinuxXdgConfigHome"
+        }
+      },
+      "savefiles": {
+        "0": {
+          "path": "SavesDir",
+          "pattern": "*.json",
+          "root": "gameinstall"
+        }
+      }
     }
   }
 }

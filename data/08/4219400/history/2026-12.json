@@ -246,11 +246,69 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T14:38:15.163Z",
+      "change_number": 41832137,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27144829",
+            "description": "fix bug",
+            "timebuildupdated": 1796391471,
+            "timeupdated": 1796391479
+          },
+          "op": "add",
+          "path": "/depots/branches/next_version"
+        },
+        {
+          "after": "27144829",
+          "before": "26883976",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796391471,
+          "before": 1795490960,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796393282,
+          "before": 1795490973,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "2766816755316553635",
+          "op": "add",
+          "path": "/depots/depots/4219401/manifests/next_version"
+        },
+        {
+          "after": "2766816755316553635",
+          "before": "1268952662574942926",
+          "op": "replace",
+          "path": "/depots/depots/4219401/manifests/public"
+        },
+        {
+          "after": "1400206770093755278",
+          "op": "add",
+          "path": "/depots/depots/4219402/manifests/next_version"
+        },
+        {
+          "after": "1400206770093755278",
+          "before": "1273367477084067583",
+          "op": "replace",
+          "path": "/depots/depots/4219402/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41815664,
+      "change_number": 41832137,
       "data": {
         "appinfo": {
           "common": {
@@ -457,10 +515,16 @@
         },
         "depots": {
           "branches": {
+            "next_version": {
+              "buildid": "27144829",
+              "description": "fix bug",
+              "timebuildupdated": 1796391471,
+              "timeupdated": 1796391479
+            },
             "public": {
-              "buildid": "26883976",
-              "timebuildupdated": 1795490960,
-              "timeupdated": 1795490973
+              "buildid": "27144829",
+              "timebuildupdated": 1796391471,
+              "timeupdated": 1796393282
             }
           },
           "depots": {
@@ -469,7 +533,8 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "1268952662574942926"
+                "next_version": "2766816755316553635",
+                "public": "2766816755316553635"
               }
             },
             "4219402": {
@@ -477,17 +542,18 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "1273367477084067583"
+                "next_version": "1400206770093755278",
+                "public": "1400206770093755278"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-04T10:23:23.466Z",
+      "observed_at": "2026-12-04T14:38:15.163Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T10:23:23.466Z"
+  "updated_at": "2026-12-04T14:38:15.163Z"
 }

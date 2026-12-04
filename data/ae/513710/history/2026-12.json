@@ -870,11 +870,49 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T14:38:15.163Z",
+      "change_number": 41831481,
+      "changes": [
+        {
+          "before": {
+            "buildid": "21284195",
+            "description": "PTE release branch",
+            "timebuildupdated": 1766412030,
+            "timeupdated": 1766424722
+          },
+          "op": "remove",
+          "path": "/depots/branches/pterelease"
+        },
+        {
+          "before": "8526987047835682522",
+          "op": "remove",
+          "path": "/depots/depots/1643210/manifests/pterelease"
+        },
+        {
+          "before": "4482977239842637557",
+          "op": "remove",
+          "path": "/depots/depots/3596770/manifests/pterelease"
+        },
+        {
+          "before": "5296944622489602602",
+          "op": "remove",
+          "path": "/depots/depots/513711/manifests/pterelease"
+        },
+        {
+          "before": "6252294094855435400",
+          "op": "remove",
+          "path": "/depots/depots/919680/manifests/pterelease"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41823166,
+      "change_number": 41831481,
       "data": {
         "appinfo": {
           "common": {
@@ -1165,12 +1203,6 @@
         },
         "depots": {
           "branches": {
-            "pterelease": {
-              "buildid": "21284195",
-              "description": "PTE release branch",
-              "timebuildupdated": 1766412030,
-              "timeupdated": 1766424722
-            },
             "public": {
               "buildid": "27056306",
               "timebuildupdated": 1796120344,
@@ -1206,7 +1238,6 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "pterelease": "5296944622489602602",
                 "public": "3050315904344951626",
                 "public_alpha": "1625402667211555077"
               }
@@ -1218,7 +1249,6 @@
               },
               "dlcappid": 919680,
               "manifests": {
-                "pterelease": "6252294094855435400",
                 "public": "6252294094855435400",
                 "public_alpha": "6252294094855435400"
               }
@@ -1230,7 +1260,6 @@
               },
               "dlcappid": 1643210,
               "manifests": {
-                "pterelease": "8526987047835682522",
                 "public": "8526987047835682522",
                 "public_alpha": "8526987047835682522"
               }
@@ -1242,7 +1271,6 @@
               },
               "dlcappid": 3596770,
               "manifests": {
-                "pterelease": "4482977239842637557",
                 "public": "4482977239842637557",
                 "public_alpha": "4482977239842637557"
               }
@@ -1250,7 +1278,7 @@
           }
         }
       },
-      "observed_at": "2026-12-04T10:23:23.466Z",
+      "observed_at": "2026-12-04T14:38:15.163Z",
       "tracked": true
     },
     "steam_store": {
@@ -1481,5 +1509,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T10:23:23.466Z"
+  "updated_at": "2026-12-04T14:38:15.163Z"
 }

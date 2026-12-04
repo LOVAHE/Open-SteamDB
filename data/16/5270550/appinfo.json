@@ -1,8 +1,8 @@
 {
   "appid": 5270550,
   "source": "steam_pics",
-  "updated_at": "2026-12-02T08:08:27.188Z",
-  "change_number": 41730779,
+  "updated_at": "2026-12-04T14:38:15.163Z",
+  "change_number": 41829314,
   "data": {
     "common": {
       "associations": {
@@ -166,6 +166,20 @@
     "ufs": {
       "maxnumfiles": "20",
       "quota": "50000000",
+      "rootoverrides": {
+        "0": {
+          "os": "MacOS",
+          "oscompare": "=",
+          "pathtransforms": {
+            "0": {
+              "find": "One9xLabs/Home Reset Organizing Simulator/Saves",
+              "replace": "unity.One9xLabs.Home Reset Organizing Simulator/Saves"
+            }
+          },
+          "root": "WinAppDataLocalLow",
+          "useinstead": "MacAppSupport"
+        }
+      },
       "savefiles": {
         "0": {
           "path": "One9xLabs/Home Reset Organizing Simulator/Saves",
