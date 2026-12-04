@@ -412,11 +412,40 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T18:12:21.594Z",
+      "change_number": 41840593,
+      "changes": [
+        {
+          "after": {
+            "maxnumfiles": "3000",
+            "quota": "2000000000",
+            "savefiles": {
+              "0": {
+                "path": "cnsgames/Zombie Apocalypse Together/Saves",
+                "pattern": "*",
+                "recursive": "1",
+                "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "cnsgames/Zombie Apocalypse Together",
+                "pattern": "character_look.json",
+                "root": "WinAppDataLocalLow"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41839149,
+      "change_number": 41840593,
       "data": {
         "appinfo": {
           "common": {
@@ -629,6 +658,23 @@
           "extended": {
             "developer": "cnsgames",
             "publisher": "cnsgames"
+          },
+          "ufs": {
+            "maxnumfiles": "3000",
+            "quota": "2000000000",
+            "savefiles": {
+              "0": {
+                "path": "cnsgames/Zombie Apocalypse Together/Saves",
+                "pattern": "*",
+                "recursive": "1",
+                "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "cnsgames/Zombie Apocalypse Together",
+                "pattern": "character_look.json",
+                "root": "WinAppDataLocalLow"
+              }
+            }
           }
         },
         "depots": {
@@ -648,11 +694,11 @@
           }
         }
       },
-      "observed_at": "2026-12-04T17:23:20.278Z",
+      "observed_at": "2026-12-04T18:12:21.594Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T17:23:20.278Z"
+  "updated_at": "2026-12-04T18:12:21.594Z"
 }
