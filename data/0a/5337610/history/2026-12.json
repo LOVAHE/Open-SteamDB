@@ -174,11 +174,39 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T21:23:34.762Z",
+      "change_number": 41847017,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27154625",
+            "description": "mac-test",
+            "timebuildupdated": 1796418818,
+            "timeupdated": 1796418818
+          },
+          "op": "add",
+          "path": "/depots/branches/mac-test"
+        },
+        {
+          "after": "1883551535543730885",
+          "op": "add",
+          "path": "/depots/depots/5337611/manifests/mac-test"
+        },
+        {
+          "after": "2470891241641692549",
+          "op": "add",
+          "path": "/depots/depots/5337612/manifests/mac-test"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41844716,
+      "change_number": 41847017,
       "data": {
         "appinfo": {
           "common": {
@@ -310,6 +338,12 @@
         },
         "depots": {
           "branches": {
+            "mac-test": {
+              "buildid": "27154625",
+              "description": "mac-test",
+              "timebuildupdated": 1796418818,
+              "timeupdated": 1796418818
+            },
             "public": {
               "buildid": "26932329",
               "timebuildupdated": 1795643408,
@@ -322,6 +356,7 @@
                 "oslist": "windows"
               },
               "manifests": {
+                "mac-test": "1883551535543730885",
                 "public": "2411167262580753507"
               }
             },
@@ -329,16 +364,18 @@
               "config": {
                 "oslist": "macos"
               },
-              "manifests": {}
+              "manifests": {
+                "mac-test": "2470891241641692549"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-04T20:08:41.287Z",
+      "observed_at": "2026-12-04T21:23:34.762Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T20:08:41.287Z"
+  "updated_at": "2026-12-04T21:23:34.762Z"
 }
