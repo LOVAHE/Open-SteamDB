@@ -694,11 +694,43 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T21:53:17.677Z",
+      "change_number": 41847895,
+      "changes": [
+        {
+          "before": {
+            "config": {
+              "oslist": "windows"
+            },
+            "depotfromapp": 228980,
+            "manifests": {},
+            "sharedinstall": true
+          },
+          "op": "remove",
+          "path": "/depots/depots/228986"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "windows"
+            },
+            "depotfromapp": 228980,
+            "manifests": {},
+            "sharedinstall": true
+          },
+          "op": "add",
+          "path": "/depots/depots/228989"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41837606,
+      "change_number": 41847895,
       "data": {
         "appinfo": {
           "common": {
@@ -1008,7 +1040,7 @@
             }
           },
           "depots": {
-            "228986": {
+            "228989": {
               "config": {
                 "oslist": "windows"
               },
@@ -1044,7 +1076,7 @@
           }
         }
       },
-      "observed_at": "2026-12-04T16:53:22.219Z",
+      "observed_at": "2026-12-04T21:53:17.677Z",
       "tracked": true
     },
     "steam_store": {
@@ -1224,5 +1256,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T16:53:22.219Z"
+  "updated_at": "2026-12-04T21:53:17.677Z"
 }
