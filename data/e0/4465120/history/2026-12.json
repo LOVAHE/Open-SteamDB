@@ -693,11 +693,55 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T16:53:22.219Z",
+      "change_number": 41837340,
+      "changes": [
+        {
+          "after": "27148514",
+          "before": "27138681",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796400909,
+          "before": 1796374221,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796400933,
+          "before": 1796374848,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "windows"
+            },
+            "depotfromapp": 228980,
+            "manifests": {},
+            "sharedinstall": true
+          },
+          "op": "add",
+          "path": "/depots/depots/228989"
+        },
+        {
+          "after": "3950857435969468782",
+          "before": "3246846604734287709",
+          "op": "replace",
+          "path": "/depots/depots/4465121/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41825995,
+      "change_number": 41837340,
       "data": {
         "appinfo": {
           "common": {
@@ -1016,25 +1060,33 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27138681",
-              "timebuildupdated": 1796374221,
-              "timeupdated": 1796374848
+              "buildid": "27148514",
+              "timebuildupdated": 1796400909,
+              "timeupdated": 1796400933
             }
           },
           "depots": {
+            "228989": {
+              "config": {
+                "oslist": "windows"
+              },
+              "depotfromapp": 228980,
+              "manifests": {},
+              "sharedinstall": true
+            },
             "4465121": {
               "manifests": {
-                "public": "3246846604734287709"
+                "public": "3950857435969468782"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-04T11:53:23.897Z",
+      "observed_at": "2026-12-04T16:53:22.219Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T11:53:23.897Z"
+  "updated_at": "2026-12-04T16:53:22.219Z"
 }

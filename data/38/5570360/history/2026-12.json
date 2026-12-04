@@ -372,11 +372,76 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T16:53:22.219Z",
+      "change_number": 41836915,
+      "changes": [
+        {
+          "after": {
+            "path": "Godot/app_userdata/MischkaCars",
+            "pattern": "management*.sav",
+            "root": "WinAppDataRoaming"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles/10"
+        },
+        {
+          "after": {
+            "path": "Godot/app_userdata/MischkaCars",
+            "pattern": "management.cfg",
+            "root": "WinAppDataRoaming"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles/11"
+        },
+        {
+          "after": {
+            "path": "Godot/app_userdata/MischkaCars",
+            "pattern": "taeglich.sav",
+            "root": "WinAppDataRoaming"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles/12"
+        },
+        {
+          "after": "27148306",
+          "before": "27116587",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796400327,
+          "before": 1796303956,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796400906,
+          "before": 1796304016,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "3257508445798181399",
+          "before": "2585808313516264993",
+          "op": "replace",
+          "path": "/depots/depots/5570361/manifests/public"
+        },
+        {
+          "after": "8581930776809958292",
+          "before": "6788470535013697801",
+          "op": "replace",
+          "path": "/depots/depots/5570362/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41792671,
+      "change_number": 41836915,
       "data": {
         "appinfo": {
           "common": {
@@ -584,6 +649,21 @@
                 "pattern": "*",
                 "recursive": "1",
                 "root": "WinAppDataRoaming"
+              },
+              "10": {
+                "path": "Godot/app_userdata/MischkaCars",
+                "pattern": "management*.sav",
+                "root": "WinAppDataRoaming"
+              },
+              "11": {
+                "path": "Godot/app_userdata/MischkaCars",
+                "pattern": "management.cfg",
+                "root": "WinAppDataRoaming"
+              },
+              "12": {
+                "path": "Godot/app_userdata/MischkaCars",
+                "pattern": "taeglich.sav",
+                "root": "WinAppDataRoaming"
               }
             }
           }
@@ -591,9 +671,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27116587",
-              "timebuildupdated": 1796303956,
-              "timeupdated": 1796304016
+              "buildid": "27148306",
+              "timebuildupdated": 1796400327,
+              "timeupdated": 1796400906
             }
           },
           "depots": {
@@ -602,7 +682,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "2585808313516264993"
+                "public": "3257508445798181399"
               }
             },
             "5570362": {
@@ -610,17 +690,17 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "6788470535013697801"
+                "public": "8581930776809958292"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T22:08:32.361Z",
+      "observed_at": "2026-12-04T16:53:22.219Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T22:08:32.361Z"
+  "updated_at": "2026-12-04T16:53:22.219Z"
 }

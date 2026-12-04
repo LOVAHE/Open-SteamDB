@@ -1,8 +1,8 @@
 {
   "appid": 5277580,
   "source": "steam_pics",
-  "updated_at": "2026-12-04T11:53:23.897Z",
-  "change_number": 41827121,
+  "updated_at": "2026-12-04T16:53:22.219Z",
+  "change_number": 41837188,
   "data": {
     "common": {
       "associations": {
@@ -288,37 +288,24 @@
     "ufs": {
       "maxnumfiles": "256",
       "quota": "1073741824",
+      "rootoverrides": {
+        "0": {
+          "addpath": "",
+          "os": "MacOS",
+          "oscompare": "=",
+          "root": "WinAppDataRoaming",
+          "useinstead": "MacAppSupport"
+        }
+      },
       "savefiles": {
         "0": {
           "path": "The Nugget/steam/{64BitSteamID}/saves",
           "pattern": "slot_*.json",
-          "platforms": {
-            "1": "Windows"
-          },
-          "root": "WinAppDataRoaming"
-        },
-        "1": {
-          "path": "The Nugget/steam/{64BitSteamID}/saves",
-          "pattern": "slot_*.bak1",
-          "platforms": {
-            "1": "Windows"
-          },
-          "root": "WinAppDataRoaming"
-        },
-        "2": {
-          "path": "The Nugget/steam/{64BitSteamID}/saves",
-          "pattern": "slot_*.bak2",
-          "platforms": {
-            "1": "Windows"
-          },
           "root": "WinAppDataRoaming"
         },
         "3": {
           "path": "The Nugget/steam/{64BitSteamID}/saves",
           "pattern": "_store.json",
-          "platforms": {
-            "1": "Windows"
-          },
           "root": "WinAppDataRoaming"
         }
       }

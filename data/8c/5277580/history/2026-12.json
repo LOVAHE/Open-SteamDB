@@ -689,11 +689,100 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T16:53:22.219Z",
+      "change_number": 41837188,
+      "changes": [
+        {
+          "after": {
+            "0": {
+              "addpath": "",
+              "os": "MacOS",
+              "oscompare": "=",
+              "root": "WinAppDataRoaming",
+              "useinstead": "MacAppSupport"
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides"
+        },
+        {
+          "before": {
+            "1": "Windows"
+          },
+          "op": "remove",
+          "path": "/appinfo/ufs/savefiles/0/platforms"
+        },
+        {
+          "before": {
+            "path": "The Nugget/steam/{64BitSteamID}/saves",
+            "pattern": "slot_*.bak1",
+            "platforms": {
+              "1": "Windows"
+            },
+            "root": "WinAppDataRoaming"
+          },
+          "op": "remove",
+          "path": "/appinfo/ufs/savefiles/1"
+        },
+        {
+          "before": {
+            "path": "The Nugget/steam/{64BitSteamID}/saves",
+            "pattern": "slot_*.bak2",
+            "platforms": {
+              "1": "Windows"
+            },
+            "root": "WinAppDataRoaming"
+          },
+          "op": "remove",
+          "path": "/appinfo/ufs/savefiles/2"
+        },
+        {
+          "before": {
+            "1": "Windows"
+          },
+          "op": "remove",
+          "path": "/appinfo/ufs/savefiles/3/platforms"
+        },
+        {
+          "after": "27148620",
+          "before": "27142250",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796401205,
+          "before": 1796384402,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796401401,
+          "before": 1796384711,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "2317516598526932742",
+          "before": "5060806782574423896",
+          "op": "replace",
+          "path": "/depots/depots/5277581/manifests/public"
+        },
+        {
+          "after": "4777099565161439356",
+          "before": "933144708588980172",
+          "op": "replace",
+          "path": "/depots/depots/5277582/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41827121,
+      "change_number": 41837188,
       "data": {
         "appinfo": {
           "common": {
@@ -980,37 +1069,24 @@
           "ufs": {
             "maxnumfiles": "256",
             "quota": "1073741824",
+            "rootoverrides": {
+              "0": {
+                "addpath": "",
+                "os": "MacOS",
+                "oscompare": "=",
+                "root": "WinAppDataRoaming",
+                "useinstead": "MacAppSupport"
+              }
+            },
             "savefiles": {
               "0": {
                 "path": "The Nugget/steam/{64BitSteamID}/saves",
                 "pattern": "slot_*.json",
-                "platforms": {
-                  "1": "Windows"
-                },
-                "root": "WinAppDataRoaming"
-              },
-              "1": {
-                "path": "The Nugget/steam/{64BitSteamID}/saves",
-                "pattern": "slot_*.bak1",
-                "platforms": {
-                  "1": "Windows"
-                },
-                "root": "WinAppDataRoaming"
-              },
-              "2": {
-                "path": "The Nugget/steam/{64BitSteamID}/saves",
-                "pattern": "slot_*.bak2",
-                "platforms": {
-                  "1": "Windows"
-                },
                 "root": "WinAppDataRoaming"
               },
               "3": {
                 "path": "The Nugget/steam/{64BitSteamID}/saves",
                 "pattern": "_store.json",
-                "platforms": {
-                  "1": "Windows"
-                },
                 "root": "WinAppDataRoaming"
               }
             }
@@ -1019,9 +1095,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27142250",
-              "timebuildupdated": 1796384402,
-              "timeupdated": 1796384711
+              "buildid": "27148620",
+              "timebuildupdated": 1796401205,
+              "timeupdated": 1796401401
             }
           },
           "depots": {
@@ -1030,7 +1106,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "5060806782574423896"
+                "public": "2317516598526932742"
               }
             },
             "5277582": {
@@ -1038,17 +1114,17 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "933144708588980172"
+                "public": "4777099565161439356"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-04T11:53:23.897Z",
+      "observed_at": "2026-12-04T16:53:22.219Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T11:53:23.897Z"
+  "updated_at": "2026-12-04T16:53:22.219Z"
 }
