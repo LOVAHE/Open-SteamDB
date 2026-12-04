@@ -290,11 +290,80 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T14:53:22.611Z",
+      "change_number": 41832764,
+      "changes": [
+        {
+          "before": {
+            "buildid": "24302665",
+            "description": "Pré-venda — staging do build de lançamento",
+            "timebuildupdated": 1784580350,
+            "timeupdated": 1784581345
+          },
+          "op": "remove",
+          "path": "/depots/branches/prevenda"
+        },
+        {
+          "after": "27145846",
+          "before": "27118104",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796394107,
+          "before": 1796307783,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796394259,
+          "before": 1796343849,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "before": "2809390696152851782",
+          "op": "remove",
+          "path": "/depots/depots/1470351/manifests/prevenda"
+        },
+        {
+          "after": "1446367450850592790",
+          "before": "4142482665677169859",
+          "op": "replace",
+          "path": "/depots/depots/1470351/manifests/public"
+        },
+        {
+          "before": "4763440429920122143",
+          "op": "remove",
+          "path": "/depots/depots/1470352/manifests/prevenda"
+        },
+        {
+          "after": "5495655857974763135",
+          "before": "2877724867695845549",
+          "op": "replace",
+          "path": "/depots/depots/1470352/manifests/public"
+        },
+        {
+          "before": "5565329518765721076",
+          "op": "remove",
+          "path": "/depots/depots/1470353/manifests/prevenda"
+        },
+        {
+          "after": "7155869243443595589",
+          "before": "1077037301766487693",
+          "op": "replace",
+          "path": "/depots/depots/1470353/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41812366,
+      "change_number": 41832764,
       "data": {
         "appinfo": {
           "common": {
@@ -464,16 +533,10 @@
         },
         "depots": {
           "branches": {
-            "prevenda": {
-              "buildid": "24302665",
-              "description": "Pré-venda — staging do build de lançamento",
-              "timebuildupdated": 1784580350,
-              "timeupdated": 1784581345
-            },
             "public": {
-              "buildid": "27118104",
-              "timebuildupdated": 1796307783,
-              "timeupdated": 1796343849
+              "buildid": "27145846",
+              "timebuildupdated": 1796394107,
+              "timeupdated": 1796394259
             }
           },
           "depots": {
@@ -482,8 +545,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "prevenda": "2809390696152851782",
-                "public": "4142482665677169859"
+                "public": "1446367450850592790"
               }
             },
             "1470352": {
@@ -491,8 +553,7 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "prevenda": "4763440429920122143",
-                "public": "2877724867695845549"
+                "public": "5495655857974763135"
               }
             },
             "1470353": {
@@ -500,18 +561,17 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "prevenda": "5565329518765721076",
-                "public": "1077037301766487693"
+                "public": "7155869243443595589"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-04T05:53:14.888Z",
+      "observed_at": "2026-12-04T14:53:22.611Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T05:53:14.888Z"
+  "updated_at": "2026-12-04T14:53:22.611Z"
 }

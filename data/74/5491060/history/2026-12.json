@@ -235,11 +235,48 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T14:53:22.611Z",
+      "change_number": 41828414,
+      "changes": [
+        {
+          "after": {
+            "maxnumfiles": "10",
+            "quota": "10000000",
+            "rootoverrides": {
+              "0": {
+                "os": "MacOS",
+                "oscompare": "=",
+                "pathtransforms": {
+                  "0": {
+                    "find": "KnightBattleSteam/cloud/demo/{64BitSteamID}",
+                    "replace": "KnightBattle/cloud/demo/{64BitSteamID}"
+                  }
+                },
+                "root": "WinAppDataLocal",
+                "useinstead": "MacAppSupport"
+              }
+            },
+            "savefiles": {
+              "0": {
+                "path": "KnightBattleSteam/cloud/demo/{64BitSteamID}",
+                "pattern": "prefs.json",
+                "root": "WinAppDataLocal"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41710180,
+      "change_number": 41828414,
       "data": {
         "appinfo": {
           "common": {
@@ -419,6 +456,31 @@
           "extended": {
             "developer": "SUPERLINK Games",
             "publisher": "SUPERLINK Games"
+          },
+          "ufs": {
+            "maxnumfiles": "10",
+            "quota": "10000000",
+            "rootoverrides": {
+              "0": {
+                "os": "MacOS",
+                "oscompare": "=",
+                "pathtransforms": {
+                  "0": {
+                    "find": "KnightBattleSteam/cloud/demo/{64BitSteamID}",
+                    "replace": "KnightBattle/cloud/demo/{64BitSteamID}"
+                  }
+                },
+                "root": "WinAppDataLocal",
+                "useinstead": "MacAppSupport"
+              }
+            },
+            "savefiles": {
+              "0": {
+                "path": "KnightBattleSteam/cloud/demo/{64BitSteamID}",
+                "pattern": "prefs.json",
+                "root": "WinAppDataLocal"
+              }
+            }
           }
         },
         "depots": {
@@ -449,11 +511,11 @@
           }
         }
       },
-      "observed_at": "2026-12-01T18:12:30.322Z",
+      "observed_at": "2026-12-04T14:53:22.611Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-01T18:12:30.322Z"
+  "updated_at": "2026-12-04T14:53:22.611Z"
 }
