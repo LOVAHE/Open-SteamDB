@@ -439,11 +439,52 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T09:23:17.921Z",
+      "change_number": 41815358,
+      "changes": [
+        {
+          "after": {
+            "path": "Wasteland Paladins/Taskbound Saga",
+            "pattern": "save.json",
+            "root": "WinAppDataLocalLow"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles/1"
+        },
+        {
+          "after": "27134504",
+          "before": "27058335",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796356992,
+          "before": 1796126073,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796357290,
+          "before": 1796126568,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "8123793721886460314",
+          "before": "2656175244600186304",
+          "op": "replace",
+          "path": "/depots/depots/4903221/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41744118,
+      "change_number": 41815358,
       "data": {
         "appinfo": {
           "common": {
@@ -750,6 +791,11 @@
                 "path": "Wasteland Paladins/Taskbound Saga",
                 "pattern": "kahraman_kayit.json",
                 "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "Wasteland Paladins/Taskbound Saga",
+                "pattern": "save.json",
+                "root": "WinAppDataLocalLow"
               }
             }
           }
@@ -757,9 +803,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27058335",
-              "timebuildupdated": 1796126073,
-              "timeupdated": 1796126568
+              "buildid": "27134504",
+              "timebuildupdated": 1796356992,
+              "timeupdated": 1796357290
             }
           },
           "depots": {
@@ -768,17 +814,17 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "2656175244600186304"
+                "public": "8123793721886460314"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T13:53:26.275Z",
+      "observed_at": "2026-12-04T09:23:17.921Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T13:53:26.275Z"
+  "updated_at": "2026-12-04T09:23:17.921Z"
 }

@@ -191,11 +191,84 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T09:23:17.921Z",
+      "change_number": 41818958,
+      "changes": [
+        {
+          "after": "28",
+          "before": "2",
+          "op": "replace",
+          "path": "/appinfo/common/genres/3"
+        },
+        {
+          "after": "2",
+          "before": "70",
+          "op": "replace",
+          "path": "/appinfo/common/genres/4"
+        },
+        {
+          "after": "70",
+          "op": "add",
+          "path": "/appinfo/common/genres/5"
+        },
+        {
+          "after": "1796250183",
+          "before": "1798704000",
+          "op": "replace",
+          "path": "/appinfo/common/steam_release_date"
+        },
+        {
+          "after": "1796362506",
+          "before": "1796248714",
+          "op": "replace",
+          "path": "/appinfo/common/store_asset_mtime"
+        },
+        {
+          "after": "27137029",
+          "before": "27120678",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796367895,
+          "before": 1796314073,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796368039,
+          "before": 1796314215,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "3090229375480869292",
+          "before": "5300372234219970421",
+          "op": "replace",
+          "path": "/depots/depots/4857792/manifests/public"
+        },
+        {
+          "after": "2601269248315992818",
+          "before": "3987659130556793569",
+          "op": "replace",
+          "path": "/depots/depots/4857793/manifests/public"
+        },
+        {
+          "after": "6905820071023350410",
+          "before": "8657915224746273376",
+          "op": "replace",
+          "path": "/depots/depots/4857794/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41793735,
+      "change_number": 41818958,
       "data": {
         "appinfo": {
           "common": {
@@ -225,8 +298,9 @@
               "0": "1",
               "1": "23",
               "2": "3",
-              "3": "2",
-              "4": "70"
+              "3": "28",
+              "4": "2",
+              "5": "70"
             },
             "header_image": {
               "english": "badf0feb2c4314121731b29adf6a7d6009323d89/header.jpg"
@@ -296,8 +370,8 @@
             "small_capsule": {
               "english": "dbc1a12999992014cdc6ef4acda0d92bb38e0749/capsule_231x87.jpg"
             },
-            "steam_release_date": "1798704000",
-            "store_asset_mtime": "1796248714",
+            "steam_release_date": "1796250183",
+            "store_asset_mtime": "1796362506",
             "store_tags": {
               "0": "9",
               "1": "122",
@@ -340,9 +414,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27120678",
-              "timebuildupdated": 1796314073,
-              "timeupdated": 1796314215
+              "buildid": "27137029",
+              "timebuildupdated": 1796367895,
+              "timeupdated": 1796368039
             }
           },
           "depots": {
@@ -351,7 +425,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "5300372234219970421"
+                "public": "3090229375480869292"
               }
             },
             "4857793": {
@@ -359,7 +433,7 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "3987659130556793569"
+                "public": "2601269248315992818"
               }
             },
             "4857794": {
@@ -367,17 +441,17 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "8657915224746273376"
+                "public": "6905820071023350410"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T19:38:14.109Z",
+      "observed_at": "2026-12-04T09:23:17.921Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T19:38:14.109Z"
+  "updated_at": "2026-12-04T09:23:17.921Z"
 }

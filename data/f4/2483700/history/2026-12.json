@@ -341,11 +341,68 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T09:23:17.921Z",
+      "change_number": 41821529,
+      "changes": [
+        {
+          "after": "2000",
+          "before": "4",
+          "op": "replace",
+          "path": "/appinfo/ufs/maxnumfiles"
+        },
+        {
+          "after": "500000000",
+          "before": "10000000",
+          "op": "replace",
+          "path": "/appinfo/ufs/quota"
+        },
+        {
+          "after": {
+            "path": "IndirectShine/HARMA/{64BitSteamID}/RunHistory",
+            "pattern": "*.es3",
+            "platforms": {
+              "1": "Windows"
+            },
+            "recursive": "1",
+            "root": "WinAppDataLocalLow"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles/1"
+        },
+        {
+          "after": "27138062",
+          "before": "26966361",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796372194,
+          "before": 1795761122,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796374236,
+          "before": 1795761423,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "3991001219772670378",
+          "before": "3270083156515696352",
+          "op": "replace",
+          "path": "/depots/depots/2483701/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41807181,
+      "change_number": 41821529,
       "data": {
         "appinfo": {
           "common": {
@@ -611,8 +668,8 @@
             "publisher": "Astrolabe Games"
           },
           "ufs": {
-            "maxnumfiles": "4",
-            "quota": "10000000",
+            "maxnumfiles": "2000",
+            "quota": "500000000",
             "savefiles": {
               "0": {
                 "path": "IndirectShine/HARMA/{64BitSteamID}",
@@ -621,6 +678,15 @@
                   "1": "Windows"
                 },
                 "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "IndirectShine/HARMA/{64BitSteamID}/RunHistory",
+                "pattern": "*.es3",
+                "platforms": {
+                  "1": "Windows"
+                },
+                "recursive": "1",
+                "root": "WinAppDataLocalLow"
               }
             }
           }
@@ -628,9 +694,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26966361",
-              "timebuildupdated": 1795761122,
-              "timeupdated": 1795761423
+              "buildid": "27138062",
+              "timebuildupdated": 1796372194,
+              "timeupdated": 1796374236
             }
           },
           "depots": {
@@ -639,17 +705,17 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "3270083156515696352"
+                "public": "3991001219772670378"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T22:38:07.961Z",
+      "observed_at": "2026-12-04T09:23:17.921Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T22:38:07.961Z"
+  "updated_at": "2026-12-04T09:23:17.921Z"
 }
