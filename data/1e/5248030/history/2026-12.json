@@ -449,11 +449,46 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T20:08:41.287Z",
+      "change_number": 41844670,
+      "changes": [
+        {
+          "after": "en",
+          "before": "en,zh-cn",
+          "op": "replace",
+          "path": "/appinfo/common/library_assets/library_hero"
+        },
+        {
+          "after": "en",
+          "before": "en,zh-cn",
+          "op": "replace",
+          "path": "/appinfo/common/library_assets/library_hero_blur"
+        },
+        {
+          "before": "8670516ba1de9a33cb1e05f0e41da074493a4902/library_hero_schinese.jpg",
+          "op": "remove",
+          "path": "/appinfo/common/library_assets_full/library_hero/image/schinese"
+        },
+        {
+          "before": "8670516ba1de9a33cb1e05f0e41da074493a4902/library_hero_schinese_2x.jpg",
+          "op": "remove",
+          "path": "/appinfo/common/library_assets_full/library_hero/image2x/schinese"
+        },
+        {
+          "before": "8670516ba1de9a33cb1e05f0e41da074493a4902/library_hero_blur_schinese.jpg",
+          "op": "remove",
+          "path": "/appinfo/common/library_assets_full/library_hero_blur/image/schinese"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41844349,
+      "change_number": 41844670,
       "data": {
         "appinfo": {
           "common": {
@@ -504,8 +539,8 @@
             "library_assets": {
               "library_capsule": "en,zh-cn",
               "library_header": "en,zh-cn",
-              "library_hero": "en,zh-cn",
-              "library_hero_blur": "en,zh-cn",
+              "library_hero": "en",
+              "library_hero_blur": "en",
               "library_logo": "en,zh-cn",
               "logo_position": {
                 "height_pct": "37.68885986523791",
@@ -536,18 +571,15 @@
               },
               "library_hero": {
                 "image": {
-                  "english": "d005c256c01ee2f66b2bb7ff3d2df81488bbc31c/library_hero.jpg",
-                  "schinese": "8670516ba1de9a33cb1e05f0e41da074493a4902/library_hero_schinese.jpg"
+                  "english": "d005c256c01ee2f66b2bb7ff3d2df81488bbc31c/library_hero.jpg"
                 },
                 "image2x": {
-                  "english": "d005c256c01ee2f66b2bb7ff3d2df81488bbc31c/library_hero_2x.jpg",
-                  "schinese": "8670516ba1de9a33cb1e05f0e41da074493a4902/library_hero_schinese_2x.jpg"
+                  "english": "d005c256c01ee2f66b2bb7ff3d2df81488bbc31c/library_hero_2x.jpg"
                 }
               },
               "library_hero_blur": {
                 "image": {
-                  "english": "d005c256c01ee2f66b2bb7ff3d2df81488bbc31c/library_hero_blur.jpg",
-                  "schinese": "8670516ba1de9a33cb1e05f0e41da074493a4902/library_hero_blur_schinese.jpg"
+                  "english": "d005c256c01ee2f66b2bb7ff3d2df81488bbc31c/library_hero_blur.jpg"
                 }
               },
               "library_logo": {
@@ -660,11 +692,11 @@
           }
         }
       },
-      "observed_at": "2026-12-04T19:53:24.428Z",
+      "observed_at": "2026-12-04T20:08:41.287Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T19:53:24.428Z"
+  "updated_at": "2026-12-04T20:08:41.287Z"
 }
