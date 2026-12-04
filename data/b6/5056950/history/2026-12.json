@@ -422,11 +422,100 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T10:23:23.466Z",
+      "change_number": 41820490,
+      "changes": [
+        {
+          "after": "54",
+          "before": "60",
+          "op": "replace",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": {
+            "buildid": "27134648",
+            "description": "beta",
+            "timebuildupdated": 1796357522,
+            "timeupdated": 1796357522
+          },
+          "op": "add",
+          "path": "/depots/branches/beta"
+        },
+        {
+          "before": {
+            "buildid": "25763520",
+            "description": "depricated node.js, babylon.js build",
+            "timebuildupdated": 1791324475,
+            "timeupdated": 1791324475
+          },
+          "op": "remove",
+          "path": "/depots/branches/electron"
+        },
+        {
+          "before": {
+            "buildid": "27128183",
+            "description": "c++ rebuild",
+            "timebuildupdated": 1796335415,
+            "timeupdated": 1796335415
+          },
+          "op": "remove",
+          "path": "/depots/branches/native"
+        },
+        {
+          "after": "7243916185535462108",
+          "op": "add",
+          "path": "/depots/depots/5056951/manifests/beta"
+        },
+        {
+          "before": "5040385834942501407",
+          "op": "remove",
+          "path": "/depots/depots/5056951/manifests/electron"
+        },
+        {
+          "before": "2173905277243685577",
+          "op": "remove",
+          "path": "/depots/depots/5056951/manifests/native"
+        },
+        {
+          "after": "8659334540518476352",
+          "op": "add",
+          "path": "/depots/depots/5056952/manifests/beta"
+        },
+        {
+          "before": "7057852168537508870",
+          "op": "remove",
+          "path": "/depots/depots/5056952/manifests/electron"
+        },
+        {
+          "before": "1022388542977985146",
+          "op": "remove",
+          "path": "/depots/depots/5056952/manifests/native"
+        },
+        {
+          "after": "2700272454719542614",
+          "op": "add",
+          "path": "/depots/depots/5056953/manifests/beta"
+        },
+        {
+          "before": "4436490759027432681",
+          "op": "remove",
+          "path": "/depots/depots/5056953/manifests/electron"
+        },
+        {
+          "before": "4436490759027432681",
+          "op": "remove",
+          "path": "/depots/depots/5056953/manifests/native"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41807648,
+      "change_number": 41820490,
       "data": {
         "appinfo": {
           "common": {
@@ -545,7 +634,7 @@
             "osextended": "macosapplesilicon",
             "oslist": "windows,macos,linux",
             "primary_genre": "1",
-            "review_percentage": "60",
+            "review_percentage": "54",
             "review_score": "5",
             "small_capsule": {
               "english": "9bd3093533b503a2440150ba5372daf75ebd4528/capsule_231x87.jpg"
@@ -602,17 +691,11 @@
         },
         "depots": {
           "branches": {
-            "electron": {
-              "buildid": "25763520",
-              "description": "depricated node.js, babylon.js build",
-              "timebuildupdated": 1791324475,
-              "timeupdated": 1791324475
-            },
-            "native": {
-              "buildid": "27128183",
-              "description": "c++ rebuild",
-              "timebuildupdated": 1796335415,
-              "timeupdated": 1796335415
+            "beta": {
+              "buildid": "27134648",
+              "description": "beta",
+              "timebuildupdated": 1796357522,
+              "timeupdated": 1796357522
             },
             "public": {
               "buildid": "27129027",
@@ -635,8 +718,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "electron": "5040385834942501407",
-                "native": "2173905277243685577",
+                "beta": "7243916185535462108",
                 "public": "2173905277243685577"
               }
             },
@@ -645,8 +727,7 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "electron": "7057852168537508870",
-                "native": "1022388542977985146",
+                "beta": "8659334540518476352",
                 "public": "1022388542977985146"
               }
             },
@@ -655,19 +736,18 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "electron": "4436490759027432681",
-                "native": "4436490759027432681",
+                "beta": "2700272454719542614",
                 "public": "2700272454719542614"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T22:53:14.687Z",
+      "observed_at": "2026-12-04T10:23:23.466Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T22:53:14.687Z"
+  "updated_at": "2026-12-04T10:23:23.466Z"
 }
