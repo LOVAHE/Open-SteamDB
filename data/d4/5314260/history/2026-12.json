@@ -316,11 +316,54 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T12:23:13.701Z",
+      "change_number": 41826308,
+      "changes": [
+        {
+          "after": "macos64,macosapplesilicon",
+          "before": "",
+          "op": "replace",
+          "path": "/appinfo/common/osextended"
+        },
+        {
+          "after": "windows,macos",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "27082307",
+          "before": "26402149",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796200280,
+          "before": 1793698812,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796382808,
+          "before": 1793698936,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "4205650772889256290",
+          "op": "add",
+          "path": "/depots/depots/5314262/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41734447,
+      "change_number": 41826308,
       "data": {
         "appinfo": {
           "common": {
@@ -421,8 +464,8 @@
             },
             "name": "Freakopoly",
             "osarch": "64",
-            "osextended": "",
-            "oslist": "windows",
+            "osextended": "macos64,macosapplesilicon",
+            "oslist": "windows,macos",
             "primary_genre": "4",
             "small_capsule": {
               "english": "e3a5cab9cd75ad9fa936049fb337e7435a60ea5e/capsule_231x87.jpg"
@@ -592,9 +635,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26402149",
-              "timebuildupdated": 1793698812,
-              "timeupdated": 1793698936
+              "buildid": "27082307",
+              "timebuildupdated": 1796200280,
+              "timeupdated": 1796382808
             }
           },
           "depots": {
@@ -618,16 +661,18 @@
               "config": {
                 "oslist": "macos"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "4205650772889256290"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T09:08:28.075Z",
+      "observed_at": "2026-12-04T12:23:13.701Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T09:08:28.075Z"
+  "updated_at": "2026-12-04T12:23:13.701Z"
 }
