@@ -1,8 +1,8 @@
 {
   "appid": 4404570,
   "source": "steam_pics",
-  "updated_at": "2026-11-26T05:08:54.187Z",
-  "change_number": 41496004,
+  "updated_at": "2026-12-04T22:38:20.101Z",
+  "change_number": 41849335,
   "data": {
     "common": {
       "associations": {
@@ -184,8 +184,24 @@
       "installdir": "Eternal Rift Defense"
     },
     "ufs": {
-      "maxnumfiles": "0",
-      "quota": "0"
+      "maxnumfiles": "100",
+      "quota": "268435456",
+      "rootoverrides": {
+        "0": {
+          "addpath": "",
+          "os": "MacOS",
+          "oscompare": "=",
+          "root": "WinAppDataRoaming",
+          "useinstead": "MacAppSupport"
+        }
+      },
+      "savefiles": {
+        "0": {
+          "path": "Godot/app_userdata/Eternal Rift Defense/steam_cloud/{64BitSteamID}",
+          "pattern": "*.save",
+          "root": "WinAppDataRoaming"
+        }
+      }
     }
   }
 }
