@@ -230,11 +230,49 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T13:38:38.297Z",
+      "change_number": 41810792,
+      "changes": [
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/category/category_23"
+        },
+        {
+          "after": {
+            "maxnumfiles": "100",
+            "quota": "50000000",
+            "savefiles": {
+              "0": {
+                "path": "Raven Productions/Uncle Tony's Spooky Toyland/Saves",
+                "pattern": "*.sjson",
+                "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "Raven Productions/Uncle Tony's Spooky Toyland/Saves",
+                "pattern": "*.bak",
+                "root": "WinAppDataLocalLow"
+              },
+              "2": {
+                "path": "Raven Productions/Uncle Tony's Spooky Toyland",
+                "pattern": "achievements.json",
+                "root": "WinAppDataLocalLow"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41808916,
+      "change_number": 41810792,
       "data": {
         "appinfo": {
           "common": {
@@ -251,6 +289,7 @@
             "category": {
               "category_2": "1",
               "category_22": "1",
+              "category_23": "1",
               "category_28": "1",
               "category_55": "1",
               "category_62": "1"
@@ -406,6 +445,27 @@
           "extended": {
             "developer": "Omar Hidoussi",
             "publisher": "Raven Productions"
+          },
+          "ufs": {
+            "maxnumfiles": "100",
+            "quota": "50000000",
+            "savefiles": {
+              "0": {
+                "path": "Raven Productions/Uncle Tony's Spooky Toyland/Saves",
+                "pattern": "*.sjson",
+                "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "Raven Productions/Uncle Tony's Spooky Toyland/Saves",
+                "pattern": "*.bak",
+                "root": "WinAppDataLocalLow"
+              },
+              "2": {
+                "path": "Raven Productions/Uncle Tony's Spooky Toyland",
+                "pattern": "achievements.json",
+                "root": "WinAppDataLocalLow"
+              }
+            }
           }
         },
         "depots": {
@@ -444,11 +504,11 @@
           }
         }
       },
-      "observed_at": "2026-12-03T23:38:23.836Z",
+      "observed_at": "2026-12-04T13:38:38.297Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T23:38:23.836Z"
+  "updated_at": "2026-12-04T13:38:38.297Z"
 }

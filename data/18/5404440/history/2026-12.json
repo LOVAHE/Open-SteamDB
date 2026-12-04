@@ -225,11 +225,60 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-04T13:38:38.297Z",
+      "change_number": 41830867,
+      "changes": [
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/category/category_23"
+        },
+        {
+          "after": "100",
+          "op": "add",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "7",
+          "op": "add",
+          "path": "/appinfo/common/review_score"
+        },
+        {
+          "after": "1796390757",
+          "before": "1793732281",
+          "op": "replace",
+          "path": "/appinfo/common/store_asset_mtime"
+        },
+        {
+          "after": {
+            "maxnumfiles": "20",
+            "quota": "10000000",
+            "savefiles": {
+              "0": {
+                "path": "HollowMade/Perfectly Folded Demo/Demo",
+                "pattern": "clothsave.dat*",
+                "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "HollowMade/Perfectly Folded Demo/Demo",
+                "pattern": "teaching.json",
+                "root": "WinAppDataLocalLow"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41719685,
+      "change_number": 41830867,
       "data": {
         "appinfo": {
           "common": {
@@ -245,6 +294,7 @@
             },
             "category": {
               "category_2": "1",
+              "category_23": "1",
               "category_28": "1",
               "category_55": "1",
               "category_56": "1",
@@ -329,11 +379,13 @@
             "oslist": "windows",
             "parent": "5136810",
             "primary_genre": "28",
+            "review_percentage": "100",
+            "review_score": "7",
             "small_capsule": {
               "english": "e08d86a7788fca00c1a13022c59b651d9aace8b2/capsule_231x87.jpg"
             },
             "steam_release_date": "1793730976",
-            "store_asset_mtime": "1793732281",
+            "store_asset_mtime": "1796390757",
             "supported_languages": {
               "english": {
                 "full_audio": "true",
@@ -349,6 +401,22 @@
           "extended": {
             "developer": "Hollow made",
             "publisher": "Hollow made"
+          },
+          "ufs": {
+            "maxnumfiles": "20",
+            "quota": "10000000",
+            "savefiles": {
+              "0": {
+                "path": "HollowMade/Perfectly Folded Demo/Demo",
+                "pattern": "clothsave.dat*",
+                "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "HollowMade/Perfectly Folded Demo/Demo",
+                "pattern": "teaching.json",
+                "root": "WinAppDataLocalLow"
+              }
+            }
           }
         },
         "depots": {
@@ -368,11 +436,11 @@
           }
         }
       },
-      "observed_at": "2026-12-02T12:08:17.032Z",
+      "observed_at": "2026-12-04T13:38:38.297Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T12:08:17.032Z"
+  "updated_at": "2026-12-04T13:38:38.297Z"
 }
