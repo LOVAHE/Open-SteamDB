@@ -165,11 +165,58 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T19:08:05.085Z",
+      "change_number": 41874102,
+      "changes": [
+        {
+          "after": "100",
+          "op": "add",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "7",
+          "op": "add",
+          "path": "/appinfo/common/review_score"
+        },
+        {
+          "after": "1794931840",
+          "op": "add",
+          "path": "/appinfo/common/steam_release_date"
+        },
+        {
+          "after": "27171313",
+          "before": "26929942",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796496821,
+          "before": 1795635862,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796496880,
+          "before": 1795635951,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "3070960386570942795",
+          "before": "4849890405674926582",
+          "op": "replace",
+          "path": "/depots/depots/5576531/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41671780,
+      "change_number": 41874102,
       "data": {
         "appinfo": {
           "common": {
@@ -256,9 +303,12 @@
             "oslist": "windows",
             "parent": "3456640",
             "primary_genre": "2",
+            "review_percentage": "100",
+            "review_score": "7",
             "small_capsule": {
               "english": "b201f6252053c93c004a884a1a4d6a9e0bf4d208/capsule_231x87.jpg"
             },
+            "steam_release_date": "1794931840",
             "store_asset_mtime": "1794009046",
             "supported_languages": {
               "english": {
@@ -278,9 +328,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26929942",
-              "timebuildupdated": 1795635862,
-              "timeupdated": 1795635951
+              "buildid": "27171313",
+              "timebuildupdated": 1796496821,
+              "timeupdated": 1796496880
             }
           },
           "depots": {
@@ -302,17 +352,17 @@
             },
             "5576531": {
               "manifests": {
-                "public": "4849890405674926582"
+                "public": "3070960386570942795"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-01T14:38:29.390Z",
+      "observed_at": "2026-12-05T19:08:05.085Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-01T14:38:29.390Z"
+  "updated_at": "2026-12-05T19:08:05.085Z"
 }

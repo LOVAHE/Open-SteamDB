@@ -417,11 +417,69 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T19:08:05.085Z",
+      "change_number": 41874393,
+      "changes": [
+        {
+          "after": {
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/polish"
+        },
+        {
+          "after": {
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/russian"
+        },
+        {
+          "after": "27171390",
+          "before": "27168442",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796497199,
+          "before": 1796483618,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796497716,
+          "before": 1796495121,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "532001709070053648",
+          "before": "6074632754599349191",
+          "op": "replace",
+          "path": "/depots/depots/5549741/manifests/public"
+        },
+        {
+          "after": "2037438552351296714",
+          "before": "921320394103902052",
+          "op": "replace",
+          "path": "/depots/depots/5549742/manifests/public"
+        },
+        {
+          "after": "5910262643732794203",
+          "before": "7128623138291674253",
+          "op": "replace",
+          "path": "/depots/depots/5549743/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41873538,
+      "change_number": 41874393,
       "data": {
         "appinfo": {
           "common": {
@@ -579,6 +637,12 @@
               "latam": {
                 "supported": "true"
               },
+              "polish": {
+                "supported": "true"
+              },
+              "russian": {
+                "supported": "true"
+              },
               "schinese": {
                 "supported": "true"
               }
@@ -622,9 +686,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27168442",
-              "timebuildupdated": 1796483618,
-              "timeupdated": 1796495121
+              "buildid": "27171390",
+              "timebuildupdated": 1796497199,
+              "timeupdated": 1796497716
             }
           },
           "depots": {
@@ -633,7 +697,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "6074632754599349191"
+                "public": "532001709070053648"
               }
             },
             "5549742": {
@@ -641,7 +705,7 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "921320394103902052"
+                "public": "2037438552351296714"
               }
             },
             "5549743": {
@@ -649,17 +713,17 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "7128623138291674253"
+                "public": "5910262643732794203"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-05T18:28:22.274Z",
+      "observed_at": "2026-12-05T19:08:05.085Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-05T18:28:22.274Z"
+  "updated_at": "2026-12-05T19:08:05.085Z"
 }
