@@ -363,11 +363,80 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T13:08:15.318Z",
+      "change_number": 41866524,
+      "changes": [
+        {
+          "after": "96",
+          "before": "95",
+          "op": "replace",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "9",
+          "before": "8",
+          "op": "replace",
+          "path": "/appinfo/common/review_score"
+        },
+        {
+          "after": "493",
+          "before": "4252",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/10"
+        },
+        {
+          "after": "4252",
+          "before": "1697",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/11"
+        },
+        {
+          "after": "1697",
+          "before": "7926",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/12"
+        },
+        {
+          "after": "7926",
+          "before": "493",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/9"
+        },
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/workshop_visible"
+        },
+        {
+          "after": {
+            "buildid": "27158985",
+            "description": "The next build, before everyone gets it",
+            "timebuildupdated": 1796434670,
+            "timeupdated": 1796434730
+          },
+          "op": "add",
+          "path": "/depots/branches/staging"
+        },
+        {
+          "after": "1746332874065885751",
+          "op": "add",
+          "path": "/depots/depots/5275591/manifests/staging"
+        },
+        {
+          "after": "5129012152233784078",
+          "op": "add",
+          "path": "/depots/depots/5275592/manifests/staging"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41850555,
+      "change_number": 41866524,
       "data": {
         "appinfo": {
           "common": {
@@ -466,8 +535,8 @@
             "osextended": "macosapplesilicon",
             "oslist": "windows,macos",
             "primary_genre": "28",
-            "review_percentage": "95",
-            "review_score": "8",
+            "review_percentage": "96",
+            "review_score": "9",
             "small_capsule": {
               "english": "4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg"
             },
@@ -483,10 +552,10 @@
               "6": "4191",
               "7": "1643",
               "8": "4305",
-              "9": "493",
-              "10": "4252",
-              "11": "1697",
-              "12": "7926",
+              "9": "7926",
+              "10": "493",
+              "11": "4252",
+              "12": "1697",
               "13": "5363",
               "14": "30358",
               "15": "7622",
@@ -572,7 +641,8 @@
                 "supported": "true"
               }
             },
-            "type": "Game"
+            "type": "Game",
+            "workshop_visible": "1"
           },
           "config": {
             "installdir": "Dirt Town"
@@ -638,6 +708,12 @@
               "buildid": "27140130",
               "timebuildupdated": 1796378407,
               "timeupdated": 1796381335
+            },
+            "staging": {
+              "buildid": "27158985",
+              "description": "The next build, before everyone gets it",
+              "timebuildupdated": 1796434670,
+              "timeupdated": 1796434730
             }
           },
           "depots": {
@@ -647,7 +723,8 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "3807830766563725620"
+                "public": "3807830766563725620",
+                "staging": "1746332874065885751"
               }
             },
             "5275592": {
@@ -656,17 +733,18 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "4250037265893144471"
+                "public": "4250037265893144471",
+                "staging": "5129012152233784078"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-04T23:23:22.280Z",
+      "observed_at": "2026-12-05T13:08:15.318Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T23:23:22.280Z"
+  "updated_at": "2026-12-05T13:08:15.318Z"
 }
