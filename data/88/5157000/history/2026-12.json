@@ -251,11 +251,34 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T12:38:11.307Z",
+      "change_number": 41864003,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27165236",
+            "description": "Public online co-op playtest for 2–3 players. Invite your friends and help us find bugs!",
+            "timebuildupdated": 1796467877,
+            "timeupdated": 1796467899
+          },
+          "op": "add",
+          "path": "/depots/branches/coop-playtest"
+        },
+        {
+          "after": "4167553540441424443",
+          "op": "add",
+          "path": "/depots/depots/5157001/manifests/coop-playtest"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41805076,
+      "change_number": 41864003,
       "data": {
         "appinfo": {
           "common": {
@@ -464,6 +487,12 @@
         },
         "depots": {
           "branches": {
+            "coop-playtest": {
+              "buildid": "27165236",
+              "description": "Public online co-op playtest for 2–3 players. Invite your friends and help us find bugs!",
+              "timebuildupdated": 1796467877,
+              "timeupdated": 1796467899
+            },
             "local": {
               "buildid": "24877056",
               "description": "Local Content Server",
@@ -479,6 +508,7 @@
           "depots": {
             "5157001": {
               "manifests": {
+                "coop-playtest": "4167553540441424443",
                 "local": "8780014738349997223",
                 "public": "5580733538017398911"
               }
@@ -486,11 +516,11 @@
           }
         }
       },
-      "observed_at": "2026-12-03T22:08:32.361Z",
+      "observed_at": "2026-12-05T12:38:11.307Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T22:08:32.361Z"
+  "updated_at": "2026-12-05T12:38:11.307Z"
 }

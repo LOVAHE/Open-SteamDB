@@ -337,11 +337,55 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T12:38:11.307Z",
+      "change_number": 41865801,
+      "changes": [
+        {
+          "after": {
+            "path": "Skollheim/Secret Shelf/saves",
+            "pattern": "*.json",
+            "platforms": {
+              "1": "Windows"
+            },
+            "root": "WinAppDataLocalLow"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles/1"
+        },
+        {
+          "after": "27165801",
+          "before": "27156457",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796471035,
+          "before": 1796425047,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796471262,
+          "before": 1796425221,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "8984217416568796130",
+          "before": "2904702523640621833",
+          "op": "replace",
+          "path": "/depots/depots/5127891/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41850181,
+      "change_number": 41865801,
       "data": {
         "appinfo": {
           "common": {
@@ -573,6 +617,14 @@
                   "1": "Windows"
                 },
                 "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "Skollheim/Secret Shelf/saves",
+                "pattern": "*.json",
+                "platforms": {
+                  "1": "Windows"
+                },
+                "root": "WinAppDataLocalLow"
               }
             }
           }
@@ -586,26 +638,26 @@
               "timeupdated": 1793633206
             },
             "public": {
-              "buildid": "27156457",
-              "timebuildupdated": 1796425047,
-              "timeupdated": 1796425221
+              "buildid": "27165801",
+              "timebuildupdated": 1796471035,
+              "timeupdated": 1796471262
             }
           },
           "depots": {
             "5127891": {
               "manifests": {
                 "beta": "420950533036209664",
-                "public": "2904702523640621833"
+                "public": "8984217416568796130"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-04T23:08:37.998Z",
+      "observed_at": "2026-12-05T12:38:11.307Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T23:08:37.998Z"
+  "updated_at": "2026-12-05T12:38:11.307Z"
 }

@@ -263,11 +263,72 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T12:38:11.307Z",
+      "change_number": 41865295,
+      "changes": [
+        {
+          "after": "96",
+          "before": "95",
+          "op": "replace",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/workshop_visible"
+        },
+        {
+          "after": "200",
+          "before": "0",
+          "op": "replace",
+          "path": "/appinfo/ufs/maxnumfiles"
+        },
+        {
+          "after": "40000000",
+          "before": "0",
+          "op": "replace",
+          "path": "/appinfo/ufs/quota"
+        },
+        {
+          "after": "27165063",
+          "before": "27136194",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796466959,
+          "before": 1796364280,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796467042,
+          "before": 1796364479,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6287813024258072882",
+          "before": "4581829091357246826",
+          "op": "replace",
+          "path": "/depots/depots/5135871/manifests/public"
+        },
+        {
+          "after": "3382299250847312863",
+          "before": "6141360789028861176",
+          "op": "replace",
+          "path": "/depots/depots/5135872/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41826004,
+      "change_number": 41865295,
       "data": {
         "appinfo": {
           "common": {
@@ -372,7 +433,7 @@
             "osextended": "macos64,macosapplesilicon",
             "oslist": "windows,macos",
             "primary_genre": "4",
-            "review_percentage": "95",
+            "review_percentage": "96",
             "review_score": "8",
             "small_capsule": {
               "english": "e7a28cb741f1a1267e39bf96af4e80c153a7bcd8/capsule_231x87.jpg",
@@ -409,7 +470,8 @@
                 "supported": "true"
               }
             },
-            "type": "Game"
+            "type": "Game",
+            "workshop_visible": "1"
           },
           "config": {
             "installdir": "胡来！文字麻将"
@@ -419,16 +481,16 @@
             "publisher": "探岛工作室"
           },
           "ufs": {
-            "maxnumfiles": "0",
-            "quota": "0"
+            "maxnumfiles": "200",
+            "quota": "40000000"
           }
         },
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27136194",
-              "timebuildupdated": 1796364280,
-              "timeupdated": 1796364479
+              "buildid": "27165063",
+              "timebuildupdated": 1796466959,
+              "timeupdated": 1796467042
             }
           },
           "depots": {
@@ -437,7 +499,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "4581829091357246826"
+                "public": "6287813024258072882"
               }
             },
             "5135872": {
@@ -445,17 +507,17 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "6141360789028861176"
+                "public": "3382299250847312863"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-04T11:53:23.897Z",
+      "observed_at": "2026-12-05T12:38:11.307Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T11:53:23.897Z"
+  "updated_at": "2026-12-05T12:38:11.307Z"
 }
