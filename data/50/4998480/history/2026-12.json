@@ -257,11 +257,51 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T17:23:14.423Z",
+      "change_number": 41872218,
+      "changes": [
+        {
+          "after": {
+            "0": {
+              "addpath": ".local/share/",
+              "os": "Linux",
+              "oscompare": "=",
+              "root": "WinAppDataRoaming",
+              "useinstead": "LinuxHome"
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides"
+        },
+        {
+          "before": {
+            "1": "Windows"
+          },
+          "op": "remove",
+          "path": "/appinfo/ufs/savefiles/0/platforms"
+        },
+        {
+          "before": {
+            "path": ".local/share/Goblinfall",
+            "pattern": "*.cfg",
+            "platforms": {
+              "1": "Linux"
+            },
+            "root": "LinuxHome"
+          },
+          "op": "remove",
+          "path": "/appinfo/ufs/savefiles/1"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41864822,
+      "change_number": 41872218,
       "data": {
         "appinfo": {
           "common": {
@@ -418,22 +458,20 @@
           "ufs": {
             "maxnumfiles": "1000",
             "quota": "400000000",
+            "rootoverrides": {
+              "0": {
+                "addpath": ".local/share/",
+                "os": "Linux",
+                "oscompare": "=",
+                "root": "WinAppDataRoaming",
+                "useinstead": "LinuxHome"
+              }
+            },
             "savefiles": {
               "0": {
                 "path": "Goblinfall",
                 "pattern": "*.cfg",
-                "platforms": {
-                  "1": "Windows"
-                },
                 "root": "WinAppDataRoaming"
-              },
-              "1": {
-                "path": ".local/share/Goblinfall",
-                "pattern": "*.cfg",
-                "platforms": {
-                  "1": "Linux"
-                },
-                "root": "LinuxHome"
               }
             }
           }
@@ -467,11 +505,11 @@
           }
         }
       },
-      "observed_at": "2026-12-05T12:53:12.472Z",
+      "observed_at": "2026-12-05T17:23:14.423Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-05T12:53:12.472Z"
+  "updated_at": "2026-12-05T17:23:14.423Z"
 }

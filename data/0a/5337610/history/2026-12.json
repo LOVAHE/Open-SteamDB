@@ -209,11 +209,55 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T17:23:14.423Z",
+      "change_number": 41871906,
+      "changes": [
+        {
+          "after": "27170029",
+          "before": "27154625",
+          "op": "replace",
+          "path": "/depots/branches/mac-test/buildid"
+        },
+        {
+          "after": 1796490611,
+          "before": 1796418818,
+          "op": "replace",
+          "path": "/depots/branches/mac-test/timebuildupdated"
+        },
+        {
+          "after": 1796490611,
+          "before": 1796418818,
+          "op": "replace",
+          "path": "/depots/branches/mac-test/timeupdated"
+        },
+        {
+          "after": "7008298606900136116",
+          "before": "2470891241641692549",
+          "op": "replace",
+          "path": "/depots/depots/5337612/manifests/mac-test"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "linux"
+            },
+            "manifests": {
+              "mac-test": "1472423001471226039"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/5337613"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41855702,
+      "change_number": 41871906,
       "data": {
         "appinfo": {
           "common": {
@@ -346,10 +390,10 @@
         "depots": {
           "branches": {
             "mac-test": {
-              "buildid": "27154625",
+              "buildid": "27170029",
               "description": "mac-test",
-              "timebuildupdated": 1796418818,
-              "timeupdated": 1796418818
+              "timebuildupdated": 1796490611,
+              "timeupdated": 1796490611
             },
             "public": {
               "buildid": "26932329",
@@ -372,17 +416,25 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "mac-test": "2470891241641692549"
+                "mac-test": "7008298606900136116"
+              }
+            },
+            "5337613": {
+              "config": {
+                "oslist": "linux"
+              },
+              "manifests": {
+                "mac-test": "1472423001471226039"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-05T14:38:07.664Z",
+      "observed_at": "2026-12-05T17:23:14.423Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-05T14:38:07.664Z"
+  "updated_at": "2026-12-05T17:23:14.423Z"
 }

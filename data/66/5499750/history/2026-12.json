@@ -320,11 +320,61 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T17:23:14.423Z",
+      "change_number": 41870301,
+      "changes": [
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/category/category_22"
+        },
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/community_visible_stats"
+        },
+        {
+          "after": {
+            "english": "1",
+            "schinese": "1"
+          },
+          "op": "add",
+          "path": "/appinfo/common/languages"
+        },
+        {
+          "after": "27169009",
+          "before": "27113482",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796486139,
+          "before": 1796295686,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796486325,
+          "before": 1796297726,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "3732132560151581911",
+          "before": "2374350505495798594",
+          "op": "replace",
+          "path": "/depots/depots/5499751/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41784070,
+      "change_number": 41870301,
       "data": {
         "appinfo": {
           "common": {
@@ -341,6 +391,7 @@
             "category": {
               "category_1": "1",
               "category_2": "1",
+              "category_22": "1",
               "category_23": "1",
               "category_24": "1",
               "category_28": "1",
@@ -355,6 +406,7 @@
             },
             "clienticon": "b2b19f04057ec35453ffac1c64bda7c3265dcc26",
             "community_hub_visible": "1",
+            "community_visible_stats": "1",
             "controller_support": "full",
             "genres": {
               "0": "4",
@@ -365,6 +417,10 @@
               "english": "72f312934660aa29a3607064820f75086b89a90b/header.jpg"
             },
             "icon": "26205d9c4a6bab914e24064ae46eaa8dfaa0961c",
+            "languages": {
+              "english": "1",
+              "schinese": "1"
+            },
             "library_assets": {
               "library_capsule": "en",
               "library_header": "en",
@@ -502,9 +558,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27113482",
-              "timebuildupdated": 1796295686,
-              "timeupdated": 1796297726
+              "buildid": "27169009",
+              "timebuildupdated": 1796486139,
+              "timeupdated": 1796486325
             }
           },
           "depots": {
@@ -514,17 +570,17 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "2374350505495798594"
+                "public": "3732132560151581911"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T21:53:40.369Z",
+      "observed_at": "2026-12-05T17:23:14.423Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T21:53:40.369Z"
+  "updated_at": "2026-12-05T17:23:14.423Z"
 }

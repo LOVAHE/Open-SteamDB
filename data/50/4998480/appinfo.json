@@ -1,8 +1,8 @@
 {
   "appid": 4998480,
   "source": "steam_pics",
-  "updated_at": "2026-12-05T12:53:12.472Z",
-  "change_number": 41864822,
+  "updated_at": "2026-12-05T17:23:14.423Z",
+  "change_number": 41872218,
   "data": {
     "common": {
       "associations": {
@@ -158,22 +158,20 @@
     "ufs": {
       "maxnumfiles": "1000",
       "quota": "400000000",
+      "rootoverrides": {
+        "0": {
+          "addpath": ".local/share/",
+          "os": "Linux",
+          "oscompare": "=",
+          "root": "WinAppDataRoaming",
+          "useinstead": "LinuxHome"
+        }
+      },
       "savefiles": {
         "0": {
           "path": "Goblinfall",
           "pattern": "*.cfg",
-          "platforms": {
-            "1": "Windows"
-          },
           "root": "WinAppDataRoaming"
-        },
-        "1": {
-          "path": ".local/share/Goblinfall",
-          "pattern": "*.cfg",
-          "platforms": {
-            "1": "Linux"
-          },
-          "root": "LinuxHome"
         }
       }
     }
