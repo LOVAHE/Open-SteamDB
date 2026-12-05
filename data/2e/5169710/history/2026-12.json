@@ -377,11 +377,36 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T20:23:22.648Z",
+      "change_number": 41875603,
+      "changes": [
+        {
+          "after": {
+            "oslist": "windows"
+          },
+          "op": "add",
+          "path": "/depots/depots/5169711/config"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "macos"
+            },
+            "manifests": {}
+          },
+          "op": "add",
+          "path": "/depots/depots/5169712"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41860998,
+      "change_number": 41875603,
       "data": {
         "appinfo": {
           "common": {
@@ -599,18 +624,27 @@
           },
           "depots": {
             "5169711": {
+              "config": {
+                "oslist": "windows"
+              },
               "manifests": {
                 "public": "5221172656019645828"
               }
+            },
+            "5169712": {
+              "config": {
+                "oslist": "macos"
+              },
+              "manifests": {}
             }
           }
         }
       },
-      "observed_at": "2026-12-05T12:38:11.307Z",
+      "observed_at": "2026-12-05T20:23:22.648Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-05T12:38:11.307Z"
+  "updated_at": "2026-12-05T20:23:22.648Z"
 }
