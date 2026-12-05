@@ -306,11 +306,35 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T22:53:02.283Z",
+      "change_number": 41878890,
+      "changes": [
+        {
+          "after": "windows,macos,linux",
+          "before": "windows,linux",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "macos"
+            },
+            "manifests": {}
+          },
+          "op": "add",
+          "path": "/depots/depots/4165683"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41843613,
+      "change_number": 41878890,
       "data": {
         "appinfo": {
           "common": {
@@ -417,7 +441,7 @@
             "name": "Dices golf",
             "osarch": "",
             "osextended": "",
-            "oslist": "windows,linux",
+            "oslist": "windows,macos,linux",
             "primary_genre": "23",
             "small_capsule": {
               "english": "fc13fe02d1885400047c1af7118b03de96bf2ed9/capsule_231x87.jpg"
@@ -541,15 +565,21 @@
               "manifests": {
                 "public": "556738768207364189"
               }
+            },
+            "4165683": {
+              "config": {
+                "oslist": "macos"
+              },
+              "manifests": {}
             }
           }
         }
       },
-      "observed_at": "2026-12-04T19:38:19.414Z",
+      "observed_at": "2026-12-05T22:53:02.283Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T19:38:19.414Z"
+  "updated_at": "2026-12-05T22:53:02.283Z"
 }
