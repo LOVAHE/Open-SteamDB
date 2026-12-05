@@ -297,11 +297,60 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T13:38:31.359Z",
+      "change_number": 41859386,
+      "changes": [
+        {
+          "after": "5540090,5685090",
+          "before": "5540090",
+          "op": "replace",
+          "path": "/appinfo/extended/listofdlc"
+        },
+        {
+          "after": "27162227",
+          "before": "27106517",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796450573,
+          "before": 1796272032,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796451188,
+          "before": 1796274832,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "4452441929206076297",
+          "before": "5099039810069696924",
+          "op": "replace",
+          "path": "/depots/depots/5335851/manifests/public"
+        },
+        {
+          "after": "3398060283326101662",
+          "before": "2001690345087564713",
+          "op": "replace",
+          "path": "/depots/depots/5335852/manifests/public"
+        },
+        {
+          "after": "7761455614610754009",
+          "op": "add",
+          "path": "/depots/depots/5685090/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41772843,
+      "change_number": 41859386,
       "data": {
         "appinfo": {
           "common": {
@@ -462,7 +511,7 @@
           "extended": {
             "developer": "Peter",
             "homepage": "https://idle-abyss.com/",
-            "listofdlc": "5540090",
+            "listofdlc": "5540090,5685090",
             "publisher": "Mirako"
           },
           "ufs": {
@@ -499,9 +548,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27106517",
-              "timebuildupdated": 1796272032,
-              "timeupdated": 1796274832
+              "buildid": "27162227",
+              "timebuildupdated": 1796450573,
+              "timeupdated": 1796451188
             }
           },
           "depots": {
@@ -518,7 +567,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "5099039810069696924"
+                "public": "4452441929206076297"
               }
             },
             "5335852": {
@@ -526,7 +575,7 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "2001690345087564713"
+                "public": "3398060283326101662"
               }
             },
             "5540090": {
@@ -537,16 +586,18 @@
             },
             "5685090": {
               "dlcappid": 5685090,
-              "manifests": {}
+              "manifests": {
+                "public": "7761455614610754009"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T19:53:22.485Z",
+      "observed_at": "2026-12-05T13:38:31.359Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T19:53:22.485Z"
+  "updated_at": "2026-12-05T13:38:31.359Z"
 }
