@@ -166,11 +166,83 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T18:28:22.274Z",
+      "change_number": 41872998,
+      "changes": [
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/category/category_23"
+        },
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/community_visible_stats"
+        },
+        {
+          "after": {
+            "english": "1",
+            "spanish": "1"
+          },
+          "op": "add",
+          "path": "/appinfo/common/languages"
+        },
+        {
+          "after": {
+            "maxnumfiles": "12",
+            "quota": "10000000",
+            "savefiles": {
+              "0": {
+                "path": "HuesiDev/The Eternal Mushroom/SteamProfiles/{Steam3AccountID}",
+                "pattern": "progress.json",
+                "recursive": "1",
+                "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "HuesiDev/The Eternal Mushroom/SteamProfiles/{Steam3AccountID}",
+                "pattern": "progress.json.bak",
+                "recursive": "1",
+                "root": "WinAppDataLocalLow"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs"
+        },
+        {
+          "after": "27169613",
+          "before": "27113982",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796488876,
+          "before": 1796297057,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796488978,
+          "before": 1796297414,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6403218574513226458",
+          "before": "1798045691116748348",
+          "op": "replace",
+          "path": "/depots/depots/5530931/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41800263,
+      "change_number": 41872998,
       "data": {
         "appinfo": {
           "common": {
@@ -186,10 +258,12 @@
             },
             "category": {
               "category_2": "1",
+              "category_23": "1",
               "category_62": "1"
             },
             "clienticon": "61b0d2adfef23e9c300cb24059224c1f7ba32fc7",
             "community_hub_visible": "1",
+            "community_visible_stats": "1",
             "genres": {
               "0": "25",
               "1": "4",
@@ -200,6 +274,10 @@
               "english": "eef8279cc2f4a3c5fdba2e98cda7feb606ac8d2c/header.jpg"
             },
             "icon": "3ca7d7542ff7e6b72d54aec10ce271284755687a",
+            "languages": {
+              "english": "1",
+              "spanish": "1"
+            },
             "library_assets": {
               "library_capsule": "en",
               "library_header": "en",
@@ -304,30 +382,48 @@
           "extended": {
             "developer": "HuesiDev",
             "publisher": "HuesiDev"
+          },
+          "ufs": {
+            "maxnumfiles": "12",
+            "quota": "10000000",
+            "savefiles": {
+              "0": {
+                "path": "HuesiDev/The Eternal Mushroom/SteamProfiles/{Steam3AccountID}",
+                "pattern": "progress.json",
+                "recursive": "1",
+                "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "HuesiDev/The Eternal Mushroom/SteamProfiles/{Steam3AccountID}",
+                "pattern": "progress.json.bak",
+                "recursive": "1",
+                "root": "WinAppDataLocalLow"
+              }
+            }
           }
         },
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27113982",
-              "timebuildupdated": 1796297057,
-              "timeupdated": 1796297414
+              "buildid": "27169613",
+              "timebuildupdated": 1796488876,
+              "timeupdated": 1796488978
             }
           },
           "depots": {
             "5530931": {
               "manifests": {
-                "public": "1798045691116748348"
+                "public": "6403218574513226458"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T22:53:14.687Z",
+      "observed_at": "2026-12-05T18:28:22.274Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T22:53:14.687Z"
+  "updated_at": "2026-12-05T18:28:22.274Z"
 }
