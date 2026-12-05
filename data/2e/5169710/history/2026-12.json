@@ -459,11 +459,43 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T22:08:28.929Z",
+      "change_number": 41877993,
+      "changes": [
+        {
+          "after": "81",
+          "before": "82",
+          "op": "replace",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": {
+            "0": {
+              "os": "MacOS",
+              "oscompare": "=",
+              "pathtransforms": {
+                "0": {
+                  "find": "Longtail Worlds/Witchkeeping/saves-full",
+                  "replace": "com.longtailworlds.witchkeeping/saves-full"
+                }
+              },
+              "root": "WinAppDataLocalLow",
+              "useinstead": "MacAppSupport"
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41877624,
+      "change_number": 41877993,
       "data": {
         "appinfo": {
           "common": {
@@ -570,7 +602,7 @@
             "osextended": "macos64,macosapplesilicon",
             "oslist": "windows,macos",
             "primary_genre": "4",
-            "review_percentage": "82",
+            "review_percentage": "81",
             "review_score": "8",
             "small_capsule": {
               "english": "108b8a446c57056a57185fd150491a745397ba55/capsule_231x87.jpg"
@@ -662,6 +694,20 @@
           "ufs": {
             "maxnumfiles": "16",
             "quota": "67108864",
+            "rootoverrides": {
+              "0": {
+                "os": "MacOS",
+                "oscompare": "=",
+                "pathtransforms": {
+                  "0": {
+                    "find": "Longtail Worlds/Witchkeeping/saves-full",
+                    "replace": "com.longtailworlds.witchkeeping/saves-full"
+                  }
+                },
+                "root": "WinAppDataLocalLow",
+                "useinstead": "MacAppSupport"
+              }
+            },
             "savefiles": {
               "0": {
                 "path": "Longtail Worlds/Witchkeeping/saves-full",
@@ -699,11 +745,11 @@
           }
         }
       },
-      "observed_at": "2026-12-05T21:53:02.876Z",
+      "observed_at": "2026-12-05T22:08:28.929Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-05T21:53:02.876Z"
+  "updated_at": "2026-12-05T22:08:28.929Z"
 }
