@@ -374,11 +374,28 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T08:23:17.144Z",
+      "change_number": 41853909,
+      "changes": [
+        {
+          "after": {
+            "path": "RenPy/RetroDeluxe-1746316919",
+            "pattern": "persistent",
+            "root": "WinAppDataRoaming"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles/1"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41838687,
+      "change_number": 41853909,
       "data": {
         "appinfo": {
           "common": {
@@ -562,6 +579,11 @@
                 "path": "RenPy/RetroDeluxe-1746316919",
                 "pattern": "*.save",
                 "root": "WinAppDataRoaming"
+              },
+              "1": {
+                "path": "RenPy/RetroDeluxe-1746316919",
+                "pattern": "persistent",
+                "root": "WinAppDataRoaming"
               }
             }
           }
@@ -594,11 +616,11 @@
           }
         }
       },
-      "observed_at": "2026-12-04T17:08:29.649Z",
+      "observed_at": "2026-12-05T08:23:17.144Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T17:08:29.649Z"
+  "updated_at": "2026-12-05T08:23:17.144Z"
 }

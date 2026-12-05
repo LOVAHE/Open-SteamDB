@@ -199,11 +199,39 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T08:23:17.144Z",
+      "change_number": 41852233,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27157912",
+            "description": "Beta builds",
+            "timebuildupdated": 1796430294,
+            "timeupdated": 1796430294
+          },
+          "op": "add",
+          "path": "/depots/branches/beta"
+        },
+        {
+          "after": "4222496998408668471",
+          "op": "add",
+          "path": "/depots/depots/3965781/manifests/beta"
+        },
+        {
+          "after": "1938160958168554355",
+          "op": "add",
+          "path": "/depots/depots/3965782/manifests/beta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41783329,
+      "change_number": 41852233,
       "data": {
         "appinfo": {
           "common": {
@@ -347,6 +375,12 @@
         },
         "depots": {
           "branches": {
+            "beta": {
+              "buildid": "27157912",
+              "description": "Beta builds",
+              "timebuildupdated": 1796430294,
+              "timeupdated": 1796430294
+            },
             "public": {
               "buildid": "26671332",
               "timebuildupdated": 1794684511,
@@ -359,6 +393,7 @@
                 "oslist": "windows"
               },
               "manifests": {
+                "beta": "4222496998408668471",
                 "public": "2123243299212026120"
               }
             },
@@ -367,17 +402,18 @@
                 "oslist": "macos"
               },
               "manifests": {
+                "beta": "1938160958168554355",
                 "public": "1938160958168554355"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T15:23:18.816Z",
+      "observed_at": "2026-12-05T08:23:17.144Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T15:23:18.816Z"
+  "updated_at": "2026-12-05T08:23:17.144Z"
 }
