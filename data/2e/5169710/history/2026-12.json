@@ -402,11 +402,48 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T21:38:36.308Z",
+      "change_number": 41877257,
+      "changes": [
+        {
+          "after": "27172519",
+          "before": "27101800",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796502645,
+          "before": 1796255312,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796506140,
+          "before": 1796256090,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6010389658930249752",
+          "before": "5221172656019645828",
+          "op": "replace",
+          "path": "/depots/depots/5169711/manifests/public"
+        },
+        {
+          "after": "4986491801770275647",
+          "op": "add",
+          "path": "/depots/depots/5169712/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41875603,
+      "change_number": 41877257,
       "data": {
         "appinfo": {
           "common": {
@@ -617,9 +654,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27101800",
-              "timebuildupdated": 1796255312,
-              "timeupdated": 1796256090
+              "buildid": "27172519",
+              "timebuildupdated": 1796502645,
+              "timeupdated": 1796506140
             }
           },
           "depots": {
@@ -628,23 +665,25 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "5221172656019645828"
+                "public": "6010389658930249752"
               }
             },
             "5169712": {
               "config": {
                 "oslist": "macos"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "4986491801770275647"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-05T20:23:22.648Z",
+      "observed_at": "2026-12-05T21:38:36.308Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-05T20:23:22.648Z"
+  "updated_at": "2026-12-05T21:38:36.308Z"
 }
