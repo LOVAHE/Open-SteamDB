@@ -384,11 +384,61 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T12:53:12.472Z",
+      "change_number": 41866097,
+      "changes": [
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/languages/french"
+        },
+        {
+          "after": {
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/french"
+        },
+        {
+          "after": "27166397",
+          "before": "27149062",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796474257,
+          "before": 1796402598,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796474397,
+          "before": 1796402618,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6082464543723022670",
+          "before": "8973466166591290637",
+          "op": "replace",
+          "path": "/depots/depots/4075632/manifests/public"
+        },
+        {
+          "after": "447008280328142175",
+          "before": "6507074692884896057",
+          "op": "replace",
+          "path": "/depots/depots/4075633/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41837890,
+      "change_number": 41866097,
       "data": {
         "appinfo": {
           "common": {
@@ -428,6 +478,7 @@
             "icon": "a164ae4d3a755e60e2365c2d85aeb6fcb35b54d1",
             "languages": {
               "english": "1",
+              "french": "1",
               "german": "1",
               "japanese": "1",
               "schinese": "1"
@@ -526,6 +577,9 @@
               "english": {
                 "supported": "true"
               },
+              "french": {
+                "supported": "true"
+              },
               "german": {
                 "supported": "true"
               },
@@ -574,9 +628,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27149062",
-              "timebuildupdated": 1796402598,
-              "timeupdated": 1796402618
+              "buildid": "27166397",
+              "timebuildupdated": 1796474257,
+              "timeupdated": 1796474397
             }
           },
           "depots": {
@@ -585,7 +639,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "8973466166591290637"
+                "public": "6082464543723022670"
               }
             },
             "4075633": {
@@ -593,17 +647,17 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "6507074692884896057"
+                "public": "447008280328142175"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-04T16:53:22.219Z",
+      "observed_at": "2026-12-05T12:53:12.472Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T16:53:22.219Z"
+  "updated_at": "2026-12-05T12:53:12.472Z"
 }

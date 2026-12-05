@@ -279,11 +279,89 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T12:53:12.472Z",
+      "change_number": 41861986,
+      "changes": [
+        {
+          "after": "10c79580200e3e1078ab458ea841e842284f4ef8/header.jpg",
+          "before": "3f0806c1ef5ccefe00f80161548819ff66956cb6/header.jpg",
+          "op": "replace",
+          "path": "/appinfo/common/header_image/english"
+        },
+        {
+          "after": "10c79580200e3e1078ab458ea841e842284f4ef8/library_header.jpg",
+          "before": "ee11054bc18fed8ee6da8a2e156339963e3b8eac/library_header.jpg",
+          "op": "replace",
+          "path": "/appinfo/common/library_assets_full/library_header/image/english"
+        },
+        {
+          "after": "10c79580200e3e1078ab458ea841e842284f4ef8/library_header_2x.jpg",
+          "before": "ee11054bc18fed8ee6da8a2e156339963e3b8eac/library_header_2x.jpg",
+          "op": "replace",
+          "path": "/appinfo/common/library_assets_full/library_header/image2x/english"
+        },
+        {
+          "after": "100",
+          "op": "add",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "7",
+          "op": "add",
+          "path": "/appinfo/common/review_score"
+        },
+        {
+          "after": "43e9cf7a255baad2d8bad6584ad7899c6493948a/capsule_231x87.jpg",
+          "before": "331bcf1823e41ee0808a3e501f2aa2c363543c66/capsule_231x87.jpg",
+          "op": "replace",
+          "path": "/appinfo/common/small_capsule/english"
+        },
+        {
+          "after": "1796434261",
+          "before": "1794968078",
+          "op": "replace",
+          "path": "/appinfo/common/store_asset_mtime"
+        },
+        {
+          "after": "27157430",
+          "before": "27130766",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796428488,
+          "before": 1796343775,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796428674,
+          "before": 1796343832,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "615144759322949816",
+          "before": "204238755014885368",
+          "op": "replace",
+          "path": "/depots/depots/5192401/manifests/public"
+        },
+        {
+          "after": "52306455507409073",
+          "before": "8638913656716280678",
+          "op": "replace",
+          "path": "/depots/depots/5192402/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41851485,
+      "change_number": 41861986,
       "data": {
         "appinfo": {
           "common": {
@@ -312,7 +390,7 @@
               "0": "25"
             },
             "header_image": {
-              "english": "3f0806c1ef5ccefe00f80161548819ff66956cb6/header.jpg"
+              "english": "10c79580200e3e1078ab458ea841e842284f4ef8/header.jpg"
             },
             "icon": "acc3d69bbeb38d1ad6f3ce81b61b363e3d4e42dd",
             "languages": {
@@ -342,10 +420,10 @@
               },
               "library_header": {
                 "image": {
-                  "english": "ee11054bc18fed8ee6da8a2e156339963e3b8eac/library_header.jpg"
+                  "english": "10c79580200e3e1078ab458ea841e842284f4ef8/library_header.jpg"
                 },
                 "image2x": {
-                  "english": "ee11054bc18fed8ee6da8a2e156339963e3b8eac/library_header_2x.jpg"
+                  "english": "10c79580200e3e1078ab458ea841e842284f4ef8/library_header_2x.jpg"
                 }
               },
               "library_hero": {
@@ -380,11 +458,13 @@
             "osextended": "macos64,macosapplesilicon",
             "oslist": "windows,macos",
             "primary_genre": "25",
+            "review_percentage": "100",
+            "review_score": "7",
             "small_capsule": {
-              "english": "331bcf1823e41ee0808a3e501f2aa2c363543c66/capsule_231x87.jpg"
+              "english": "43e9cf7a255baad2d8bad6584ad7899c6493948a/capsule_231x87.jpg"
             },
             "steam_release_date": "1796220427",
-            "store_asset_mtime": "1794968078",
+            "store_asset_mtime": "1796434261",
             "store_tags": {
               "0": "3834",
               "1": "3799",
@@ -441,9 +521,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27130766",
-              "timebuildupdated": 1796343775,
-              "timeupdated": 1796343832
+              "buildid": "27157430",
+              "timebuildupdated": 1796428488,
+              "timeupdated": 1796428674
             }
           },
           "depots": {
@@ -452,7 +532,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "204238755014885368"
+                "public": "615144759322949816"
               }
             },
             "5192402": {
@@ -460,17 +540,17 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "8638913656716280678"
+                "public": "52306455507409073"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-04T23:53:23.922Z",
+      "observed_at": "2026-12-05T12:53:12.472Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-04T23:53:23.922Z"
+  "updated_at": "2026-12-05T12:53:12.472Z"
 }

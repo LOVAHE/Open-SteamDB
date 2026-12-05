@@ -1,8 +1,8 @@
 {
   "appid": 4456110,
   "source": "steam_pics",
-  "updated_at": "2026-12-05T10:53:29.673Z",
-  "change_number": 41861978,
+  "updated_at": "2026-12-05T12:53:12.472Z",
+  "change_number": 41866048,
   "data": {
     "common": {
       "associations": {
@@ -157,7 +157,7 @@
       "osextended": "macos64,macosapplesilicon,macosnotarized",
       "oslist": "windows,macos,linux",
       "primary_genre": "2",
-      "review_percentage": "88",
+      "review_percentage": "89",
       "review_score": "7",
       "small_capsule": {
         "english": "0b5ff6c22be3804f4fdfb7af62e888864d869f07/capsule_231x87.jpg",
@@ -343,30 +343,27 @@
     "ufs": {
       "maxnumfiles": "100",
       "quota": "100000000",
+      "rootoverrides": {
+        "0": {
+          "addpath": "",
+          "os": "MacOS",
+          "oscompare": "=",
+          "root": "WinAppDataLocalLow",
+          "useinstead": "MacAppSupport"
+        },
+        "1": {
+          "addpath": "unity3d/",
+          "os": "Linux",
+          "oscompare": "=",
+          "root": "WinAppDataLocalLow",
+          "useinstead": "LinuxXdgConfigHome"
+        }
+      },
       "savefiles": {
         "0": {
           "path": "WiseMonkeES/Planet No More/save",
           "pattern": "*.save",
-          "platforms": {
-            "1": "Windows"
-          },
           "root": "WinAppDataLocalLow"
-        },
-        "1": {
-          "path": "WiseMonkeES/Planet No More/save",
-          "pattern": "*.save",
-          "platforms": {
-            "1": "MacOS"
-          },
-          "root": "MacAppSupport"
-        },
-        "2": {
-          "path": "unity3d/WiseMonkeES/Planet No More/save/",
-          "pattern": "*.save",
-          "platforms": {
-            "1": "Linux"
-          },
-          "root": "LinuxXdgConfigHome"
         }
       }
     }
