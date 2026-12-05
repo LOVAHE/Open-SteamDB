@@ -249,11 +249,31 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T16:38:24.226Z",
+      "change_number": 41860816,
+      "changes": [
+        {
+          "after": "10",
+          "before": "100",
+          "op": "replace",
+          "path": "/appinfo/ufs/maxnumfiles"
+        },
+        {
+          "after": "200000000",
+          "before": "100000000",
+          "op": "replace",
+          "path": "/appinfo/ufs/quota"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41727319,
+      "change_number": 41860816,
       "data": {
         "appinfo": {
           "common": {
@@ -425,8 +445,8 @@
             "publisher": "Cyan Yin"
           },
           "ufs": {
-            "maxnumfiles": "100",
-            "quota": "100000000",
+            "maxnumfiles": "10",
+            "quota": "200000000",
             "savefiles": {
               "0": {
                 "path": "Cyan Yin\\Looks Fine on Paper Demo\\BlueprintSaves",
@@ -453,11 +473,11 @@
           }
         }
       },
-      "observed_at": "2026-12-02T12:08:17.032Z",
+      "observed_at": "2026-12-05T16:38:24.226Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T12:08:17.032Z"
+  "updated_at": "2026-12-05T16:38:24.226Z"
 }
