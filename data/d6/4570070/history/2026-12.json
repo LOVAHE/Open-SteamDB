@@ -251,11 +251,61 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-05T15:08:20.388Z",
+      "change_number": 41869012,
+      "changes": [
+        {
+          "after": "windows,linux",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "27168198",
+          "before": "26397546",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796482487,
+          "before": 1793679781,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796482487,
+          "before": 1793715101,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6255727987750551269",
+          "before": "5406368303333676743",
+          "op": "replace",
+          "path": "/depots/depots/4570071/manifests/public"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "linux"
+            },
+            "manifests": {
+              "public": "3672694657318703398"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/4570073"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41760893,
+      "change_number": 41869012,
       "data": {
         "appinfo": {
           "common": {
@@ -349,7 +399,7 @@
             "name": " First Principles: A Calculus Platformer",
             "osarch": "64",
             "osextended": "",
-            "oslist": "windows",
+            "oslist": "windows,linux",
             "primary_genre": "4",
             "small_capsule": {
               "english": "60fcd00c0567567b70cb4b76adc80c065ab99579/capsule_231x87.jpg"
@@ -403,9 +453,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26397546",
-              "timebuildupdated": 1793679781,
-              "timeupdated": 1793715101
+              "buildid": "27168198",
+              "timebuildupdated": 1796482487,
+              "timeupdated": 1796482487
             }
           },
           "depots": {
@@ -414,7 +464,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "5406368303333676743"
+                "public": "6255727987750551269"
               }
             },
             "4570072": {
@@ -424,15 +474,23 @@
               "manifests": {
                 "public": "3271352602786297843"
               }
+            },
+            "4570073": {
+              "config": {
+                "oslist": "linux"
+              },
+              "manifests": {
+                "public": "3672694657318703398"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-02T21:23:29.698Z",
+      "observed_at": "2026-12-05T15:08:20.388Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-02T21:23:29.698Z"
+  "updated_at": "2026-12-05T15:08:20.388Z"
 }
