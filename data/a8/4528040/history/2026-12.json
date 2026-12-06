@@ -308,11 +308,35 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T08:23:37.410Z",
+      "change_number": 41887873,
+      "changes": [
+        {
+          "after": {
+            "maxnumfiles": "256",
+            "quota": "134217728",
+            "savefiles": {
+              "0": {
+                "path": "yeetgench/Sol One/Cloud/{64BitSteamID}",
+                "pattern": "*.solsave",
+                "recursive": "1",
+                "root": "WinAppDataLocalLow"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41886916,
+      "change_number": 41887873,
       "data": {
         "appinfo": {
           "common": {
@@ -508,6 +532,18 @@
           "extended": {
             "developer": "yeetgench",
             "publisher": "yeetgench"
+          },
+          "ufs": {
+            "maxnumfiles": "256",
+            "quota": "134217728",
+            "savefiles": {
+              "0": {
+                "path": "yeetgench/Sol One/Cloud/{64BitSteamID}",
+                "pattern": "*.solsave",
+                "recursive": "1",
+                "root": "WinAppDataLocalLow"
+              }
+            }
           }
         },
         "depots": {
@@ -537,11 +573,11 @@
           }
         }
       },
-      "observed_at": "2026-12-06T07:23:22.071Z",
+      "observed_at": "2026-12-06T08:23:37.410Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-06T07:23:22.071Z"
+  "updated_at": "2026-12-06T08:23:37.410Z"
 }
