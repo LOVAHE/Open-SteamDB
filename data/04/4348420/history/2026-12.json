@@ -302,11 +302,34 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T12:08:20.246Z",
+      "change_number": 41891832,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27182472",
+            "description": "確認用バージョン ※このバージョンは非常に不安定です",
+            "timebuildupdated": 1796558876,
+            "timeupdated": 1796558899
+          },
+          "op": "add",
+          "path": "/depots/branches/preview"
+        },
+        {
+          "after": "2050734028784613736",
+          "op": "add",
+          "path": "/depots/depots/4348421/manifests/preview"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41787716,
+      "change_number": 41891832,
       "data": {
         "appinfo": {
           "common": {
@@ -530,6 +553,12 @@
               "timebuildupdated": 1795957558,
               "timeupdated": 1795957935
             },
+            "preview": {
+              "buildid": "27182472",
+              "description": "確認用バージョン ※このバージョンは非常に不安定です",
+              "timebuildupdated": 1796558876,
+              "timeupdated": 1796558899
+            },
             "public": {
               "buildid": "27116788",
               "timebuildupdated": 1796304464,
@@ -540,17 +569,18 @@
             "4348421": {
               "manifests": {
                 "old_version": "2020342206925428057",
+                "preview": "2050734028784613736",
                 "public": "7414254682424043801"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T15:53:24.785Z",
+      "observed_at": "2026-12-06T12:08:20.246Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T15:53:24.785Z"
+  "updated_at": "2026-12-06T12:08:20.246Z"
 }
