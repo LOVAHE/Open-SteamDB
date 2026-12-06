@@ -228,11 +228,44 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T16:23:23.650Z",
+      "change_number": 41897298,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27185543",
+            "description": "Beta releases (MAY BREAK YOUR SAVES)",
+            "timebuildupdated": 1796574103,
+            "timeupdated": 1796574103
+          },
+          "op": "add",
+          "path": "/depots/branches/beta"
+        },
+        {
+          "after": "6371345785714253925",
+          "op": "add",
+          "path": "/depots/depots/1283484/manifests/beta"
+        },
+        {
+          "after": "8291372961320293218",
+          "op": "add",
+          "path": "/depots/depots/1283485/manifests/beta"
+        },
+        {
+          "after": "8586063418430942820",
+          "op": "add",
+          "path": "/depots/depots/1283486/manifests/beta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41716445,
+      "change_number": 41897298,
       "data": {
         "appinfo": {
           "common": {
@@ -408,6 +441,12 @@
         },
         "depots": {
           "branches": {
+            "beta": {
+              "buildid": "27185543",
+              "description": "Beta releases (MAY BREAK YOUR SAVES)",
+              "timebuildupdated": 1796574103,
+              "timeupdated": 1796574103
+            },
             "public": {
               "buildid": "26992103",
               "timebuildupdated": 1795859407,
@@ -420,6 +459,7 @@
                 "oslist": "linux"
               },
               "manifests": {
+                "beta": "6371345785714253925",
                 "public": "671507114634412744"
               }
             },
@@ -428,6 +468,7 @@
                 "oslist": "windows"
               },
               "manifests": {
+                "beta": "8291372961320293218",
                 "public": "8601349694595124983"
               }
             },
@@ -436,17 +477,18 @@
                 "oslist": "macos"
               },
               "manifests": {
+                "beta": "8586063418430942820",
                 "public": "835046542173578587"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-01T21:38:35.473Z",
+      "observed_at": "2026-12-06T16:23:23.650Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-01T21:38:35.473Z"
+  "updated_at": "2026-12-06T16:23:23.650Z"
 }
