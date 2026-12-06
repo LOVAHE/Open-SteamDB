@@ -480,11 +480,48 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T17:23:06.376Z",
+      "change_number": 41898719,
+      "changes": [
+        {
+          "after": "27186080",
+          "before": "27169171",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796576349,
+          "before": 1796486869,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796577690,
+          "before": 1796487612,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "4978960022205895693",
+          "op": "add",
+          "path": "/depots/depots/5123312/manifests/public"
+        },
+        {
+          "after": "2957041922968233038",
+          "before": "7645307015913515844",
+          "op": "replace",
+          "path": "/depots/depots/5123313/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41898160,
+      "change_number": 41898719,
       "data": {
         "appinfo": {
           "common": {
@@ -687,9 +724,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27169171",
-              "timebuildupdated": 1796486869,
-              "timeupdated": 1796487612
+              "buildid": "27186080",
+              "timebuildupdated": 1796576349,
+              "timeupdated": 1796577690
             }
           },
           "depots": {
@@ -697,24 +734,26 @@
               "config": {
                 "oslist": "linux"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "4978960022205895693"
+              }
             },
             "5123313": {
               "config": {
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "7645307015913515844"
+                "public": "2957041922968233038"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-06T17:08:23.155Z",
+      "observed_at": "2026-12-06T17:23:06.376Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-06T17:08:23.155Z"
+  "updated_at": "2026-12-06T17:23:06.376Z"
 }

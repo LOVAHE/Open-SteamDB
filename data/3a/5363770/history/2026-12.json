@@ -285,11 +285,58 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T17:23:06.376Z",
+      "change_number": 41898695,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27186169",
+            "description": "Beta",
+            "timebuildupdated": 1796576743,
+            "timeupdated": 1796577365
+          },
+          "op": "add",
+          "path": "/depots/branches/beta"
+        },
+        {
+          "after": "27186169",
+          "before": "27183372",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796576743,
+          "before": 1796563622,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796577602,
+          "before": 1796563653,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "5395649534236911328",
+          "op": "add",
+          "path": "/depots/depots/5363771/manifests/beta"
+        },
+        {
+          "after": "5395649534236911328",
+          "before": "1472376537239907600",
+          "op": "replace",
+          "path": "/depots/depots/5363771/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41893501,
+      "change_number": 41898695,
       "data": {
         "appinfo": {
           "common": {
@@ -458,10 +505,16 @@
         },
         "depots": {
           "branches": {
+            "beta": {
+              "buildid": "27186169",
+              "description": "Beta",
+              "timebuildupdated": 1796576743,
+              "timeupdated": 1796577365
+            },
             "public": {
-              "buildid": "27183372",
-              "timebuildupdated": 1796563622,
-              "timeupdated": 1796563653
+              "buildid": "27186169",
+              "timebuildupdated": 1796576743,
+              "timeupdated": 1796577602
             }
           },
           "depots": {
@@ -470,17 +523,18 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "1472376537239907600"
+                "beta": "5395649534236911328",
+                "public": "5395649534236911328"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-06T13:38:33.816Z",
+      "observed_at": "2026-12-06T17:23:06.376Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-06T13:38:33.816Z"
+  "updated_at": "2026-12-06T17:23:06.376Z"
 }
