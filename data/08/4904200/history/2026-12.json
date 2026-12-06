@@ -434,11 +434,44 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T04:23:06.070Z",
+      "change_number": 41881694,
+      "changes": [
+        {
+          "after": {
+            "buildid": "26567402",
+            "description": "Older version of the game",
+            "timebuildupdated": 1794319845,
+            "timeupdated": 1794319887
+          },
+          "op": "add",
+          "path": "/depots/branches/version1"
+        },
+        {
+          "after": "922298466483759785",
+          "op": "add",
+          "path": "/depots/depots/4904201/manifests/version1"
+        },
+        {
+          "after": "3244622573902980039",
+          "op": "add",
+          "path": "/depots/depots/4904202/manifests/version1"
+        },
+        {
+          "after": "6747826984256796121",
+          "op": "add",
+          "path": "/depots/depots/4904203/manifests/version1"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41876623,
+      "change_number": 41881694,
       "data": {
         "appinfo": {
           "common": {
@@ -633,12 +666,19 @@
               "buildid": "27161359",
               "timebuildupdated": 1796445529,
               "timeupdated": 1796445655
+            },
+            "version1": {
+              "buildid": "26567402",
+              "description": "Older version of the game",
+              "timebuildupdated": 1794319845,
+              "timeupdated": 1794319887
             }
           },
           "depots": {
             "4904201": {
               "manifests": {
-                "public": "1009471789583301548"
+                "public": "1009471789583301548",
+                "version1": "922298466483759785"
               }
             },
             "4904202": {
@@ -646,7 +686,8 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "3347809276230299130"
+                "public": "3347809276230299130",
+                "version1": "3244622573902980039"
               }
             },
             "4904203": {
@@ -654,17 +695,18 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "766645839019167377"
+                "public": "766645839019167377",
+                "version1": "6747826984256796121"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-05T21:08:23.227Z",
+      "observed_at": "2026-12-06T04:23:06.070Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-05T21:08:23.227Z"
+  "updated_at": "2026-12-06T04:23:06.070Z"
 }

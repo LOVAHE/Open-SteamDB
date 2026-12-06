@@ -1,8 +1,8 @@
 {
   "appid": 5169470,
   "source": "steam_pics",
-  "updated_at": "2026-11-30T09:53:14.515Z",
-  "change_number": 41648128,
+  "updated_at": "2026-12-06T04:23:06.070Z",
+  "change_number": 41884326,
   "data": {
     "common": {
       "associations": {
@@ -174,6 +174,31 @@
     },
     "config": {
       "installdir": "Below The Blades"
+    },
+    "ufs": {
+      "maxnumfiles": "10",
+      "quota": "10000000",
+      "rootoverrides": {
+        "0": {
+          "os": "Linux",
+          "oscompare": "=",
+          "pathtransforms": {
+            "0": {
+              "find": "Dillion Muse/Below The Blades",
+              "replace": ".config/unity3d/Dillion Muse/Below The Blades"
+            }
+          },
+          "root": "WinAppDataLocalLow",
+          "useinstead": "LinuxHome"
+        }
+      },
+      "savefiles": {
+        "0": {
+          "path": "Dillion Muse/Below The Blades",
+          "pattern": "campaign-5169470.json",
+          "root": "WinAppDataLocalLow"
+        }
+      }
     }
   }
 }
