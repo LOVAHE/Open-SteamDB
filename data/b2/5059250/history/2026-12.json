@@ -226,11 +226,44 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T17:08:23.155Z",
+      "change_number": 41898240,
+      "changes": [
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/community_visible_stats"
+        },
+        {
+          "after": {
+            "maxnumfiles": "50",
+            "quota": "50000000",
+            "savefiles": {
+              "0": {
+                "path": "TeamShemsu/Thoths Riddle",
+                "pattern": "savegame.json",
+                "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "TeamShemsu/Thoths Riddle/Photos",
+                "pattern": "photo_*.jpg",
+                "root": "WinAppDataLocalLow"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41897776,
+      "change_number": 41898240,
       "data": {
         "appinfo": {
           "common": {
@@ -254,6 +287,7 @@
             },
             "clienticon": "da63af24dc00b79b177c789e4ee3d2061337b5b2",
             "community_hub_visible": "1",
+            "community_visible_stats": "1",
             "controller_support": "full",
             "genres": {
               "0": "25",
@@ -360,6 +394,22 @@
           "extended": {
             "developer": "Team Shemsu",
             "publisher": "Totem Game Dev"
+          },
+          "ufs": {
+            "maxnumfiles": "50",
+            "quota": "50000000",
+            "savefiles": {
+              "0": {
+                "path": "TeamShemsu/Thoths Riddle",
+                "pattern": "savegame.json",
+                "root": "WinAppDataLocalLow"
+              },
+              "1": {
+                "path": "TeamShemsu/Thoths Riddle/Photos",
+                "pattern": "photo_*.jpg",
+                "root": "WinAppDataLocalLow"
+              }
+            }
           }
         },
         "depots": {
@@ -379,11 +429,11 @@
           }
         }
       },
-      "observed_at": "2026-12-06T16:53:05.224Z",
+      "observed_at": "2026-12-06T17:08:23.155Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-06T16:53:05.224Z"
+  "updated_at": "2026-12-06T17:08:23.155Z"
 }
