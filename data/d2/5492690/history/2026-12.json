@@ -348,11 +348,34 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T10:53:28.731Z",
+      "change_number": 41890283,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27181614",
+            "description": "Unity port, test build",
+            "timebuildupdated": 1796554175,
+            "timeupdated": 1796554175
+          },
+          "op": "add",
+          "path": "/depots/branches/unity"
+        },
+        {
+          "after": "6256960868698249890",
+          "op": "add",
+          "path": "/depots/depots/5492691/manifests/unity"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41781269,
+      "change_number": 41890283,
       "data": {
         "appinfo": {
           "common": {
@@ -643,22 +666,29 @@
               "buildid": "27008138",
               "timebuildupdated": 1795945165,
               "timeupdated": 1795945690
+            },
+            "unity": {
+              "buildid": "27181614",
+              "description": "Unity port, test build",
+              "timebuildupdated": 1796554175,
+              "timeupdated": 1796554175
             }
           },
           "depots": {
             "5492691": {
               "manifests": {
-                "public": "1938524931457274073"
+                "public": "1938524931457274073",
+                "unity": "6256960868698249890"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T21:53:40.369Z",
+      "observed_at": "2026-12-06T10:53:28.731Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-03T21:53:40.369Z"
+  "updated_at": "2026-12-06T10:53:28.731Z"
 }
