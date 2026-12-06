@@ -468,11 +468,44 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T11:08:38.782Z",
+      "change_number": 41890635,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27181294",
+            "description": "Public test branch",
+            "timebuildupdated": 1796552440,
+            "timeupdated": 1796554394
+          },
+          "op": "add",
+          "path": "/depots/branches/beta"
+        },
+        {
+          "after": "3349766125527970003",
+          "op": "add",
+          "path": "/depots/depots/5564551/manifests/beta"
+        },
+        {
+          "after": "2925945859032938367",
+          "op": "add",
+          "path": "/depots/depots/5564552/manifests/beta"
+        },
+        {
+          "after": "3725241078239969456",
+          "op": "add",
+          "path": "/depots/depots/5564553/manifests/beta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41890347,
+      "change_number": 41890635,
       "data": {
         "appinfo": {
           "common": {
@@ -674,6 +707,12 @@
         },
         "depots": {
           "branches": {
+            "beta": {
+              "buildid": "27181294",
+              "description": "Public test branch",
+              "timebuildupdated": 1796552440,
+              "timeupdated": 1796554394
+            },
             "public": {
               "buildid": "27181294",
               "timebuildupdated": 1796552440,
@@ -687,6 +726,7 @@
                 "oslist": "windows"
               },
               "manifests": {
+                "beta": "3349766125527970003",
                 "public": "3349766125527970003"
               }
             },
@@ -696,6 +736,7 @@
                 "oslist": "linux"
               },
               "manifests": {
+                "beta": "2925945859032938367",
                 "public": "2925945859032938367"
               }
             },
@@ -704,17 +745,18 @@
                 "oslist": "macos"
               },
               "manifests": {
+                "beta": "3725241078239969456",
                 "public": "3725241078239969456"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-06T10:53:28.731Z",
+      "observed_at": "2026-12-06T11:08:38.782Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-06T10:53:28.731Z"
+  "updated_at": "2026-12-06T11:08:38.782Z"
 }
