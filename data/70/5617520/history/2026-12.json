@@ -283,11 +283,42 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T16:08:23.062Z",
+      "change_number": 41896963,
+      "changes": [
+        {
+          "after": "27185208",
+          "before": "27180060",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796572526,
+          "before": 1796544341,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796572619,
+          "before": 1796544527,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "2620784339227093364",
+          "op": "add",
+          "path": "/depots/depots/5617522/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41896428,
+      "change_number": 41896963,
       "data": {
         "appinfo": {
           "common": {
@@ -448,9 +479,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27180060",
-              "timebuildupdated": 1796544341,
-              "timeupdated": 1796544527
+              "buildid": "27185208",
+              "timebuildupdated": 1796572526,
+              "timeupdated": 1796572619
             }
           },
           "depots": {
@@ -476,16 +507,18 @@
                 "osarch": "64",
                 "oslist": "linux"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "2620784339227093364"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-06T15:53:24.306Z",
+      "observed_at": "2026-12-06T16:08:23.062Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-06T15:53:24.306Z"
+  "updated_at": "2026-12-06T16:08:23.062Z"
 }
