@@ -486,11 +486,42 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T12:53:10.313Z",
+      "change_number": 41892591,
+      "changes": [
+        {
+          "after": "27182860",
+          "before": "27166435",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796561013,
+          "before": 1796474498,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796561211,
+          "before": 1796477067,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "1044127476675898000",
+          "op": "add",
+          "path": "/depots/depots/3170062/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41884726,
+      "change_number": 41892591,
       "data": {
         "appinfo": {
           "common": {
@@ -690,9 +721,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27166435",
-              "timebuildupdated": 1796474498,
-              "timeupdated": 1796477067
+              "buildid": "27182860",
+              "timebuildupdated": 1796561013,
+              "timeupdated": 1796561211
             }
           },
           "depots": {
@@ -705,16 +736,18 @@
               "config": {
                 "oslist": "macos"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "1044127476675898000"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-06T05:08:04.531Z",
+      "observed_at": "2026-12-06T12:53:10.313Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-06T05:08:04.531Z"
+  "updated_at": "2026-12-06T12:53:10.313Z"
 }

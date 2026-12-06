@@ -177,11 +177,48 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T12:53:10.313Z",
+      "change_number": 41892560,
+      "changes": [
+        {
+          "after": "windows,linux",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "27182854",
+          "before": "27181629",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796560991,
+          "before": 1796554241,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1796560991,
+          "before": 1796554502,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "5402514867926903413",
+          "op": "add",
+          "path": "/depots/depots/5417652/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41892151,
+      "change_number": 41892560,
       "data": {
         "appinfo": {
           "common": {
@@ -262,7 +299,7 @@
             "name": "OFFICE Demo",
             "osarch": "64",
             "osextended": "",
-            "oslist": "windows",
+            "oslist": "windows,linux",
             "parent": "5417640",
             "primary_genre": "0",
             "small_capsule": {
@@ -321,9 +358,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27181629",
-              "timebuildupdated": 1796554241,
-              "timeupdated": 1796554502
+              "buildid": "27182854",
+              "timebuildupdated": 1796560991,
+              "timeupdated": 1796560991
             }
           },
           "depots": {
@@ -340,16 +377,18 @@
                 "osarch": "64",
                 "oslist": "linux"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "5402514867926903413"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-06T12:38:27.237Z",
+      "observed_at": "2026-12-06T12:53:10.313Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-06T12:38:27.237Z"
+  "updated_at": "2026-12-06T12:53:10.313Z"
 }
