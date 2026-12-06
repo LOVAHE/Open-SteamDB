@@ -239,11 +239,59 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-06T06:08:10.702Z",
+      "change_number": 41885985,
+      "changes": [
+        {
+          "after": "windows,macos",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": {
+            "buildid": "27178820",
+            "description": "public default branch for mac",
+            "timebuildupdated": 1796536477,
+            "timeupdated": 1796536477
+          },
+          "op": "add",
+          "path": "/depots/branches/default_mac"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "macos"
+            },
+            "manifests": {
+              "default_mac": "7909045567356839650"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/2712391"
+        },
+        {
+          "after": {
+            "oslist": "windows,linux"
+          },
+          "op": "add",
+          "path": "/depots/depots/2712392/config"
+        },
+        {
+          "after": "3430808567236626040",
+          "op": "add",
+          "path": "/depots/depots/2712392/manifests/default_mac"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41867533,
+      "change_number": 41885985,
       "data": {
         "appinfo": {
           "common": {
@@ -338,7 +386,7 @@
             "name": "One More Tower",
             "osarch": "64",
             "osextended": "",
-            "oslist": "windows",
+            "oslist": "windows,macos",
             "primary_genre": "2",
             "small_capsule": {
               "english": "702b71de644b7b3ff3de50b4b30e44e55953bd36/capsule_231x87.jpg"
@@ -415,6 +463,12 @@
         },
         "depots": {
           "branches": {
+            "default_mac": {
+              "buildid": "27178820",
+              "description": "public default branch for mac",
+              "timebuildupdated": 1796536477,
+              "timeupdated": 1796536477
+            },
             "public": {
               "buildid": "27167333",
               "timebuildupdated": 1796478746,
@@ -422,19 +476,31 @@
             }
           },
           "depots": {
-            "2712392": {
+            "2712391": {
+              "config": {
+                "oslist": "macos"
+              },
               "manifests": {
+                "default_mac": "7909045567356839650"
+              }
+            },
+            "2712392": {
+              "config": {
+                "oslist": "windows,linux"
+              },
+              "manifests": {
+                "default_mac": "3430808567236626040",
                 "public": "3430808567236626040"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-05T15:08:20.388Z",
+      "observed_at": "2026-12-06T06:08:10.702Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-05T15:08:20.388Z"
+  "updated_at": "2026-12-06T06:08:10.702Z"
 }
