@@ -246,11 +246,50 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-12T17:38:00.325Z",
+      "change_number": 42144888,
+      "changes": [
+        {
+          "after": "27225307",
+          "before": "26787342",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1796716225,
+          "before": 1795098980,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797096699,
+          "before": 1795139864,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "before": {
+            "oslist": "windows"
+          },
+          "op": "remove",
+          "path": "/depots/depots/4635981/config"
+        },
+        {
+          "after": "7516817086591153566",
+          "before": "3837035306326567065",
+          "op": "replace",
+          "path": "/depots/depots/4635981/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42127450,
+      "change_number": 42144888,
       "data": {
         "appinfo": {
           "common": {
@@ -461,28 +500,25 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26787342",
-              "timebuildupdated": 1795098980,
-              "timeupdated": 1795139864
+              "buildid": "27225307",
+              "timebuildupdated": 1796716225,
+              "timeupdated": 1797096699
             }
           },
           "depots": {
             "4635981": {
-              "config": {
-                "oslist": "windows"
-              },
               "manifests": {
-                "public": "3837035306326567065"
+                "public": "7516817086591153566"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-12T07:08:06.266Z",
+      "observed_at": "2026-12-12T17:38:00.325Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-12T07:08:06.266Z"
+  "updated_at": "2026-12-12T17:38:00.325Z"
 }
