@@ -415,11 +415,42 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-12T15:08:19.307Z",
+      "change_number": 42141478,
+      "changes": [
+        {
+          "after": "27341879",
+          "before": "27100232",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797085955,
+          "before": 1796250125,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797087803,
+          "before": 1796250438,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "2385074925214299522",
+          "op": "add",
+          "path": "/depots/depots/4754862/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42140792,
+      "change_number": 42141478,
       "data": {
         "appinfo": {
           "common": {
@@ -587,9 +618,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27100232",
-              "timebuildupdated": 1796250125,
-              "timeupdated": 1796250438
+              "buildid": "27341879",
+              "timebuildupdated": 1797085955,
+              "timeupdated": 1797087803
             }
           },
           "depots": {
@@ -619,16 +650,18 @@
                 "osarch": "64",
                 "oslist": "android"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "2385074925214299522"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-12T14:38:26.427Z",
+      "observed_at": "2026-12-12T15:08:19.307Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-12T14:38:26.427Z"
+  "updated_at": "2026-12-12T15:08:19.307Z"
 }
