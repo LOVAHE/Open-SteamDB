@@ -437,11 +437,57 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-12T15:53:07.330Z",
+      "change_number": 42142679,
+      "changes": [
+        {
+          "after": {
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/schinese"
+        },
+        {
+          "after": {
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/tchinese"
+        },
+        {
+          "after": "27342900",
+          "before": "27326464",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797090272,
+          "before": 1797018692,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797090777,
+          "before": 1797019038,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6724213254831580452",
+          "before": "1072271035565654311",
+          "op": "replace",
+          "path": "/depots/depots/4824221/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42142078,
+      "change_number": 42142679,
       "data": {
         "appinfo": {
           "common": {
@@ -603,7 +649,13 @@
               "russian": {
                 "supported": "true"
               },
+              "schinese": {
+                "supported": "true"
+              },
               "spanish": {
+                "supported": "true"
+              },
+              "tchinese": {
                 "supported": "true"
               },
               "turkish": {
@@ -639,9 +691,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27326464",
-              "timebuildupdated": 1797018692,
-              "timeupdated": 1797019038
+              "buildid": "27342900",
+              "timebuildupdated": 1797090272,
+              "timeupdated": 1797090777
             }
           },
           "depots": {
@@ -663,17 +715,17 @@
             },
             "4824221": {
               "manifests": {
-                "public": "1072271035565654311"
+                "public": "6724213254831580452"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-12T15:38:11.519Z",
+      "observed_at": "2026-12-12T15:53:07.330Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-12T15:38:11.519Z"
+  "updated_at": "2026-12-12T15:53:07.330Z"
 }
