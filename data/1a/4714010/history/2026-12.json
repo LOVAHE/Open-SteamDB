@@ -372,11 +372,34 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-12T17:08:12.721Z",
+      "change_number": 42144349,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27344057",
+            "description": "Beta test",
+            "timebuildupdated": 1797095106,
+            "timeupdated": 1797095125
+          },
+          "op": "add",
+          "path": "/depots/branches/test"
+        },
+        {
+          "after": "4376897550591259104",
+          "op": "add",
+          "path": "/depots/depots/4714011/manifests/test"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42081039,
+      "change_number": 42144349,
       "data": {
         "appinfo": {
           "common": {
@@ -597,6 +620,12 @@
               "buildid": "26997450",
               "timebuildupdated": 1795886313,
               "timeupdated": 1796947497
+            },
+            "test": {
+              "buildid": "27344057",
+              "description": "Beta test",
+              "timebuildupdated": 1797095106,
+              "timeupdated": 1797095125
             }
           },
           "depots": {
@@ -618,17 +647,18 @@
             },
             "4714011": {
               "manifests": {
-                "public": "3828578417482437105"
+                "public": "3828578417482437105",
+                "test": "4376897550591259104"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-11T10:08:04.977Z",
+      "observed_at": "2026-12-12T17:08:12.721Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-11T10:08:04.977Z"
+  "updated_at": "2026-12-12T17:08:12.721Z"
 }
