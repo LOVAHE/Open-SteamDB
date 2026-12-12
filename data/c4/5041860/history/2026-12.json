@@ -268,11 +268,52 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-12T13:38:21.923Z",
+      "change_number": 42139698,
+      "changes": [
+        {
+          "after": "4",
+          "before": "23",
+          "op": "replace",
+          "path": "/appinfo/common/genres/0"
+        },
+        {
+          "after": "23",
+          "before": "28",
+          "op": "replace",
+          "path": "/appinfo/common/genres/1"
+        },
+        {
+          "after": "28",
+          "op": "add",
+          "path": "/appinfo/common/genres/2"
+        },
+        {
+          "after": "100",
+          "op": "add",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "7",
+          "op": "add",
+          "path": "/appinfo/common/review_score"
+        },
+        {
+          "after": "1797082564",
+          "before": "1794152004",
+          "op": "replace",
+          "path": "/appinfo/common/store_asset_mtime"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42074358,
+      "change_number": 42139698,
       "data": {
         "appinfo": {
           "common": {
@@ -300,8 +341,9 @@
             "clienticon": "8bcd7511b57e303ae31e6767ba7baeadb1b7a1ad",
             "community_visible_stats": "1",
             "genres": {
-              "0": "23",
-              "1": "28"
+              "0": "4",
+              "1": "23",
+              "2": "28"
             },
             "header_image": {
               "english": "f965c84bda52ef9504d6550fd50d197edc7cb720/header.jpg"
@@ -369,11 +411,13 @@
             "oslist": "windows",
             "parent": "5041850",
             "primary_genre": "28",
+            "review_percentage": "100",
+            "review_score": "7",
             "small_capsule": {
               "english": "03007ec2131be129526261639e215fe907406416/capsule_231x87.jpg"
             },
             "steam_release_date": "1791479412",
-            "store_asset_mtime": "1794152004",
+            "store_asset_mtime": "1797082564",
             "supported_languages": {
               "brazilian": {
                 "supported": "true"
@@ -452,11 +496,11 @@
           }
         }
       },
-      "observed_at": "2026-12-10T20:38:18.122Z",
+      "observed_at": "2026-12-12T13:38:21.923Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-10T20:38:18.122Z"
+  "updated_at": "2026-12-12T13:38:21.923Z"
 }
