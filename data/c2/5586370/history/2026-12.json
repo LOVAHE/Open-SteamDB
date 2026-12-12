@@ -186,11 +186,54 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-12T15:23:17.201Z",
+      "change_number": 42141764,
+      "changes": [
+        {
+          "after": "27342256",
+          "before": "27251475",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797087667,
+          "before": 1796796504,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797088566,
+          "before": 1796797517,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "1884496516842678888",
+          "before": "7684890284778125354",
+          "op": "replace",
+          "path": "/depots/depots/5586371/manifests/public"
+        },
+        {
+          "after": "5070809702596758826",
+          "before": "4985740056728130881",
+          "op": "replace",
+          "path": "/depots/depots/5586372/manifests/public"
+        },
+        {
+          "after": "989078483587908900",
+          "op": "add",
+          "path": "/depots/depots/5586373/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42132420,
+      "change_number": 42141764,
       "data": {
         "appinfo": {
           "common": {
@@ -320,9 +363,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27251475",
-              "timebuildupdated": 1796796504,
-              "timeupdated": 1796797517
+              "buildid": "27342256",
+              "timebuildupdated": 1797087667,
+              "timeupdated": 1797088566
             }
           },
           "depots": {
@@ -331,7 +374,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "7684890284778125354"
+                "public": "1884496516842678888"
               }
             },
             "5586372": {
@@ -339,23 +382,25 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "4985740056728130881"
+                "public": "5070809702596758826"
               }
             },
             "5586373": {
               "config": {
                 "oslist": "linux"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "989078483587908900"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-12T12:23:10.593Z",
+      "observed_at": "2026-12-12T15:23:17.201Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-12T12:23:10.593Z"
+  "updated_at": "2026-12-12T15:23:17.201Z"
 }
