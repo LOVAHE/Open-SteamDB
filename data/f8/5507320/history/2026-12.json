@@ -338,11 +338,35 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-12T16:38:10.165Z",
+      "change_number": 42143618,
+      "changes": [
+        {
+          "after": {
+            "maxnumfiles": "100",
+            "quota": "100000000",
+            "savefiles": {
+              "0": {
+                "path": "Ancient Moves Collection/profiles/steam_{64BitSteamID}/games",
+                "pattern": "save.json",
+                "recursive": "1",
+                "root": "WinAppDataRoaming"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42143328,
+      "change_number": 42143618,
       "data": {
         "appinfo": {
           "common": {
@@ -537,6 +561,18 @@
           "extended": {
             "developer": " Reckless Software",
             "publisher": "Reckless Software"
+          },
+          "ufs": {
+            "maxnumfiles": "100",
+            "quota": "100000000",
+            "savefiles": {
+              "0": {
+                "path": "Ancient Moves Collection/profiles/steam_{64BitSteamID}/games",
+                "pattern": "save.json",
+                "recursive": "1",
+                "root": "WinAppDataRoaming"
+              }
+            }
           }
         },
         "depots": {
@@ -564,11 +600,11 @@
           }
         }
       },
-      "observed_at": "2026-12-12T16:23:17.739Z",
+      "observed_at": "2026-12-12T16:38:10.165Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-12T16:23:17.739Z"
+  "updated_at": "2026-12-12T16:38:10.165Z"
 }
