@@ -200,11 +200,67 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-12T15:38:11.519Z",
+      "change_number": 42142102,
+      "changes": [
+        {
+          "after": {
+            "subtitles": "true",
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/german"
+        },
+        {
+          "after": {
+            "subtitles": "true",
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/russian"
+        },
+        {
+          "after": {
+            "subtitles": "true",
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/schinese"
+        },
+        {
+          "after": "27342675",
+          "before": "27169637",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797089395,
+          "before": 1796488981,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797089395,
+          "before": 1796488981,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "747828039150160042",
+          "before": "7160596063190612945",
+          "op": "replace",
+          "path": "/depots/depots/5580361/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42100477,
+      "change_number": 42142102,
       "data": {
         "appinfo": {
           "common": {
@@ -335,6 +391,18 @@
                 "full_audio": "true",
                 "subtitles": "true",
                 "supported": "true"
+              },
+              "german": {
+                "subtitles": "true",
+                "supported": "true"
+              },
+              "russian": {
+                "subtitles": "true",
+                "supported": "true"
+              },
+              "schinese": {
+                "subtitles": "true",
+                "supported": "true"
               }
             },
             "type": "Game"
@@ -362,9 +430,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27169637",
-              "timebuildupdated": 1796488981,
-              "timeupdated": 1796488981
+              "buildid": "27342675",
+              "timebuildupdated": 1797089395,
+              "timeupdated": 1797089395
             }
           },
           "depots": {
@@ -374,7 +442,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "7160596063190612945"
+                "public": "747828039150160042"
               }
             },
             "5623720": {
@@ -391,11 +459,11 @@
           }
         }
       },
-      "observed_at": "2026-12-11T17:53:19.127Z",
+      "observed_at": "2026-12-12T15:38:11.519Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-11T17:53:19.127Z"
+  "updated_at": "2026-12-12T15:38:11.519Z"
 }
