@@ -306,11 +306,51 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-12T16:08:05.106Z",
+      "change_number": 42142707,
+      "changes": [
+        {
+          "after": "58614647fb136aa9e1b05a2a2e1fd2b01da3e399",
+          "before": "41a6e0907b40423e8d604184e82d471e469818e9",
+          "op": "replace",
+          "path": "/appinfo/common/clienticon"
+        },
+        {
+          "after": "58614647fb136aa9e1b05a2a2e1fd2b01da3e399",
+          "before": "41a6e0907b40423e8d604184e82d471e469818e9",
+          "op": "replace",
+          "path": "/appinfo/common/icon"
+        },
+        {
+          "after": {
+            "buildid": "27343034",
+            "description": "beta development",
+            "timebuildupdated": 1797090873,
+            "timeupdated": 1797090882
+          },
+          "op": "add",
+          "path": "/depots/branches/beta"
+        },
+        {
+          "after": "3676165530562694065",
+          "op": "add",
+          "path": "/depots/depots/5015481/manifests/beta"
+        },
+        {
+          "after": "3537795313580900186",
+          "op": "add",
+          "path": "/depots/depots/5015483/manifests/beta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41985291,
+      "change_number": 42142707,
       "data": {
         "appinfo": {
           "common": {
@@ -341,7 +381,7 @@
               "category_80": "1",
               "category_9": "1"
             },
-            "clienticon": "41a6e0907b40423e8d604184e82d471e469818e9",
+            "clienticon": "58614647fb136aa9e1b05a2a2e1fd2b01da3e399",
             "community_hub_visible": "1",
             "community_visible_stats": "1",
             "genres": {
@@ -353,7 +393,7 @@
             "header_image": {
               "english": "d5562ebf8bd44c51f7bceed8a20a69ca309237b9/header.jpg"
             },
-            "icon": "41a6e0907b40423e8d604184e82d471e469818e9",
+            "icon": "58614647fb136aa9e1b05a2a2e1fd2b01da3e399",
             "languages": {
               "english": "1",
               "french": "1"
@@ -495,6 +535,12 @@
         },
         "depots": {
           "branches": {
+            "beta": {
+              "buildid": "27343034",
+              "description": "beta development",
+              "timebuildupdated": 1797090873,
+              "timeupdated": 1797090882
+            },
             "public": {
               "buildid": "27148925",
               "timebuildupdated": 1796402219,
@@ -507,6 +553,7 @@
                 "oslist": "windows"
               },
               "manifests": {
+                "beta": "3676165530562694065",
                 "public": "6117751901036652088"
               }
             },
@@ -515,17 +562,18 @@
                 "oslist": "linux"
               },
               "manifests": {
+                "beta": "3537795313580900186",
                 "public": "5776744559852307176"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-10T09:08:07.932Z",
+      "observed_at": "2026-12-12T16:08:05.106Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-10T09:08:07.932Z"
+  "updated_at": "2026-12-12T16:08:05.106Z"
 }

@@ -391,11 +391,77 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-12T16:08:05.106Z",
+      "change_number": 42142903,
+      "changes": [
+        {
+          "after": "18db6e7fc8e14048b14c685bc3ff1f568260df33/library_capsule.jpg",
+          "before": "d8caceeaaee5cbff97482cffbf6545d8c85849af/library_capsule.jpg",
+          "op": "replace",
+          "path": "/appinfo/common/library_assets_full/library_capsule/image/english"
+        },
+        {
+          "after": "18db6e7fc8e14048b14c685bc3ff1f568260df33/library_capsule_2x.jpg",
+          "before": "d8caceeaaee5cbff97482cffbf6545d8c85849af/library_capsule_2x.jpg",
+          "op": "replace",
+          "path": "/appinfo/common/library_assets_full/library_capsule/image2x/english"
+        },
+        {
+          "after": "1797090312",
+          "before": "1796324940",
+          "op": "replace",
+          "path": "/appinfo/common/store_asset_mtime"
+        },
+        {
+          "after": {
+            "subtitles": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/brazilian"
+        },
+        {
+          "before": "true",
+          "op": "remove",
+          "path": "/appinfo/common/supported_languages/english/full_audio"
+        },
+        {
+          "after": {
+            "subtitles": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/japanese"
+        },
+        {
+          "after": {
+            "subtitles": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/spanish"
+        },
+        {
+          "after": {
+            "subtitles": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/tchinese"
+        },
+        {
+          "after": {
+            "subtitles": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/turkish"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41921836,
+      "change_number": 42142903,
       "data": {
         "appinfo": {
           "common": {
@@ -446,10 +512,10 @@
             "library_assets_full": {
               "library_capsule": {
                 "image": {
-                  "english": "d8caceeaaee5cbff97482cffbf6545d8c85849af/library_capsule.jpg"
+                  "english": "18db6e7fc8e14048b14c685bc3ff1f568260df33/library_capsule.jpg"
                 },
                 "image2x": {
-                  "english": "d8caceeaaee5cbff97482cffbf6545d8c85849af/library_capsule_2x.jpg"
+                  "english": "18db6e7fc8e14048b14c685bc3ff1f568260df33/library_capsule_2x.jpg"
                 }
               },
               "library_header": {
@@ -496,7 +562,7 @@
               "english": "289674a0dcad916fc6a01723d49cd161f4760c6a/capsule_231x87.jpg"
             },
             "steam_release_date": "1794644310",
-            "store_asset_mtime": "1796324940",
+            "store_asset_mtime": "1797090312",
             "store_tags": {
               "0": "597",
               "1": "599",
@@ -513,8 +579,10 @@
               "12": "13382"
             },
             "supported_languages": {
+              "brazilian": {
+                "subtitles": "true"
+              },
               "english": {
-                "full_audio": "true",
                 "subtitles": "true",
                 "supported": "true"
               },
@@ -522,6 +590,18 @@
                 "full_audio": "true",
                 "subtitles": "true",
                 "supported": "true"
+              },
+              "japanese": {
+                "subtitles": "true"
+              },
+              "spanish": {
+                "subtitles": "true"
+              },
+              "tchinese": {
+                "subtitles": "true"
+              },
+              "turkish": {
+                "subtitles": "true"
               }
             },
             "type": "Game"
@@ -584,11 +664,11 @@
           }
         }
       },
-      "observed_at": "2026-12-07T10:53:31.477Z",
+      "observed_at": "2026-12-12T16:08:05.106Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-07T10:53:31.477Z"
+  "updated_at": "2026-12-12T16:08:05.106Z"
 }
