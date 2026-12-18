@@ -563,11 +563,24 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T22:23:50.166Z",
+      "change_number": 42417753,
+      "changes": [
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/workshop_visible"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42150505,
+      "change_number": 42417753,
       "data": {
         "appinfo": {
           "common": {
@@ -771,7 +784,8 @@
                 "supported": "true"
               }
             },
-            "type": "Game"
+            "type": "Game",
+            "workshop_visible": "1"
           },
           "config": {
             "installdir": "The Trivia Show"
@@ -824,7 +838,7 @@
           }
         }
       },
-      "observed_at": "2026-12-12T21:38:11.872Z",
+      "observed_at": "2026-12-18T22:23:50.166Z",
       "tracked": true
     },
     "steam_store": {
@@ -1041,5 +1055,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T10:23:40.339Z"
+  "updated_at": "2026-12-18T22:23:50.166Z"
 }
