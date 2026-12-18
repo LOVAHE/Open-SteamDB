@@ -1000,11 +1000,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T11:08:36.425Z",
+      "change_number": 42390976,
+      "changes": [
+        {
+          "after": "27501655",
+          "before": "27486135",
+          "op": "replace",
+          "path": "/depots/branches/multiplayer/buildid"
+        },
+        {
+          "after": 1797590515,
+          "before": 1797542550,
+          "op": "replace",
+          "path": "/depots/branches/multiplayer/timebuildupdated"
+        },
+        {
+          "after": 1797590708,
+          "before": 1797542666,
+          "op": "replace",
+          "path": "/depots/branches/multiplayer/timeupdated"
+        },
+        {
+          "after": "4565419485466953687",
+          "before": "2613170130972742436",
+          "op": "replace",
+          "path": "/depots/depots/5122571/manifests/multiplayer"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42363709,
+      "change_number": 42390976,
       "data": {
         "appinfo": {
           "common": {
@@ -1167,10 +1199,10 @@
         "depots": {
           "branches": {
             "multiplayer": {
-              "buildid": "27486135",
+              "buildid": "27501655",
               "description": "Coop Testing",
-              "timebuildupdated": 1797542550,
-              "timeupdated": 1797542666
+              "timebuildupdated": 1797590515,
+              "timeupdated": 1797590708
             },
             "public": {
               "buildid": "27338948",
@@ -1181,14 +1213,14 @@
           "depots": {
             "5122571": {
               "manifests": {
-                "multiplayer": "2613170130972742436",
+                "multiplayer": "4565419485466953687",
                 "public": "5956040028737060733"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T21:30:39.220Z",
+      "observed_at": "2026-12-18T11:08:36.425Z",
       "tracked": true
     },
     "steam_store": {
@@ -1314,5 +1346,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T04:23:53.742Z"
+  "updated_at": "2026-12-18T11:08:36.425Z"
 }

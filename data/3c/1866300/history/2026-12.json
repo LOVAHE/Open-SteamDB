@@ -658,11 +658,67 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T11:08:36.425Z",
+      "change_number": 42391209,
+      "changes": [
+        {
+          "after": "27501668",
+          "before": "27387794",
+          "op": "replace",
+          "path": "/depots/branches/dev-test/buildid"
+        },
+        {
+          "after": 1797590549,
+          "before": 1797271140,
+          "op": "replace",
+          "path": "/depots/branches/dev-test/timebuildupdated"
+        },
+        {
+          "after": 1797590571,
+          "before": 1797271412,
+          "op": "replace",
+          "path": "/depots/branches/dev-test/timeupdated"
+        },
+        {
+          "after": "27501668",
+          "before": "27387794",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797590549,
+          "before": 1797271140,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797591048,
+          "before": 1797271412,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "3871927791214860648",
+          "before": "9080863522817599",
+          "op": "replace",
+          "path": "/depots/depots/1866301/manifests/dev-test"
+        },
+        {
+          "after": "3871927791214860648",
+          "before": "9080863522817599",
+          "op": "replace",
+          "path": "/depots/depots/1866301/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42211428,
+      "change_number": 42391209,
       "data": {
         "appinfo": {
           "common": {
@@ -989,15 +1045,15 @@
         "depots": {
           "branches": {
             "dev-test": {
-              "buildid": "27387794",
+              "buildid": "27501668",
               "description": "Public branch for testing upcoming content",
-              "timebuildupdated": 1797271140,
-              "timeupdated": 1797271412
+              "timebuildupdated": 1797590549,
+              "timeupdated": 1797590571
             },
             "public": {
-              "buildid": "27387794",
-              "timebuildupdated": 1797271140,
-              "timeupdated": 1797271412
+              "buildid": "27501668",
+              "timebuildupdated": 1797590549,
+              "timeupdated": 1797591048
             }
           },
           "depots": {
@@ -1006,14 +1062,14 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "dev-test": "9080863522817599",
-                "public": "9080863522817599"
+                "dev-test": "3871927791214860648",
+                "public": "3871927791214860648"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-16T08:45:01.176Z",
+      "observed_at": "2026-12-18T11:08:36.425Z",
       "tracked": true
     },
     "steam_store": {
@@ -1136,5 +1192,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T10:53:10.482Z"
+  "updated_at": "2026-12-18T11:08:36.425Z"
 }
