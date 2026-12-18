@@ -711,11 +711,111 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T05:23:07.959Z",
+      "change_number": null,
+      "changes": [
+        {
+          "after": {
+            "asset_urls": [
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632960/6baed53a1fd8d720f5482e587211ca80d9c3c75d/capsule_184x69.jpg?t=1795184434",
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632960/6baed53a1fd8d720f5482e587211ca80d9c3c75d/capsule_231x87.jpg?t=1795184434",
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632960/c736c5119e6d3a57231d5b51aa3284df42fbe84f/header.jpg?t=1795184434",
+              "https://store.akamai.steamstatic.com/images/storepagebackground/app/5632960?t=1795184434"
+            ],
+            "categories": [
+              {
+                "id": "2",
+                "name_en": "Single-player",
+                "name_zh": ""
+              },
+              {
+                "id": "10",
+                "name_en": "Game demo",
+                "name_zh": ""
+              }
+            ],
+            "genres": [
+              {
+                "id": "25",
+                "name_en": "Adventure",
+                "name_zh": ""
+              },
+              {
+                "id": "4",
+                "name_en": "Casual",
+                "name_zh": ""
+              },
+              {
+                "id": "23",
+                "name_en": "Indie",
+                "name_zh": ""
+              },
+              {
+                "id": "3",
+                "name_en": "RPG",
+                "name_zh": ""
+              },
+              {
+                "id": "2",
+                "name_en": "Strategy",
+                "name_zh": ""
+              }
+            ],
+            "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632960/c736c5119e6d3a57231d5b51aa3284df42fbe84f/header.jpg?t=1795184434",
+            "is_free": true,
+            "names": {
+              "en": "桌面遠征少女 Demo",
+              "zh": ""
+            },
+            "steam_stage": "demo",
+            "steam_url": "https://store.steampowered.com/app/5632960/"
+          },
+          "before": null,
+          "op": "replace",
+          "path": "/"
+        }
+      ],
+      "kind": "initial",
+      "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T05:23:07.959Z",
+      "change_number": 42379359,
+      "changes": [
+        {
+          "after": "27495231",
+          "before": "27490142",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797570962,
+          "before": 1797554589,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797571245,
+          "before": 1797554888,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "2989661684606704429",
+          "before": "7724974735246764891",
+          "op": "replace",
+          "path": "/depots/depots/5632961/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42370546,
+      "change_number": 42379359,
       "data": {
         "appinfo": {
           "common": {
@@ -958,25 +1058,85 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27490142",
-              "timebuildupdated": 1797554589,
-              "timeupdated": 1797554888
+              "buildid": "27495231",
+              "timebuildupdated": 1797570962,
+              "timeupdated": 1797571245
             }
           },
           "depots": {
             "5632961": {
               "manifests": {
-                "public": "7724974735246764891"
+                "public": "2989661684606704429"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T00:53:36.669Z",
+      "observed_at": "2026-12-18T05:23:07.959Z",
+      "tracked": true
+    },
+    "steam_store": {
+      "change_number": null,
+      "data": {
+        "asset_urls": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632960/6baed53a1fd8d720f5482e587211ca80d9c3c75d/capsule_184x69.jpg?t=1795184434",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632960/6baed53a1fd8d720f5482e587211ca80d9c3c75d/capsule_231x87.jpg?t=1795184434",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632960/c736c5119e6d3a57231d5b51aa3284df42fbe84f/header.jpg?t=1795184434",
+          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5632960?t=1795184434"
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "name_en": "Single-player",
+            "name_zh": ""
+          },
+          {
+            "id": "10",
+            "name_en": "Game demo",
+            "name_zh": ""
+          }
+        ],
+        "genres": [
+          {
+            "id": "25",
+            "name_en": "Adventure",
+            "name_zh": ""
+          },
+          {
+            "id": "4",
+            "name_en": "Casual",
+            "name_zh": ""
+          },
+          {
+            "id": "23",
+            "name_en": "Indie",
+            "name_zh": ""
+          },
+          {
+            "id": "3",
+            "name_en": "RPG",
+            "name_zh": ""
+          },
+          {
+            "id": "2",
+            "name_en": "Strategy",
+            "name_zh": ""
+          }
+        ],
+        "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632960/c736c5119e6d3a57231d5b51aa3284df42fbe84f/header.jpg?t=1795184434",
+        "is_free": true,
+        "names": {
+          "en": "桌面遠征少女 Demo",
+          "zh": ""
+        },
+        "steam_stage": "demo",
+        "steam_url": "https://store.steampowered.com/app/5632960/"
+      },
+      "observed_at": "2026-12-18T05:23:07.959Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T00:53:36.669Z"
+  "updated_at": "2026-12-18T05:23:07.959Z"
 }
