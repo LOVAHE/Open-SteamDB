@@ -942,11 +942,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T15:38:38.984Z",
+      "change_number": 42401459,
+      "changes": [
+        {
+          "after": "27508169",
+          "before": "27478072",
+          "op": "replace",
+          "path": "/depots/branches/test/buildid"
+        },
+        {
+          "after": 1797607319,
+          "before": 1797523005,
+          "op": "replace",
+          "path": "/depots/branches/test/timebuildupdated"
+        },
+        {
+          "after": 1797607319,
+          "before": 1797523005,
+          "op": "replace",
+          "path": "/depots/branches/test/timeupdated"
+        },
+        {
+          "after": "2813877791152031545",
+          "before": "8142020411001599587",
+          "op": "replace",
+          "path": "/depots/depots/5118501/manifests/test"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42351175,
+      "change_number": 42401459,
       "data": {
         "appinfo": {
           "common": {
@@ -1287,10 +1319,10 @@
               "timeupdated": 1797525517
             },
             "test": {
-              "buildid": "27478072",
+              "buildid": "27508169",
               "description": "dev testing game here",
-              "timebuildupdated": 1797523005,
-              "timeupdated": 1797523005
+              "timebuildupdated": 1797607319,
+              "timeupdated": 1797607319
             }
           },
           "depots": {
@@ -1316,13 +1348,13 @@
               },
               "manifests": {
                 "public": "8142020411001599587",
-                "test": "8142020411001599587"
+                "test": "2813877791152031545"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T17:38:24.640Z",
+      "observed_at": "2026-12-18T15:38:38.984Z",
       "tracked": true
     },
     "steam_store": {
@@ -1458,5 +1490,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T08:38:27.034Z"
+  "updated_at": "2026-12-18T15:38:38.984Z"
 }

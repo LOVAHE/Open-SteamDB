@@ -548,11 +548,49 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T15:38:38.984Z",
+      "change_number": 42401222,
+      "changes": [
+        {
+          "after": "27508008",
+          "before": "27476899",
+          "op": "replace",
+          "path": "/depots/branches/nightly/buildid"
+        },
+        {
+          "after": 1797606939,
+          "before": 1797520509,
+          "op": "replace",
+          "path": "/depots/branches/nightly/timebuildupdated"
+        },
+        {
+          "after": 1797606939,
+          "before": 1797520509,
+          "op": "replace",
+          "path": "/depots/branches/nightly/timeupdated"
+        },
+        {
+          "after": "1556188414509249894",
+          "before": "998161824843117425",
+          "op": "replace",
+          "path": "/depots/depots/5607091/manifests/nightly"
+        },
+        {
+          "after": "1857365255077621437",
+          "before": "360282006750880127",
+          "op": "replace",
+          "path": "/depots/depots/5607092/manifests/nightly"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42347281,
+      "change_number": 42401222,
       "data": {
         "appinfo": {
           "common": {
@@ -680,10 +718,10 @@
         "depots": {
           "branches": {
             "nightly": {
-              "buildid": "27476899",
+              "buildid": "27508008",
               "description": "Nightly build - updated every night, may be unstable (매일 밤 개발판, 불안정할 수 있음)",
-              "timebuildupdated": 1797520509,
-              "timeupdated": 1797520509
+              "timebuildupdated": 1797606939,
+              "timeupdated": 1797606939
             },
             "public": {
               "buildid": "27369523",
@@ -705,7 +743,7 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "nightly": "998161824843117425",
+                "nightly": "1556188414509249894",
                 "public": "8676646606548841265"
               }
             },
@@ -715,14 +753,14 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "nightly": "360282006750880127",
+                "nightly": "1857365255077621437",
                 "public": "8765980955168152849"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T16:54:37.625Z",
+      "observed_at": "2026-12-18T15:38:38.984Z",
       "tracked": true
     },
     "steam_store": {
@@ -797,5 +835,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T13:23:32.207Z"
+  "updated_at": "2026-12-18T15:38:38.984Z"
 }
