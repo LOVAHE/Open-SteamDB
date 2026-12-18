@@ -625,11 +625,96 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T06:53:09.019Z",
+      "change_number": null,
+      "changes": [
+        {
+          "after": {
+            "asset_urls": [
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5438560/2eff3306053c59a267fd0ef37ed508b3680c1cd4/capsule_184x69.jpg?t=1797142809",
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5438560/2eff3306053c59a267fd0ef37ed508b3680c1cd4/capsule_231x87.jpg?t=1797142809",
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5438560/6c057a5628946d50130b67f7c654ad9030b4ee44/header.jpg?t=1797142809",
+              "https://store.akamai.steamstatic.com/images/storepagebackground/app/5438560?t=1797142809"
+            ],
+            "categories": [
+              {
+                "id": "10",
+                "name_en": "Game demo",
+                "name_zh": ""
+              },
+              {
+                "id": "22",
+                "name_en": "Steam Achievements",
+                "name_zh": ""
+              },
+              {
+                "id": "23",
+                "name_en": "Steam Cloud",
+                "name_zh": ""
+              }
+            ],
+            "genres": [],
+            "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5438560/6c057a5628946d50130b67f7c654ad9030b4ee44/header.jpg?t=1797142809",
+            "is_free": true,
+            "names": {
+              "en": "IAFT Fear Diagnosis Demo",
+              "zh": ""
+            },
+            "steam_stage": "demo",
+            "steam_url": "https://store.steampowered.com/app/5438560/"
+          },
+          "before": null,
+          "op": "replace",
+          "path": "/"
+        }
+      ],
+      "kind": "initial",
+      "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T06:53:09.019Z",
+      "change_number": 42382088,
+      "changes": [
+        {
+          "after": "27495905",
+          "before": "27353387",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797573413,
+          "before": 1797139735,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797576090,
+          "before": 1797140963,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "4811432391575272452",
+          "before": "7131999355353991590",
+          "op": "replace",
+          "path": "/depots/depots/5438561/manifests/public"
+        },
+        {
+          "after": "7576537188212666225",
+          "before": "2802681155896539561",
+          "op": "replace",
+          "path": "/depots/depots/5438562/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42159106,
+      "change_number": 42382088,
       "data": {
         "appinfo": {
           "common": {
@@ -854,9 +939,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27353387",
-              "timebuildupdated": 1797139735,
-              "timeupdated": 1797140963
+              "buildid": "27495905",
+              "timebuildupdated": 1797573413,
+              "timeupdated": 1797576090
             }
           },
           "depots": {
@@ -865,7 +950,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "7131999355353991590"
+                "public": "4811432391575272452"
               }
             },
             "5438562": {
@@ -873,17 +958,56 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "2802681155896539561"
+                "public": "7576537188212666225"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-13T06:25:28.881Z",
+      "observed_at": "2026-12-18T06:53:09.019Z",
+      "tracked": true
+    },
+    "steam_store": {
+      "change_number": null,
+      "data": {
+        "asset_urls": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5438560/2eff3306053c59a267fd0ef37ed508b3680c1cd4/capsule_184x69.jpg?t=1797142809",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5438560/2eff3306053c59a267fd0ef37ed508b3680c1cd4/capsule_231x87.jpg?t=1797142809",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5438560/6c057a5628946d50130b67f7c654ad9030b4ee44/header.jpg?t=1797142809",
+          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5438560?t=1797142809"
+        ],
+        "categories": [
+          {
+            "id": "10",
+            "name_en": "Game demo",
+            "name_zh": ""
+          },
+          {
+            "id": "22",
+            "name_en": "Steam Achievements",
+            "name_zh": ""
+          },
+          {
+            "id": "23",
+            "name_en": "Steam Cloud",
+            "name_zh": ""
+          }
+        ],
+        "genres": [],
+        "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5438560/6c057a5628946d50130b67f7c654ad9030b4ee44/header.jpg?t=1797142809",
+        "is_free": true,
+        "names": {
+          "en": "IAFT Fear Diagnosis Demo",
+          "zh": ""
+        },
+        "steam_stage": "demo",
+        "steam_url": "https://store.steampowered.com/app/5438560/"
+      },
+      "observed_at": "2026-12-18T06:53:09.019Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-13T06:25:28.881Z"
+  "updated_at": "2026-12-18T06:53:09.019Z"
 }
