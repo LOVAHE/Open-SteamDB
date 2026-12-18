@@ -502,11 +502,49 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T16:39:05.355Z",
+      "change_number": 42404344,
+      "changes": [
+        {
+          "after": "100",
+          "before": "92",
+          "op": "replace",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "27509867",
+          "before": "27442104",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797611409,
+          "before": 1797425584,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797611450,
+          "before": 1797425737,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "915545321572142574",
+          "before": "3859867722335179665",
+          "op": "replace",
+          "path": "/depots/depots/5458771/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42341908,
+      "change_number": 42404344,
       "data": {
         "appinfo": {
           "common": {
@@ -621,7 +659,7 @@
             "osextended": "",
             "oslist": "windows",
             "primary_genre": "4",
-            "review_percentage": "92",
+            "review_percentage": "100",
             "review_score": "7",
             "small_capsule": {
               "english": "dddc7aa89964f0ac566ac33e9de7eeb3ea4f25e6/capsule_231x87.jpg",
@@ -698,21 +736,21 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27442104",
-              "timebuildupdated": 1797425584,
-              "timeupdated": 1797425737
+              "buildid": "27509867",
+              "timebuildupdated": 1797611409,
+              "timeupdated": 1797611450
             }
           },
           "depots": {
             "5458771": {
               "manifests": {
-                "public": "3859867722335179665"
+                "public": "915545321572142574"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T16:23:30.118Z",
+      "observed_at": "2026-12-18T16:39:05.355Z",
       "tracked": true
     },
     "steam_store": {
@@ -825,5 +863,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T13:53:31.589Z"
+  "updated_at": "2026-12-18T16:39:05.355Z"
 }

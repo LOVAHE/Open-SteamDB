@@ -560,11 +560,30 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T16:39:05.355Z",
+      "change_number": 42404093,
+      "changes": [
+        {
+          "after": "",
+          "before": "64",
+          "op": "replace",
+          "path": "/appinfo/common/osarch"
+        },
+        {
+          "before": "64",
+          "op": "remove",
+          "path": "/depots/depots/4247172/config/osarch"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42401535,
+      "change_number": 42404093,
       "data": {
         "appinfo": {
           "common": {
@@ -669,7 +688,7 @@
               }
             },
             "name": "We Need More Nails",
-            "osarch": "64",
+            "osarch": "",
             "osextended": "",
             "oslist": "windows,linux",
             "primary_genre": "1",
@@ -797,7 +816,6 @@
             },
             "4247172": {
               "config": {
-                "osarch": "64",
                 "oslist": "linux"
               },
               "manifests": {}
@@ -805,7 +823,7 @@
           }
         }
       },
-      "observed_at": "2026-12-18T15:38:38.984Z",
+      "observed_at": "2026-12-18T16:39:05.355Z",
       "tracked": true
     },
     "steam_store": {
@@ -965,5 +983,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T15:38:38.984Z"
+  "updated_at": "2026-12-18T16:39:05.355Z"
 }
