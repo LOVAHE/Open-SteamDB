@@ -459,11 +459,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T10:08:15.345Z",
+      "change_number": 42388356,
+      "changes": [
+        {
+          "after": "27500139",
+          "before": "27372548",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797586833,
+          "before": 1797226161,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797587098,
+          "before": 1797226221,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "5797724619077632139",
+          "before": "1102849268978097039",
+          "op": "replace",
+          "path": "/depots/depots/5472851/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42187122,
+      "change_number": 42388356,
       "data": {
         "appinfo": {
           "common": {
@@ -630,22 +662,22 @@
               "timeupdated": 1796302167
             },
             "public": {
-              "buildid": "27372548",
-              "timebuildupdated": 1797226161,
-              "timeupdated": 1797226221
+              "buildid": "27500139",
+              "timebuildupdated": 1797586833,
+              "timeupdated": 1797587098
             }
           },
           "depots": {
             "5472851": {
               "manifests": {
                 "experimental": "5378097368182031476",
-                "public": "1102849268978097039"
+                "public": "5797724619077632139"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T16:38:21.247Z",
+      "observed_at": "2026-12-18T10:08:15.345Z",
       "tracked": true
     },
     "steam_store": {
@@ -750,5 +782,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T09:23:34.750Z"
+  "updated_at": "2026-12-18T10:08:15.345Z"
 }
