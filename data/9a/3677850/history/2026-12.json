@@ -558,11 +558,59 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T21:23:42.074Z",
+      "change_number": 42415937,
+      "changes": [
+        {
+          "after": "71",
+          "before": "75",
+          "op": "replace",
+          "path": "/appinfo/common/metacritic_score"
+        },
+        {
+          "after": "27516172",
+          "before": "26816315",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797628531,
+          "before": 1795191883,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797628531,
+          "before": 1795207046,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "737418895961529016",
+          "before": "376898508201814023",
+          "op": "replace",
+          "path": "/depots/depots/3677851/manifests/public"
+        },
+        {
+          "after": "4348434939174572958",
+          "op": "add",
+          "path": "/depots/depots/3677852/manifests/public"
+        },
+        {
+          "after": "4943162238502948258",
+          "op": "add",
+          "path": "/depots/depots/3677853/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42352165,
+      "change_number": 42415937,
       "data": {
         "appinfo": {
           "common": {
@@ -680,7 +728,7 @@
             },
             "metacritic_fullurl": "https://www.metacritic.com/game/pc/springs-eternal?ftag=MCD-06-10aaa1f",
             "metacritic_name": "Springs, Eternal",
-            "metacritic_score": "75",
+            "metacritic_score": "71",
             "name": "Springs, Eternal",
             "name_localized": {
               "schinese": "永泉"
@@ -828,15 +876,15 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26816315",
-              "timebuildupdated": 1795191883,
-              "timeupdated": 1795207046
+              "buildid": "27516172",
+              "timebuildupdated": 1797628531,
+              "timeupdated": 1797628531
             }
           },
           "depots": {
             "3677851": {
               "manifests": {
-                "public": "376898508201814023"
+                "public": "737418895961529016"
               }
             },
             "3677852": {
@@ -844,19 +892,23 @@
                 "osarch": "64",
                 "oslist": "macos"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "4348434939174572958"
+              }
             },
             "3677853": {
               "config": {
                 "osarch": "64",
                 "oslist": "linux"
               },
-              "manifests": {}
+              "manifests": {
+                "public": "4943162238502948258"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T17:38:24.640Z",
+      "observed_at": "2026-12-18T21:23:42.074Z",
       "tracked": true
     },
     "steam_store": {
@@ -1035,5 +1087,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T09:23:34.750Z"
+  "updated_at": "2026-12-18T21:23:42.074Z"
 }

@@ -348,11 +348,69 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T21:23:42.074Z",
+      "change_number": 42415545,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27516011",
+            "description": "First build of game.",
+            "timebuildupdated": 1797628049,
+            "timeupdated": 1797628049
+          },
+          "op": "add",
+          "path": "/depots/branches/legacy"
+        },
+        {
+          "before": {
+            "buildid": "27515621",
+            "description": "First build of game.",
+            "timebuildupdated": 1797626991,
+            "timeupdated": 1797626991
+          },
+          "op": "remove",
+          "path": "/depots/branches/legasy"
+        },
+        {
+          "after": "5335310733797806783",
+          "op": "add",
+          "path": "/depots/depots/5266521/manifests/legacy"
+        },
+        {
+          "before": "5335310733797806783",
+          "op": "remove",
+          "path": "/depots/depots/5266521/manifests/legasy"
+        },
+        {
+          "after": "3750259822682495114",
+          "op": "add",
+          "path": "/depots/depots/5266522/manifests/legacy"
+        },
+        {
+          "before": "3750259822682495114",
+          "op": "remove",
+          "path": "/depots/depots/5266522/manifests/legasy"
+        },
+        {
+          "after": "7959536335144010242",
+          "op": "add",
+          "path": "/depots/depots/5266523/manifests/legacy"
+        },
+        {
+          "before": "7959536335144010242",
+          "op": "remove",
+          "path": "/depots/depots/5266523/manifests/legasy"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42414810,
+      "change_number": 42415545,
       "data": {
         "appinfo": {
           "common": {
@@ -486,11 +544,11 @@
         },
         "depots": {
           "branches": {
-            "legasy": {
-              "buildid": "27515621",
+            "legacy": {
+              "buildid": "27516011",
               "description": "First build of game.",
-              "timebuildupdated": 1797626991,
-              "timeupdated": 1797626991
+              "timebuildupdated": 1797628049,
+              "timeupdated": 1797628049
             },
             "public": {
               "buildid": "27515545",
@@ -501,7 +559,7 @@
           "depots": {
             "5266521": {
               "manifests": {
-                "legasy": "5335310733797806783",
+                "legacy": "5335310733797806783",
                 "public": "3320700648201312478"
               }
             },
@@ -511,20 +569,20 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "legasy": "3750259822682495114",
+                "legacy": "3750259822682495114",
                 "public": "3750259822682495114"
               }
             },
             "5266523": {
               "manifests": {
-                "legasy": "7959536335144010242",
+                "legacy": "7959536335144010242",
                 "public": "7959536335144010242"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T20:54:40.962Z",
+      "observed_at": "2026-12-18T21:23:42.074Z",
       "tracked": true
     },
     "steam_store": {
@@ -646,5 +704,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T20:54:40.962Z"
+  "updated_at": "2026-12-18T21:23:42.074Z"
 }
