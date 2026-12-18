@@ -483,11 +483,58 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T20:54:40.962Z",
+      "change_number": 42414472,
+      "changes": [
+        {
+          "before": {
+            "buildid": "27514801",
+            "description": "beta testing",
+            "timebuildupdated": 1797624598,
+            "timeupdated": 1797624632
+          },
+          "op": "remove",
+          "path": "/depots/branches/beta-testing"
+        },
+        {
+          "after": "27515428",
+          "before": "27434492",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797626407,
+          "before": 1797403026,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797626453,
+          "before": 1797403573,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "before": "6303716765206670910",
+          "op": "remove",
+          "path": "/depots/depots/5499681/manifests/beta-testing"
+        },
+        {
+          "after": "6496530960433372473",
+          "before": "6265994320208834894",
+          "op": "replace",
+          "path": "/depots/depots/5499681/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42413401,
+      "change_number": 42414472,
       "data": {
         "appinfo": {
           "common": {
@@ -680,16 +727,10 @@
         },
         "depots": {
           "branches": {
-            "beta-testing": {
-              "buildid": "27514801",
-              "description": "beta testing",
-              "timebuildupdated": 1797624598,
-              "timeupdated": 1797624632
-            },
             "public": {
-              "buildid": "27434492",
-              "timebuildupdated": 1797403026,
-              "timeupdated": 1797403573
+              "buildid": "27515428",
+              "timebuildupdated": 1797626407,
+              "timeupdated": 1797626453
             }
           },
           "depots": {
@@ -703,14 +744,13 @@
             },
             "5499681": {
               "manifests": {
-                "beta-testing": "6303716765206670910",
-                "public": "6265994320208834894"
+                "public": "6496530960433372473"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T20:23:44.172Z",
+      "observed_at": "2026-12-18T20:54:40.962Z",
       "tracked": true
     },
     "steam_store": {
@@ -872,5 +912,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T20:23:44.172Z"
+  "updated_at": "2026-12-18T20:54:40.962Z"
 }

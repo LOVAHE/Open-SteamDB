@@ -993,11 +993,49 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T20:54:40.962Z",
+      "change_number": 42414016,
+      "changes": [
+        {
+          "after": "27511803",
+          "before": "27450248",
+          "op": "replace",
+          "path": "/depots/branches/pre-release-test/buildid"
+        },
+        {
+          "after": 1797616180,
+          "before": 1797444974,
+          "op": "replace",
+          "path": "/depots/branches/pre-release-test/timebuildupdated"
+        },
+        {
+          "after": 1797625603,
+          "before": 1797445082,
+          "op": "replace",
+          "path": "/depots/branches/pre-release-test/timeupdated"
+        },
+        {
+          "after": "5344294773399989458",
+          "before": "6683403084888637524",
+          "op": "replace",
+          "path": "/depots/depots/5504191/manifests/pre-release-test"
+        },
+        {
+          "after": "3791953409731643704",
+          "before": "2472845711904703951",
+          "op": "replace",
+          "path": "/depots/depots/5504192/manifests/pre-release-test"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42345891,
+      "change_number": 42414016,
       "data": {
         "appinfo": {
           "common": {
@@ -1246,10 +1284,10 @@
         "depots": {
           "branches": {
             "pre-release-test": {
-              "buildid": "27450248",
+              "buildid": "27511803",
               "description": "Testing branch before the new releases",
-              "timebuildupdated": 1797444974,
-              "timeupdated": 1797445082
+              "timebuildupdated": 1797616180,
+              "timeupdated": 1797625603
             },
             "public": {
               "buildid": "27422656",
@@ -1260,7 +1298,7 @@
           "depots": {
             "5504191": {
               "manifests": {
-                "pre-release-test": "6683403084888637524",
+                "pre-release-test": "5344294773399989458",
                 "public": "7416337525019588477"
               }
             },
@@ -1270,14 +1308,14 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "pre-release-test": "2472845711904703951",
+                "pre-release-test": "3791953409731643704",
                 "public": "7765608846624427104"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T17:38:24.640Z",
+      "observed_at": "2026-12-18T20:54:40.962Z",
       "tracked": true
     },
     "steam_store": {
@@ -1406,5 +1444,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T11:23:29.936Z"
+  "updated_at": "2026-12-18T20:54:40.962Z"
 }

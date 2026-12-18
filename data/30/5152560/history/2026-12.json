@@ -1803,11 +1803,61 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T20:54:40.962Z",
+      "change_number": 42414199,
+      "changes": [
+        {
+          "after": "27504613",
+          "before": "27483681",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797598447,
+          "before": 1797535930,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797625945,
+          "before": 1797541693,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "windows"
+            },
+            "depotfromapp": 228980,
+            "manifests": {},
+            "sharedinstall": true
+          },
+          "op": "add",
+          "path": "/depots/depots/228989"
+        },
+        {
+          "after": "1314351342424170879",
+          "before": "3712887402658920309",
+          "op": "replace",
+          "path": "/depots/depots/5152561/manifests/public"
+        },
+        {
+          "after": "5719506717434740171",
+          "before": "9052014514554460839",
+          "op": "replace",
+          "path": "/depots/depots/5152564/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42395490,
+      "change_number": 42414199,
       "data": {
         "appinfo": {
           "common": {
@@ -2121,18 +2171,26 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27483681",
-              "timebuildupdated": 1797535930,
-              "timeupdated": 1797541693
+              "buildid": "27504613",
+              "timebuildupdated": 1797598447,
+              "timeupdated": 1797625945
             }
           },
           "depots": {
+            "228989": {
+              "config": {
+                "oslist": "windows"
+              },
+              "depotfromapp": 228980,
+              "manifests": {},
+              "sharedinstall": true
+            },
             "5152561": {
               "config": {
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "3712887402658920309"
+                "public": "1314351342424170879"
               }
             },
             "5152564": {
@@ -2140,13 +2198,13 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "9052014514554460839"
+                "public": "5719506717434740171"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T13:53:31.589Z",
+      "observed_at": "2026-12-18T20:54:40.962Z",
       "tracked": true
     },
     "steam_store": {
@@ -2360,5 +2418,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T13:53:31.589Z"
+  "updated_at": "2026-12-18T20:54:40.962Z"
 }

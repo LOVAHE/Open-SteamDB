@@ -1052,11 +1052,105 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T20:54:40.962Z",
+      "change_number": 42414895,
+      "changes": [
+        {
+          "after": "Patch 1.0.1",
+          "before": "Version 1.0.1",
+          "op": "replace",
+          "path": "/depots/branches/1.0.1/description"
+        },
+        {
+          "after": "Patch v1.0.3",
+          "before": "Preview v1.0.3",
+          "op": "replace",
+          "path": "/depots/branches/1.0.3/description"
+        },
+        {
+          "after": "Patch v1.0.4",
+          "before": "Preview v1.0.4",
+          "op": "replace",
+          "path": "/depots/branches/1.0.4/description"
+        },
+        {
+          "after": "Patch v1.0.5",
+          "before": "Preview v1.0.5",
+          "op": "replace",
+          "path": "/depots/branches/1.0.5/description"
+        },
+        {
+          "after": "Patch v1.0.6",
+          "before": "Preview v1.0.6",
+          "op": "replace",
+          "path": "/depots/branches/1.0.6/description"
+        },
+        {
+          "after": "Patch v1.0.7",
+          "before": "Preview v1.0.7",
+          "op": "replace",
+          "path": "/depots/branches/1.0.7/description"
+        },
+        {
+          "after": {
+            "buildid": "27502843",
+            "description": "Update 1.1.0",
+            "timebuildupdated": 1797593676,
+            "timeupdated": 1797627064
+          },
+          "op": "add",
+          "path": "/depots/branches/1.1.0"
+        },
+        {
+          "after": "27515146",
+          "before": "27503597",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797625539,
+          "before": 1797595731,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797626261,
+          "before": 1797596060,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "127798538242779564",
+          "op": "add",
+          "path": "/depots/depots/5335511/manifests/1.1.0"
+        },
+        {
+          "after": "1104771921502268366",
+          "before": "3648885951326619089",
+          "op": "replace",
+          "path": "/depots/depots/5335511/manifests/public"
+        },
+        {
+          "after": "1116984209139994958",
+          "op": "add",
+          "path": "/depots/depots/5335512/manifests/1.1.0"
+        },
+        {
+          "after": "601697430382827341",
+          "before": "6142465907037187904",
+          "op": "replace",
+          "path": "/depots/depots/5335512/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42405106,
+      "change_number": 42414895,
       "data": {
         "appinfo": {
           "common": {
@@ -1360,44 +1454,50 @@
           "branches": {
             "1.0.1": {
               "buildid": "26154243",
-              "description": "Version 1.0.1",
+              "description": "Patch 1.0.1",
               "timebuildupdated": 1792740901,
               "timeupdated": 1792740917
             },
             "1.0.3": {
               "buildid": "26178863",
-              "description": "Preview v1.0.3",
+              "description": "Patch v1.0.3",
               "timebuildupdated": 1792827506,
               "timeupdated": 1792828096
             },
             "1.0.4": {
               "buildid": "26203101",
-              "description": "Preview v1.0.4",
+              "description": "Patch v1.0.4",
               "timebuildupdated": 1792960810,
               "timeupdated": 1792960964
             },
             "1.0.5": {
               "buildid": "26317497",
-              "description": "Preview v1.0.5",
+              "description": "Patch v1.0.5",
               "timebuildupdated": 1793344740,
               "timeupdated": 1793344760
             },
             "1.0.6": {
               "buildid": "26682829",
-              "description": "Preview v1.0.6",
+              "description": "Patch v1.0.6",
               "timebuildupdated": 1794751619,
               "timeupdated": 1794752646
             },
             "1.0.7": {
               "buildid": "27085255",
-              "description": "Preview v1.0.7",
+              "description": "Patch v1.0.7",
               "timebuildupdated": 1796208766,
               "timeupdated": 1796237903
             },
+            "1.1.0": {
+              "buildid": "27502843",
+              "description": "Update 1.1.0",
+              "timebuildupdated": 1797593676,
+              "timeupdated": 1797627064
+            },
             "public": {
-              "buildid": "27503597",
-              "timebuildupdated": 1797595731,
-              "timeupdated": 1797596060
+              "buildid": "27515146",
+              "timebuildupdated": 1797625539,
+              "timeupdated": 1797626261
             }
           },
           "depots": {
@@ -1412,7 +1512,8 @@
                 "1.0.5": "4133263528433366014",
                 "1.0.6": "43933022531591698",
                 "1.0.7": "1704877408561439609",
-                "public": "3648885951326619089"
+                "1.1.0": "127798538242779564",
+                "public": "1104771921502268366"
               }
             },
             "5335512": {
@@ -1423,13 +1524,14 @@
                 "1.0.5": "3452808884957733891",
                 "1.0.6": "550080655190914745",
                 "1.0.7": "1116984209139994958",
-                "public": "6142465907037187904"
+                "1.1.0": "1116984209139994958",
+                "public": "601697430382827341"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T17:08:28.235Z",
+      "observed_at": "2026-12-18T20:54:40.962Z",
       "tracked": true
     },
     "steam_store": {
@@ -1635,5 +1737,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T17:08:28.235Z"
+  "updated_at": "2026-12-18T20:54:40.962Z"
 }
