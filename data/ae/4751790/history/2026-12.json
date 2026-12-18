@@ -348,11 +348,49 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T20:23:44.172Z",
+      "change_number": 42413871,
+      "changes": [
+        {
+          "after": "windows,linux",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "27514982",
+          "before": "26333646",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797625072,
+          "before": 1793392325,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797625257,
+          "before": 1793392340,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "2149003270684898525",
+          "before": "2130320463811962252",
+          "op": "replace",
+          "path": "/depots/depots/4751791/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42058294,
+      "change_number": 42413871,
       "data": {
         "appinfo": {
           "common": {
@@ -446,7 +484,7 @@
             "name": "TRY",
             "osarch": "64",
             "osextended": "",
-            "oslist": "windows",
+            "oslist": "windows,linux",
             "primary_genre": "25",
             "small_capsule": {
               "english": "b4d6a088be2cc804f1cd2b3e952ff8f170311461/capsule_231x87.jpg"
@@ -533,21 +571,21 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26333646",
-              "timebuildupdated": 1793392325,
-              "timeupdated": 1793392340
+              "buildid": "27514982",
+              "timebuildupdated": 1797625072,
+              "timeupdated": 1797625257
             }
           },
           "depots": {
             "4751791": {
               "manifests": {
-                "public": "2130320463811962252"
+                "public": "2149003270684898525"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-10T13:53:18.479Z",
+      "observed_at": "2026-12-18T20:23:44.172Z",
       "tracked": true
     },
     "steam_store": {
@@ -668,5 +706,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T06:23:38.607Z"
+  "updated_at": "2026-12-18T20:23:44.172Z"
 }

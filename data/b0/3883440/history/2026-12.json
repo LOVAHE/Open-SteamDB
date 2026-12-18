@@ -305,11 +305,34 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T20:23:44.172Z",
+      "change_number": 42413203,
+      "changes": [
+        {
+          "before": {
+            "buildid": "26893538",
+            "description": "Alpha test build",
+            "timebuildupdated": 1795525118,
+            "timeupdated": 1795525234
+          },
+          "op": "remove",
+          "path": "/depots/branches/alphatest"
+        },
+        {
+          "before": "3601322496135163272",
+          "op": "remove",
+          "path": "/depots/depots/3883441/manifests/alphatest"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41424991,
+      "change_number": 42413203,
       "data": {
         "appinfo": {
           "common": {
@@ -456,12 +479,6 @@
         },
         "depots": {
           "branches": {
-            "alphatest": {
-              "buildid": "26893538",
-              "description": "Alpha test build",
-              "timebuildupdated": 1795525118,
-              "timeupdated": 1795525234
-            },
             "public": {
               "buildid": "26893538",
               "timebuildupdated": 1795525118,
@@ -474,14 +491,13 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "alphatest": "3601322496135163272",
                 "public": "3601322496135163272"
               }
             }
           }
         }
       },
-      "observed_at": "2026-11-24T13:08:39.017Z",
+      "observed_at": "2026-12-18T20:23:44.172Z",
       "tracked": true
     },
     "steam_store": {
@@ -606,5 +622,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T09:23:34.750Z"
+  "updated_at": "2026-12-18T20:23:44.172Z"
 }
