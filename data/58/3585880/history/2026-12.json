@@ -816,11 +816,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T17:38:24.454Z",
+      "change_number": 42406813,
+      "changes": [
+        {
+          "after": "27511374",
+          "before": "27477568",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797615108,
+          "before": 1797521993,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797615218,
+          "before": 1797522052,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "7405424879240773915",
+          "before": "5656808037949974645",
+          "op": "replace",
+          "path": "/depots/depots/3585881/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42348428,
+      "change_number": 42406813,
       "data": {
         "appinfo": {
           "common": {
@@ -1056,9 +1088,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27477568",
-              "timebuildupdated": 1797521993,
-              "timeupdated": 1797522052
+              "buildid": "27511374",
+              "timebuildupdated": 1797615108,
+              "timeupdated": 1797615218
             }
           },
           "depots": {
@@ -1084,13 +1116,13 @@
                 "oslist": "windows,linux"
               },
               "manifests": {
-                "public": "5656808037949974645"
+                "public": "7405424879240773915"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T17:38:24.640Z",
+      "observed_at": "2026-12-18T17:38:24.454Z",
       "tracked": true
     },
     "steam_store": {
@@ -1238,5 +1270,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T10:53:10.482Z"
+  "updated_at": "2026-12-18T17:38:24.454Z"
 }

@@ -1716,11 +1716,41 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T17:38:24.454Z",
+      "change_number": 42405799,
+      "changes": [
+        {
+          "after": {
+            "addpath": "",
+            "os": "Linux",
+            "oscompare": "=",
+            "root": "WinAppDataRoaming",
+            "useinstead": "LinuxXdgDataHome"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides/1"
+        },
+        {
+          "after": {
+            "config": {
+              "osarch": "64",
+              "oslist": "linux"
+            },
+            "manifests": {}
+          },
+          "op": "add",
+          "path": "/depots/depots/5277583"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42398928,
+      "change_number": 42405799,
       "data": {
         "appinfo": {
           "common": {
@@ -2014,6 +2044,13 @@
                 "oscompare": "=",
                 "root": "WinAppDataRoaming",
                 "useinstead": "MacAppSupport"
+              },
+              "1": {
+                "addpath": "",
+                "os": "Linux",
+                "oscompare": "=",
+                "root": "WinAppDataRoaming",
+                "useinstead": "LinuxXdgDataHome"
               }
             },
             "savefiles": {
@@ -2054,11 +2091,18 @@
               "manifests": {
                 "public": "3120655506259737324"
               }
+            },
+            "5277583": {
+              "config": {
+                "osarch": "64",
+                "oslist": "linux"
+              },
+              "manifests": {}
             }
           }
         }
       },
-      "observed_at": "2026-12-18T14:23:34.243Z",
+      "observed_at": "2026-12-18T17:38:24.454Z",
       "tracked": true
     },
     "steam_store": {
@@ -2211,5 +2255,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T14:23:34.243Z"
+  "updated_at": "2026-12-18T17:38:24.454Z"
 }

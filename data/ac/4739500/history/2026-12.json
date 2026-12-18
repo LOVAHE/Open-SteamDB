@@ -822,11 +822,62 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T17:38:24.454Z",
+      "change_number": 42406497,
+      "changes": [
+        {
+          "after": "27511164",
+          "before": "27292360",
+          "op": "replace",
+          "path": "/depots/branches/public_beta/buildid"
+        },
+        {
+          "after": 1797614592,
+          "before": 1796917786,
+          "op": "replace",
+          "path": "/depots/branches/public_beta/timebuildupdated"
+        },
+        {
+          "after": 1797614749,
+          "before": 1796917985,
+          "op": "replace",
+          "path": "/depots/branches/public_beta/timeupdated"
+        },
+        {
+          "after": "5279454438957929871",
+          "before": "5200569570648643862",
+          "op": "replace",
+          "path": "/depots/depots/4739501/manifests/public_beta"
+        },
+        {
+          "after": "9117813309867013232",
+          "before": "1649478296519170202",
+          "op": "replace",
+          "path": "/depots/depots/4739504/manifests/public_beta"
+        },
+        {
+          "after": {
+            "config": {
+              "osarch": "64",
+              "oslist": "linux"
+            },
+            "manifests": {
+              "public_beta": "2363231217294886385"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/4739505"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42404908,
+      "change_number": 42406497,
       "data": {
         "appinfo": {
           "common": {
@@ -1117,17 +1168,17 @@
               "timeupdated": 1797001816
             },
             "public_beta": {
-              "buildid": "27292360",
+              "buildid": "27511164",
               "description": "Public test branch",
-              "timebuildupdated": 1796917786,
-              "timeupdated": 1796917985
+              "timebuildupdated": 1797614592,
+              "timeupdated": 1797614749
             }
           },
           "depots": {
             "4739501": {
               "manifests": {
                 "public": "5200569570648643862",
-                "public_beta": "5200569570648643862"
+                "public_beta": "5279454438957929871"
               }
             },
             "4739502": {
@@ -1156,13 +1207,22 @@
               },
               "manifests": {
                 "public": "1649478296519170202",
-                "public_beta": "1649478296519170202"
+                "public_beta": "9117813309867013232"
+              }
+            },
+            "4739505": {
+              "config": {
+                "osarch": "64",
+                "oslist": "linux"
+              },
+              "manifests": {
+                "public_beta": "2363231217294886385"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T17:08:28.235Z",
+      "observed_at": "2026-12-18T17:38:24.454Z",
       "tracked": true
     },
     "steam_store": {
@@ -1328,5 +1388,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T17:08:28.235Z"
+  "updated_at": "2026-12-18T17:38:24.454Z"
 }

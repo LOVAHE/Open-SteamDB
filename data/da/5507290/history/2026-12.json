@@ -883,11 +883,59 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T17:38:24.454Z",
+      "change_number": 42406605,
+      "changes": [
+        {
+          "after": "27511138",
+          "before": "27416338",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797614535,
+          "before": 1797351023,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797614902,
+          "before": 1797351136,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "1160491462685768067",
+          "before": "5795786489302454321",
+          "op": "replace",
+          "path": "/depots/depots/5507291/manifests/public"
+        },
+        {
+          "after": "7453847108036070744",
+          "before": "8362246634004203951",
+          "op": "replace",
+          "path": "/depots/depots/5507292/manifests/public"
+        },
+        {
+          "after": {
+            "dlcappid": 5843020,
+            "manifests": {
+              "public": "2922128526158772995"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/5843020"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42254108,
+      "change_number": 42406605,
       "data": {
         "appinfo": {
           "common": {
@@ -1186,9 +1234,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27416338",
-              "timebuildupdated": 1797351023,
-              "timeupdated": 1797351136
+              "buildid": "27511138",
+              "timebuildupdated": 1797614535,
+              "timeupdated": 1797614902
             }
           },
           "depots": {
@@ -1198,7 +1246,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "5795786489302454321"
+                "public": "1160491462685768067"
               }
             },
             "5507292": {
@@ -1207,7 +1255,7 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "8362246634004203951"
+                "public": "7453847108036070744"
               }
             },
             "5652980": {
@@ -1221,11 +1269,17 @@
               "manifests": {
                 "public": "9077722122930891075"
               }
+            },
+            "5843020": {
+              "dlcappid": 5843020,
+              "manifests": {
+                "public": "2922128526158772995"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T16:49:44.666Z",
+      "observed_at": "2026-12-18T17:38:24.454Z",
       "tracked": true
     },
     "steam_store": {
@@ -1361,5 +1415,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T10:38:17.285Z"
+  "updated_at": "2026-12-18T17:38:24.454Z"
 }

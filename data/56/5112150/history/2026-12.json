@@ -601,11 +601,34 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T17:38:24.454Z",
+      "change_number": 42405902,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27510836",
+            "description": "Build for testing radical changes",
+            "timebuildupdated": 1797613831,
+            "timeupdated": 1797613882
+          },
+          "op": "add",
+          "path": "/depots/branches/beta"
+        },
+        {
+          "after": "1530920057157928936",
+          "op": "add",
+          "path": "/depots/depots/5112151/manifests/beta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42397007,
+      "change_number": 42405902,
       "data": {
         "appinfo": {
           "common": {
@@ -873,6 +896,12 @@
         },
         "depots": {
           "branches": {
+            "beta": {
+              "buildid": "27510836",
+              "description": "Build for testing radical changes",
+              "timebuildupdated": 1797613831,
+              "timeupdated": 1797613882
+            },
             "public": {
               "buildid": "27482367",
               "timebuildupdated": 1797532450,
@@ -882,13 +911,14 @@
           "depots": {
             "5112151": {
               "manifests": {
+                "beta": "1530920057157928936",
                 "public": "6500589108683385104"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T13:38:35.021Z",
+      "observed_at": "2026-12-18T17:38:24.454Z",
       "tracked": true
     },
     "steam_store": {
@@ -1007,5 +1037,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T13:38:35.021Z"
+  "updated_at": "2026-12-18T17:38:24.454Z"
 }

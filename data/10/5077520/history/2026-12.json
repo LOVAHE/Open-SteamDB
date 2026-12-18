@@ -525,11 +525,49 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T17:38:24.454Z",
+      "change_number": 42406443,
+      "changes": [
+        {
+          "after": "27479424",
+          "before": "27323968",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797525747,
+          "before": 1797011773,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797614639,
+          "before": 1797116577,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "3693949788293674896",
+          "before": "246470807184309691",
+          "op": "replace",
+          "path": "/depots/depots/5077521/manifests/public"
+        },
+        {
+          "after": "4971778226427474628",
+          "before": "41211706727235121",
+          "op": "replace",
+          "path": "/depots/depots/5077522/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42351363,
+      "change_number": 42406443,
       "data": {
         "appinfo": {
           "common": {
@@ -689,9 +727,9 @@
               "timeupdated": 1797525748
             },
             "public": {
-              "buildid": "27323968",
-              "timebuildupdated": 1797011773,
-              "timeupdated": 1797116577
+              "buildid": "27479424",
+              "timebuildupdated": 1797525747,
+              "timeupdated": 1797614639
             }
           },
           "depots": {
@@ -701,7 +739,7 @@
               },
               "manifests": {
                 "native-test": "3693949788293674896",
-                "public": "246470807184309691"
+                "public": "3693949788293674896"
               }
             },
             "5077522": {
@@ -710,13 +748,13 @@
               },
               "manifests": {
                 "native-test": "4971778226427474628",
-                "public": "41211706727235121"
+                "public": "4971778226427474628"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T17:23:09.626Z",
+      "observed_at": "2026-12-18T17:38:24.454Z",
       "tracked": true
     },
     "steam_store": {
@@ -843,5 +881,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T12:23:43.491Z"
+  "updated_at": "2026-12-18T17:38:24.454Z"
 }
