@@ -443,11 +443,69 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T16:23:28.051Z",
+      "change_number": 42402486,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27508739",
+            "description": "Gecici birlestirme dali",
+            "timebuildupdated": 1797608749,
+            "timeupdated": 1797608749
+          },
+          "op": "add",
+          "path": "/depots/branches/merge"
+        },
+        {
+          "after": "27508739",
+          "before": "27483111",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797608749,
+          "before": 1797534488,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797608813,
+          "before": 1797577938,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "9119437211180723166",
+          "op": "add",
+          "path": "/depots/depots/5625811/manifests/merge"
+        },
+        {
+          "after": "9119437211180723166",
+          "before": "4552325006841664986",
+          "op": "replace",
+          "path": "/depots/depots/5625811/manifests/public"
+        },
+        {
+          "after": "3875824400449249874",
+          "op": "add",
+          "path": "/depots/depots/5625812/manifests/merge"
+        },
+        {
+          "after": "3875824400449249874",
+          "before": "509239886646759251",
+          "op": "replace",
+          "path": "/depots/depots/5625812/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42382944,
+      "change_number": 42402486,
       "data": {
         "appinfo": {
           "common": {
@@ -660,10 +718,16 @@
         },
         "depots": {
           "branches": {
+            "merge": {
+              "buildid": "27508739",
+              "description": "Gecici birlestirme dali",
+              "timebuildupdated": 1797608749,
+              "timeupdated": 1797608749
+            },
             "public": {
-              "buildid": "27483111",
-              "timebuildupdated": 1797534488,
-              "timeupdated": 1797577938
+              "buildid": "27508739",
+              "timebuildupdated": 1797608749,
+              "timeupdated": 1797608813
             }
           },
           "depots": {
@@ -672,7 +736,8 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "4552325006841664986"
+                "merge": "9119437211180723166",
+                "public": "9119437211180723166"
               }
             },
             "5625812": {
@@ -680,13 +745,14 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "509239886646759251"
+                "merge": "3875824400449249874",
+                "public": "3875824400449249874"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T07:38:40.575Z",
+      "observed_at": "2026-12-18T16:23:28.051Z",
       "tracked": true
     },
     "steam_store": {
@@ -830,5 +896,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T07:38:40.575Z"
+  "updated_at": "2026-12-18T16:23:28.051Z"
 }
