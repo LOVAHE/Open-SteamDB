@@ -924,11 +924,70 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T17:08:28.235Z",
+      "change_number": 42405763,
+      "changes": [
+        {
+          "after": "macos64,macosapplesilicon",
+          "before": "",
+          "op": "replace",
+          "path": "/appinfo/common/osextended"
+        },
+        {
+          "after": "windows,macos,linux",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "27510356",
+          "before": "27482724",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797612612,
+          "before": 1797533344,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797613639,
+          "before": 1797533729,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "3158605140271679574",
+          "before": "7665943923315565615",
+          "op": "replace",
+          "path": "/depots/depots/5642071/manifests/public"
+        },
+        {
+          "after": "2343291608000380465",
+          "op": "add",
+          "path": "/depots/depots/5642072/manifests/public"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "linux"
+            },
+            "manifests": {}
+          },
+          "op": "add",
+          "path": "/depots/depots/5642073"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42357916,
+      "change_number": 42405763,
       "data": {
         "appinfo": {
           "common": {
@@ -1060,8 +1119,8 @@
               "tchinese": "掛機王座 試玩版"
             },
             "osarch": "64",
-            "osextended": "",
-            "oslist": "windows",
+            "osextended": "macos64,macosapplesilicon",
+            "oslist": "windows,macos,linux",
             "parent": "5588000",
             "primary_genre": "4",
             "review_percentage": "85",
@@ -1152,9 +1211,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27482724",
-              "timebuildupdated": 1797533344,
-              "timeupdated": 1797533729
+              "buildid": "27510356",
+              "timebuildupdated": 1797612612,
+              "timeupdated": 1797613639
             }
           },
           "depots": {
@@ -1163,19 +1222,27 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "7665943923315565615"
+                "public": "3158605140271679574"
               }
             },
             "5642072": {
               "config": {
                 "oslist": "macos"
               },
+              "manifests": {
+                "public": "2343291608000380465"
+              }
+            },
+            "5642073": {
+              "config": {
+                "oslist": "linux"
+              },
               "manifests": {}
             }
           }
         }
       },
-      "observed_at": "2026-12-17T18:57:40.533Z",
+      "observed_at": "2026-12-18T17:08:28.235Z",
       "tracked": true
     },
     "steam_store": {
@@ -1313,5 +1380,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T11:54:00.647Z"
+  "updated_at": "2026-12-18T17:08:28.235Z"
 }
