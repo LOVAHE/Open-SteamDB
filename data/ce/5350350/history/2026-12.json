@@ -189,11 +189,30 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T01:23:28.761Z",
+      "change_number": 42371749,
+      "changes": [
+        {
+          "after": "1797271200",
+          "before": "1797181448",
+          "op": "replace",
+          "path": "/appinfo/common/steam_release_date"
+        },
+        {
+          "after": "true",
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/english/subtitles"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42364328,
+      "change_number": 42371749,
       "data": {
         "appinfo": {
           "common": {
@@ -285,11 +304,12 @@
             "small_capsule": {
               "english": "b929a3e34cd4692dae3dc8ab0b2ebf98d4db1b56/capsule_231x87.jpg"
             },
-            "steam_release_date": "1797181448",
+            "steam_release_date": "1797271200",
             "store_asset_mtime": "1797175837",
             "supported_languages": {
               "english": {
                 "full_audio": "true",
+                "subtitles": "true",
                 "supported": "true"
               }
             },
@@ -337,11 +357,11 @@
           }
         }
       },
-      "observed_at": "2026-12-17T21:41:35.890Z",
+      "observed_at": "2026-12-18T01:23:28.761Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-17T21:41:35.890Z"
+  "updated_at": "2026-12-18T01:23:28.761Z"
 }
