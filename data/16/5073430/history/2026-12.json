@@ -803,11 +803,54 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T17:54:44.859Z",
+      "change_number": 42407521,
+      "changes": [
+        {
+          "after": "83",
+          "before": "82",
+          "op": "replace",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "5774150",
+          "op": "add",
+          "path": "/appinfo/extended/listofdlc"
+        },
+        {
+          "after": "27507046",
+          "before": "27053364",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797604545,
+          "before": 1796110840,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797615995,
+          "before": 1796111111,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "869240888439525189",
+          "before": "8294160148867393773",
+          "op": "replace",
+          "path": "/depots/depots/5073431/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42235790,
+      "change_number": 42407521,
       "data": {
         "appinfo": {
           "common": {
@@ -914,7 +957,7 @@
             "osextended": "",
             "oslist": "windows",
             "primary_genre": "4",
-            "review_percentage": "82",
+            "review_percentage": "83",
             "review_score": "8",
             "small_capsule": {
               "english": "09eceda5b9e05ac37e2b0ff1231499b4e009b059/capsule_231x87.jpg",
@@ -1003,6 +1046,7 @@
           "extended": {
             "developer": "Tikotey",
             "homepage": "https://www.ivyjuice.games/",
+            "listofdlc": "5774150",
             "publisher": "Ivy Juice"
           },
           "ufs": {
@@ -1025,21 +1069,21 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27053364",
-              "timebuildupdated": 1796110840,
-              "timeupdated": 1796111111
+              "buildid": "27507046",
+              "timebuildupdated": 1797604545,
+              "timeupdated": 1797615995
             }
           },
           "depots": {
             "5073431": {
               "manifests": {
-                "public": "8294160148867393773"
+                "public": "869240888439525189"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T14:08:27.927Z",
+      "observed_at": "2026-12-18T17:54:44.859Z",
       "tracked": true
     },
     "steam_store": {
@@ -1197,5 +1241,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T12:12:48.142Z"
+  "updated_at": "2026-12-18T17:54:44.859Z"
 }
