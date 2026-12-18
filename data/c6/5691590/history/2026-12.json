@@ -323,11 +323,108 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T04:10:10.225Z",
+      "change_number": 42376961,
+      "changes": [
+        {
+          "after": {
+            "subtitles": "true",
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/french"
+        },
+        {
+          "after": {
+            "subtitles": "true",
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/german"
+        },
+        {
+          "after": {
+            "subtitles": "true",
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/tchinese"
+        },
+        {
+          "after": "https://snitchgame.netlify.app/",
+          "op": "add",
+          "path": "/appinfo/extended/homepage"
+        },
+        {
+          "after": "27493497",
+          "before": "27397920",
+          "op": "replace",
+          "path": "/depots/branches/linux/buildid"
+        },
+        {
+          "after": 1797565070,
+          "before": 1797296888,
+          "op": "replace",
+          "path": "/depots/branches/linux/timebuildupdated"
+        },
+        {
+          "after": 1797565487,
+          "before": 1797297205,
+          "op": "replace",
+          "path": "/depots/branches/linux/timeupdated"
+        },
+        {
+          "after": "27493497",
+          "before": "27397920",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797565070,
+          "before": 1797296888,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797565487,
+          "before": 1797297205,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "4300328476098603084",
+          "before": "8278217656213042456",
+          "op": "replace",
+          "path": "/depots/depots/5691591/manifests/linux"
+        },
+        {
+          "after": "4300328476098603084",
+          "before": "8278217656213042456",
+          "op": "replace",
+          "path": "/depots/depots/5691591/manifests/public"
+        },
+        {
+          "after": "4344903169321262038",
+          "before": "6664812667238609411",
+          "op": "replace",
+          "path": "/depots/depots/5691592/manifests/linux"
+        },
+        {
+          "after": "4344903169321262038",
+          "before": "6664812667238609411",
+          "op": "replace",
+          "path": "/depots/depots/5691592/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42260556,
+      "change_number": 42376961,
       "data": {
         "appinfo": {
           "common": {
@@ -446,6 +543,14 @@
                 "subtitles": "true",
                 "supported": "true"
               },
+              "french": {
+                "subtitles": "true",
+                "supported": "true"
+              },
+              "german": {
+                "subtitles": "true",
+                "supported": "true"
+              },
               "japanese": {
                 "subtitles": "true",
                 "supported": "true"
@@ -469,6 +574,10 @@
               "spanish": {
                 "subtitles": "true",
                 "supported": "true"
+              },
+              "tchinese": {
+                "subtitles": "true",
+                "supported": "true"
               }
             },
             "type": "Demo"
@@ -478,21 +587,22 @@
           },
           "extended": {
             "developer": "Empty",
+            "homepage": "https://snitchgame.netlify.app/",
             "publisher": "Empty"
           }
         },
         "depots": {
           "branches": {
             "linux": {
-              "buildid": "27397920",
+              "buildid": "27493497",
               "description": "Public Linux branch",
-              "timebuildupdated": 1797296888,
-              "timeupdated": 1797297205
+              "timebuildupdated": 1797565070,
+              "timeupdated": 1797565487
             },
             "public": {
-              "buildid": "27397920",
-              "timebuildupdated": 1797296888,
-              "timeupdated": 1797297205
+              "buildid": "27493497",
+              "timebuildupdated": 1797565070,
+              "timeupdated": 1797565487
             }
           },
           "depots": {
@@ -501,8 +611,8 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "linux": "8278217656213042456",
-                "public": "8278217656213042456"
+                "linux": "4300328476098603084",
+                "public": "4300328476098603084"
               }
             },
             "5691592": {
@@ -510,18 +620,18 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "linux": "6664812667238609411",
-                "public": "6664812667238609411"
+                "linux": "4344903169321262038",
+                "public": "4344903169321262038"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T17:08:29.412Z",
+      "observed_at": "2026-12-18T04:10:10.225Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-17T17:08:29.412Z"
+  "updated_at": "2026-12-18T04:10:10.225Z"
 }
