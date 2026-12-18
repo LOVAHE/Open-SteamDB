@@ -235,11 +235,39 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T02:02:37.095Z",
+      "change_number": 42373201,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27491684",
+            "description": "testing latest",
+            "timebuildupdated": 1797559197,
+            "timeupdated": 1797559197
+          },
+          "op": "add",
+          "path": "/depots/branches/playtest"
+        },
+        {
+          "after": "3242250247717132091",
+          "op": "add",
+          "path": "/depots/depots/4638421/manifests/playtest"
+        },
+        {
+          "after": "3036972871062664344",
+          "op": "add",
+          "path": "/depots/depots/4638422/manifests/playtest"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41949855,
+      "change_number": 42373201,
       "data": {
         "appinfo": {
           "common": {
@@ -381,6 +409,12 @@
         },
         "depots": {
           "branches": {
+            "playtest": {
+              "buildid": "27491684",
+              "description": "testing latest",
+              "timebuildupdated": 1797559197,
+              "timeupdated": 1797559197
+            },
             "public": {
               "buildid": "27219006",
               "timebuildupdated": 1796692267,
@@ -409,6 +443,7 @@
                 "oslist": "windows"
               },
               "manifests": {
+                "playtest": "3242250247717132091",
                 "public": "4289133235954588238"
               }
             },
@@ -417,17 +452,18 @@
                 "oslist": "linux"
               },
               "manifests": {
+                "playtest": "3036972871062664344",
                 "public": "7536852848376262014"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-10T06:52:59.193Z",
+      "observed_at": "2026-12-18T02:02:37.095Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-10T06:52:59.193Z"
+  "updated_at": "2026-12-18T02:02:37.095Z"
 }
