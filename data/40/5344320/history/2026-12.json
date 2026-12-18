@@ -843,11 +843,103 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T10:38:17.285Z",
+      "change_number": null,
+      "changes": [
+        {
+          "after": {
+            "asset_urls": [
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344320/4f66645ce965312561c83921f133c39d6af9889c/header.jpg?t=1792430860",
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344320/a3ffa16a1218f74c543f103646b4876043c0f14f/capsule_184x69.jpg?t=1792430860",
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344320/a3ffa16a1218f74c543f103646b4876043c0f14f/capsule_231x87.jpg?t=1792430860",
+              "https://store.akamai.steamstatic.com/images/storepagebackground/app/5344320?t=1792430860"
+            ],
+            "categories": [
+              {
+                "id": "2",
+                "name_en": "Single-player",
+                "name_zh": ""
+              },
+              {
+                "id": "10",
+                "name_en": "Game demo",
+                "name_zh": ""
+              }
+            ],
+            "genres": [
+              {
+                "id": "28",
+                "name_en": "Simulation",
+                "name_zh": ""
+              }
+            ],
+            "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344320/4f66645ce965312561c83921f133c39d6af9889c/header.jpg?t=1792430860",
+            "is_free": true,
+            "names": {
+              "en": "Mile High Club Demo",
+              "zh": ""
+            },
+            "steam_stage": "demo",
+            "steam_url": "https://store.steampowered.com/app/5344320/"
+          },
+          "before": null,
+          "op": "replace",
+          "path": "/"
+        }
+      ],
+      "kind": "initial",
+      "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T10:38:17.285Z",
+      "change_number": 42390229,
+      "changes": [
+        {
+          "after": "27499377",
+          "before": "27486392",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797584821,
+          "before": 1797543234,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797589696,
+          "before": 1797543384,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "2741689995527698953",
+          "before": "4600229523877874723",
+          "op": "replace",
+          "path": "/depots/depots/5344321/manifests/public"
+        },
+        {
+          "after": "5193486252710189202",
+          "before": "6565358399488083900",
+          "op": "replace",
+          "path": "/depots/depots/5344322/manifests/public"
+        },
+        {
+          "after": "1181852021690118524",
+          "before": "3565194189993537195",
+          "op": "replace",
+          "path": "/depots/depots/5344323/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42364165,
+      "change_number": 42390229,
       "data": {
         "appinfo": {
           "common": {
@@ -984,9 +1076,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27486392",
-              "timebuildupdated": 1797543234,
-              "timeupdated": 1797543384
+              "buildid": "27499377",
+              "timebuildupdated": 1797584821,
+              "timeupdated": 1797589696
             }
           },
           "depots": {
@@ -995,7 +1087,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "4600229523877874723"
+                "public": "2741689995527698953"
               }
             },
             "5344322": {
@@ -1003,7 +1095,7 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "6565358399488083900"
+                "public": "5193486252710189202"
               }
             },
             "5344323": {
@@ -1011,17 +1103,57 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "3565194189993537195"
+                "public": "1181852021690118524"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T21:41:35.890Z",
+      "observed_at": "2026-12-18T10:38:17.285Z",
+      "tracked": true
+    },
+    "steam_store": {
+      "change_number": null,
+      "data": {
+        "asset_urls": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344320/4f66645ce965312561c83921f133c39d6af9889c/header.jpg?t=1792430860",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344320/a3ffa16a1218f74c543f103646b4876043c0f14f/capsule_184x69.jpg?t=1792430860",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344320/a3ffa16a1218f74c543f103646b4876043c0f14f/capsule_231x87.jpg?t=1792430860",
+          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5344320?t=1792430860"
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "name_en": "Single-player",
+            "name_zh": ""
+          },
+          {
+            "id": "10",
+            "name_en": "Game demo",
+            "name_zh": ""
+          }
+        ],
+        "genres": [
+          {
+            "id": "28",
+            "name_en": "Simulation",
+            "name_zh": ""
+          }
+        ],
+        "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344320/4f66645ce965312561c83921f133c39d6af9889c/header.jpg?t=1792430860",
+        "is_free": true,
+        "names": {
+          "en": "Mile High Club Demo",
+          "zh": ""
+        },
+        "steam_stage": "demo",
+        "steam_url": "https://store.steampowered.com/app/5344320/"
+      },
+      "observed_at": "2026-12-18T10:38:17.285Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-17T21:41:35.890Z"
+  "updated_at": "2026-12-18T10:38:17.285Z"
 }
