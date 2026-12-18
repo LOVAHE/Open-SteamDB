@@ -384,11 +384,40 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T20:08:53.149Z",
+      "change_number": 42412771,
+      "changes": [
+        {
+          "after": {
+            "maxnumfiles": "10",
+            "quota": "10000000",
+            "savefiles": {
+              "0": {
+                "path": "Godot/app_userdata/Last Seed",
+                "pattern": "last_seed_save.txt",
+                "root": "WinAppDataRoaming"
+              },
+              "1": {
+                "path": "Godot/app_userdata/Last Seed",
+                "pattern": "settings.cfg",
+                "root": "WinAppDataRoaming"
+              },
+              "copied_from_parent": "1"
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42020014,
+      "change_number": 42412771,
       "data": {
         "appinfo": {
           "common": {
@@ -619,6 +648,23 @@
             "developer": "Fleshforge Studio",
             "homepage": "https://fleshforgestudio.com/",
             "publisher": "Fleshforge Studio"
+          },
+          "ufs": {
+            "maxnumfiles": "10",
+            "quota": "10000000",
+            "savefiles": {
+              "0": {
+                "path": "Godot/app_userdata/Last Seed",
+                "pattern": "last_seed_save.txt",
+                "root": "WinAppDataRoaming"
+              },
+              "1": {
+                "path": "Godot/app_userdata/Last Seed",
+                "pattern": "settings.cfg",
+                "root": "WinAppDataRoaming"
+              },
+              "copied_from_parent": "1"
+            }
           }
         },
         "depots": {
@@ -638,7 +684,7 @@
           }
         }
       },
-      "observed_at": "2026-12-10T14:23:09.044Z",
+      "observed_at": "2026-12-18T20:08:53.149Z",
       "tracked": true
     },
     "steam_store": {
@@ -757,5 +803,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T13:38:35.021Z"
+  "updated_at": "2026-12-18T20:08:53.149Z"
 }
