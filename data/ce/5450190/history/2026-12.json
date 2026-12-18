@@ -868,11 +868,67 @@
       ],
       "kind": "change",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T14:23:34.243Z",
+      "change_number": 42398247,
+      "changes": [
+        {
+          "after": "27506096",
+          "before": "27475540",
+          "op": "replace",
+          "path": "/depots/branches/beta/buildid"
+        },
+        {
+          "after": 1797602268,
+          "before": 1797517527,
+          "op": "replace",
+          "path": "/depots/branches/beta/timebuildupdated"
+        },
+        {
+          "after": 1797602268,
+          "before": 1797517527,
+          "op": "replace",
+          "path": "/depots/branches/beta/timeupdated"
+        },
+        {
+          "after": "27506096",
+          "before": "27475540",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797602268,
+          "before": 1797517527,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797602600,
+          "before": 1797517888,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "1202390567974715317",
+          "before": "4544344142651829795",
+          "op": "replace",
+          "path": "/depots/depots/5450191/manifests/beta"
+        },
+        {
+          "after": "1202390567974715317",
+          "before": "4544344142651829795",
+          "op": "replace",
+          "path": "/depots/depots/5450191/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42393575,
+      "change_number": 42398247,
       "data": {
         "appinfo": {
           "common": {
@@ -1036,10 +1092,10 @@
         "depots": {
           "branches": {
             "beta": {
-              "buildid": "27475540",
+              "buildid": "27506096",
               "description": "Miko Rhythm 1.0 internal test",
-              "timebuildupdated": 1797517527,
-              "timeupdated": 1797517527
+              "timebuildupdated": 1797602268,
+              "timeupdated": 1797602268
             },
             "charts-test": {
               "buildid": "26183837",
@@ -1048,23 +1104,23 @@
               "timeupdated": 1792854861
             },
             "public": {
-              "buildid": "27475540",
-              "timebuildupdated": 1797517527,
-              "timeupdated": 1797517888
+              "buildid": "27506096",
+              "timebuildupdated": 1797602268,
+              "timeupdated": 1797602600
             }
           },
           "depots": {
             "5450191": {
               "manifests": {
-                "beta": "4544344142651829795",
+                "beta": "1202390567974715317",
                 "charts-test": "463677569469761432",
-                "public": "4544344142651829795"
+                "public": "1202390567974715317"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T12:12:48.142Z",
+      "observed_at": "2026-12-18T14:23:34.243Z",
       "tracked": true
     },
     "steam_store": {
@@ -1262,5 +1318,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T12:23:43.491Z"
+  "updated_at": "2026-12-18T14:23:34.243Z"
 }
