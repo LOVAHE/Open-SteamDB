@@ -645,11 +645,49 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T13:53:31.589Z",
+      "change_number": 42397744,
+      "changes": [
+        {
+          "after": {
+            "buildid": "26997450",
+            "description": "Previous build",
+            "timebuildupdated": 1795886313,
+            "timeupdated": 1796947497
+          },
+          "op": "add",
+          "path": "/depots/branches/previousbuild"
+        },
+        {
+          "before": {
+            "buildid": "27350947",
+            "description": "Beta test",
+            "timebuildupdated": 1797126073,
+            "timeupdated": 1797126126
+          },
+          "op": "remove",
+          "path": "/depots/branches/test"
+        },
+        {
+          "after": "3828578417482437105",
+          "op": "add",
+          "path": "/depots/depots/4714011/manifests/previousbuild"
+        },
+        {
+          "before": "7076087493627440973",
+          "op": "remove",
+          "path": "/depots/depots/4714011/manifests/test"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42320829,
+      "change_number": 42397744,
       "data": {
         "appinfo": {
           "common": {
@@ -866,16 +904,16 @@
         },
         "depots": {
           "branches": {
+            "previousbuild": {
+              "buildid": "26997450",
+              "description": "Previous build",
+              "timebuildupdated": 1795886313,
+              "timeupdated": 1796947497
+            },
             "public": {
               "buildid": "27460393",
               "timebuildupdated": 1797473642,
               "timeupdated": 1797473662
-            },
-            "test": {
-              "buildid": "27350947",
-              "description": "Beta test",
-              "timebuildupdated": 1797126073,
-              "timeupdated": 1797126126
             }
           },
           "depots": {
@@ -897,14 +935,14 @@
             },
             "4714011": {
               "manifests": {
-                "public": "4494140324839098154",
-                "test": "7076087493627440973"
+                "previousbuild": "3828578417482437105",
+                "public": "4494140324839098154"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T13:23:37.807Z",
+      "observed_at": "2026-12-18T13:53:31.589Z",
       "tracked": true
     },
     "steam_store": {
@@ -1056,5 +1094,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T06:53:09.019Z"
+  "updated_at": "2026-12-18T13:53:31.589Z"
 }
