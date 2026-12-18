@@ -784,11 +784,55 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T11:54:00.647Z",
+      "change_number": 42392910,
+      "changes": [
+        {
+          "after": "27502958",
+          "before": "27443567",
+          "op": "replace",
+          "path": "/depots/branches/new-langs/buildid"
+        },
+        {
+          "after": 1797593914,
+          "before": 1797429163,
+          "op": "replace",
+          "path": "/depots/branches/new-langs/timebuildupdated"
+        },
+        {
+          "after": 1797593914,
+          "before": 1797429163,
+          "op": "replace",
+          "path": "/depots/branches/new-langs/timeupdated"
+        },
+        {
+          "after": "528904960218761190",
+          "before": "8137321149985306102",
+          "op": "replace",
+          "path": "/depots/depots/5394071/manifests/new-langs"
+        },
+        {
+          "after": "3008138958958446592",
+          "before": "2978482711221081010",
+          "op": "replace",
+          "path": "/depots/depots/5394072/manifests/new-langs"
+        },
+        {
+          "after": "2477242360496610328",
+          "before": "8951904060251006387",
+          "op": "replace",
+          "path": "/depots/depots/5394073/manifests/new-langs"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42295858,
+      "change_number": 42392910,
       "data": {
         "appinfo": {
           "common": {
@@ -1009,10 +1053,10 @@
         "depots": {
           "branches": {
             "new-langs": {
-              "buildid": "27443567",
+              "buildid": "27502958",
               "description": "testing out new languages in the game",
-              "timebuildupdated": 1797429163,
-              "timeupdated": 1797429163
+              "timebuildupdated": 1797593914,
+              "timeupdated": 1797593914
             },
             "public": {
               "buildid": "27443567",
@@ -1027,7 +1071,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "new-langs": "8137321149985306102",
+                "new-langs": "528904960218761190",
                 "public": "8137321149985306102"
               }
             },
@@ -1037,7 +1081,7 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "new-langs": "2978482711221081010",
+                "new-langs": "3008138958958446592",
                 "public": "2978482711221081010"
               }
             },
@@ -1047,14 +1091,14 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "new-langs": "8951904060251006387",
+                "new-langs": "2477242360496610328",
                 "public": "8951904060251006387"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T15:53:28.210Z",
+      "observed_at": "2026-12-18T11:54:00.647Z",
       "tracked": true
     },
     "steam_store": {
@@ -1207,5 +1251,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T09:23:34.750Z"
+  "updated_at": "2026-12-18T11:54:00.647Z"
 }
