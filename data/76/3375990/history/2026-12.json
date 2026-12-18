@@ -1545,11 +1545,121 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T06:23:38.607Z",
+      "change_number": 42380665,
+      "changes": [
+        {
+          "before": {
+            "buildid": "26842221",
+            "description": "0.1.23 version",
+            "timebuildupdated": 1795312039,
+            "timeupdated": 1795318487
+          },
+          "op": "remove",
+          "path": "/depots/branches/0.1.23"
+        },
+        {
+          "after": {
+            "buildid": "27380773",
+            "description": "0.1.33 version",
+            "timebuildupdated": 1797253539,
+            "timeupdated": 1797253580
+          },
+          "op": "add",
+          "path": "/depots/branches/0.1.33"
+        },
+        {
+          "after": "27495946",
+          "before": "27494720",
+          "op": "replace",
+          "path": "/depots/branches/preview/buildid"
+        },
+        {
+          "after": 1797573531,
+          "before": 1797569182,
+          "op": "replace",
+          "path": "/depots/branches/preview/timebuildupdated"
+        },
+        {
+          "after": 1797573636,
+          "before": 1797569341,
+          "op": "replace",
+          "path": "/depots/branches/preview/timeupdated"
+        },
+        {
+          "after": "27475295",
+          "before": "27380773",
+          "op": "replace",
+          "path": "/depots/branches/previous/buildid"
+        },
+        {
+          "after": 1797516883,
+          "before": 1797253539,
+          "op": "replace",
+          "path": "/depots/branches/previous/timebuildupdated"
+        },
+        {
+          "after": 1797518395,
+          "before": 1797253580,
+          "op": "replace",
+          "path": "/depots/branches/previous/timeupdated"
+        },
+        {
+          "after": "27495946",
+          "before": "27475295",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797573531,
+          "before": 1797516883,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797573885,
+          "before": 1797518395,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "before": "3574994731309044909",
+          "op": "remove",
+          "path": "/depots/depots/3375991/manifests/0.1.23"
+        },
+        {
+          "after": "225465799967207515",
+          "op": "add",
+          "path": "/depots/depots/3375991/manifests/0.1.33"
+        },
+        {
+          "after": "3358803000072658419",
+          "before": "149000830760146457",
+          "op": "replace",
+          "path": "/depots/depots/3375991/manifests/preview"
+        },
+        {
+          "after": "5922703005047631838",
+          "before": "225465799967207515",
+          "op": "replace",
+          "path": "/depots/depots/3375991/manifests/previous"
+        },
+        {
+          "after": "3358803000072658419",
+          "before": "5922703005047631838",
+          "op": "replace",
+          "path": "/depots/depots/3375991/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42378373,
+      "change_number": 42380665,
       "data": {
         "appinfo": {
           "common": {
@@ -1861,12 +1971,6 @@
         },
         "depots": {
           "branches": {
-            "0.1.23": {
-              "buildid": "26842221",
-              "description": "0.1.23 version",
-              "timebuildupdated": 1795312039,
-              "timeupdated": 1795318487
-            },
             "0.1.24": {
               "buildid": "26892180",
               "description": "0.1.24 version",
@@ -1915,22 +2019,28 @@
               "timebuildupdated": 1796743268,
               "timeupdated": 1796743510
             },
-            "preview": {
-              "buildid": "27494720",
-              "description": "Preview upcoming updates - 업데이트 미리 체험",
-              "timebuildupdated": 1797569182,
-              "timeupdated": 1797569341
-            },
-            "previous": {
+            "0.1.33": {
               "buildid": "27380773",
-              "description": "Previous version - 이전 버전",
+              "description": "0.1.33 version",
               "timebuildupdated": 1797253539,
               "timeupdated": 1797253580
             },
-            "public": {
+            "preview": {
+              "buildid": "27495946",
+              "description": "Preview upcoming updates - 업데이트 미리 체험",
+              "timebuildupdated": 1797573531,
+              "timeupdated": 1797573636
+            },
+            "previous": {
               "buildid": "27475295",
+              "description": "Previous version - 이전 버전",
               "timebuildupdated": 1797516883,
               "timeupdated": 1797518395
+            },
+            "public": {
+              "buildid": "27495946",
+              "timebuildupdated": 1797573531,
+              "timeupdated": 1797573885
             }
           },
           "depots": {
@@ -1955,7 +2065,6 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "0.1.23": "3574994731309044909",
                 "0.1.24": "8151477047820652875",
                 "0.1.25": "6055556575729517025",
                 "0.1.26": "3857896191161609909",
@@ -1964,15 +2073,16 @@
                 "0.1.30": "2016275340887116479",
                 "0.1.31": "7294007833790362633",
                 "0.1.32": "2964558989585022640",
-                "preview": "149000830760146457",
-                "previous": "225465799967207515",
-                "public": "5922703005047631838"
+                "0.1.33": "225465799967207515",
+                "preview": "3358803000072658419",
+                "previous": "5922703005047631838",
+                "public": "3358803000072658419"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T04:53:27.658Z",
+      "observed_at": "2026-12-18T06:23:38.607Z",
       "tracked": true
     },
     "steam_store": {
@@ -2152,5 +2262,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T04:53:27.658Z"
+  "updated_at": "2026-12-18T06:23:38.607Z"
 }
