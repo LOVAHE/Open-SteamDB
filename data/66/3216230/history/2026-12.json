@@ -478,11 +478,67 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T13:23:32.207Z",
+      "change_number": 42395693,
+      "changes": [
+        {
+          "after": "27504725",
+          "before": "27446380",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797598737,
+          "before": 1797435798,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797598774,
+          "before": 1797491016,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "27504725",
+          "before": "27446380",
+          "op": "replace",
+          "path": "/depots/branches/testing/buildid"
+        },
+        {
+          "after": 1797598737,
+          "before": 1797435798,
+          "op": "replace",
+          "path": "/depots/branches/testing/timebuildupdated"
+        },
+        {
+          "after": 1797598739,
+          "before": 1797435800,
+          "op": "replace",
+          "path": "/depots/branches/testing/timeupdated"
+        },
+        {
+          "after": "867992345890985050",
+          "before": "3798919717281346341",
+          "op": "replace",
+          "path": "/depots/depots/3216231/manifests/public"
+        },
+        {
+          "after": "867992345890985050",
+          "before": "3798919717281346341",
+          "op": "replace",
+          "path": "/depots/depots/3216231/manifests/testing"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42384940,
+      "change_number": 42395693,
       "data": {
         "appinfo": {
           "common": {
@@ -640,28 +696,28 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27446380",
-              "timebuildupdated": 1797435798,
-              "timeupdated": 1797491016
+              "buildid": "27504725",
+              "timebuildupdated": 1797598737,
+              "timeupdated": 1797598774
             },
             "testing": {
-              "buildid": "27446380",
+              "buildid": "27504725",
               "description": "testing branch for meat train",
-              "timebuildupdated": 1797435798,
-              "timeupdated": 1797435800
+              "timebuildupdated": 1797598737,
+              "timeupdated": 1797598739
             }
           },
           "depots": {
             "3216231": {
               "manifests": {
-                "public": "3798919717281346341",
-                "testing": "3798919717281346341"
+                "public": "867992345890985050",
+                "testing": "867992345890985050"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T08:23:14.300Z",
+      "observed_at": "2026-12-18T13:23:32.207Z",
       "tracked": true
     },
     "steam_store": {
@@ -850,5 +906,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T08:23:14.300Z"
+  "updated_at": "2026-12-18T13:23:32.207Z"
 }
