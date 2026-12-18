@@ -401,11 +401,24 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T23:54:01.285Z",
+      "change_number": 42420726,
+      "changes": [
+        {
+          "after": "5664100",
+          "op": "add",
+          "path": "/appinfo/extended/listofdlc"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41869012,
+      "change_number": 42420726,
       "data": {
         "appinfo": {
           "common": {
@@ -543,6 +556,7 @@
           "extended": {
             "developer": "John Wonmo Seong",
             "homepage": "https://johnseong.com",
+            "listofdlc": "5664100",
             "publisher": "Orchestr Aerospace Inc."
           },
           "ufs": {
@@ -586,7 +600,7 @@
           }
         }
       },
-      "observed_at": "2026-12-05T15:08:20.388Z",
+      "observed_at": "2026-12-18T23:54:01.285Z",
       "tracked": true
     },
     "steam_store": {
@@ -684,5 +698,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T05:23:07.959Z"
+  "updated_at": "2026-12-18T23:54:01.285Z"
 }
