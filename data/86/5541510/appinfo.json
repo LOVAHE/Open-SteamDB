@@ -1,8 +1,8 @@
 {
   "appid": 5541510,
   "source": "steam_pics",
-  "updated_at": "2026-12-17T17:38:24.640Z",
-  "change_number": 42243184,
+  "updated_at": "2026-12-18T12:12:48.142Z",
+  "change_number": 42393755,
   "data": {
     "common": {
       "associations": {
@@ -223,8 +223,25 @@
       "installdir": "No Asteroids Demo"
     },
     "ufs": {
-      "maxnumfiles": "10",
-      "quota": "52428800"
+      "maxnumfiles": "256",
+      "quota": "4000000000",
+      "rootoverrides": {
+        "0": {
+          "addpath": "",
+          "os": "MacOS",
+          "oscompare": "=",
+          "root": "WinAppDataLocalLow",
+          "useinstead": "MacAppSupport"
+        }
+      },
+      "savefiles": {
+        "0": {
+          "path": "Unruled Games/No Asteroids Unity/saves/{64BitSteamID}",
+          "pattern": "*.nasave",
+          "root": "WinAppDataLocalLow"
+        },
+        "copied_from_parent": "1"
+      }
     }
   }
 }

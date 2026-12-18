@@ -511,11 +511,29 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T12:12:48.142Z",
+      "change_number": 42393744,
+      "changes": [
+        {
+          "after": "50",
+          "op": "add",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "5",
+          "op": "add",
+          "path": "/appinfo/common/review_score"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42071748,
+      "change_number": 42393744,
       "data": {
         "appinfo": {
           "common": {
@@ -640,6 +658,8 @@
             "osextended": "",
             "oslist": "windows",
             "primary_genre": "37",
+            "review_percentage": "50",
+            "review_score": "5",
             "small_capsule": {
               "english": "28738612cff52d468f72e0de52b430af06a7f870/capsule_231x87.jpg"
             },
@@ -753,7 +773,7 @@
           }
         }
       },
-      "observed_at": "2026-12-11T14:38:24.535Z",
+      "observed_at": "2026-12-18T12:12:48.142Z",
       "tracked": true
     },
     "steam_store": {
@@ -898,5 +918,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T11:23:29.936Z"
+  "updated_at": "2026-12-18T12:12:48.142Z"
 }

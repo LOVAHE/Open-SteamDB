@@ -485,11 +485,56 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T12:12:48.142Z",
+      "change_number": 42393755,
+      "changes": [
+        {
+          "after": "256",
+          "before": "10",
+          "op": "replace",
+          "path": "/appinfo/ufs/maxnumfiles"
+        },
+        {
+          "after": "4000000000",
+          "before": "52428800",
+          "op": "replace",
+          "path": "/appinfo/ufs/quota"
+        },
+        {
+          "after": {
+            "0": {
+              "addpath": "",
+              "os": "MacOS",
+              "oscompare": "=",
+              "root": "WinAppDataLocalLow",
+              "useinstead": "MacAppSupport"
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides"
+        },
+        {
+          "after": {
+            "0": {
+              "path": "Unruled Games/No Asteroids Unity/saves/{64BitSteamID}",
+              "pattern": "*.nasave",
+              "root": "WinAppDataLocalLow"
+            },
+            "copied_from_parent": "1"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42243184,
+      "change_number": 42393755,
       "data": {
         "appinfo": {
           "common": {
@@ -711,8 +756,25 @@
             "publisher": "Unruled Games"
           },
           "ufs": {
-            "maxnumfiles": "10",
-            "quota": "52428800"
+            "maxnumfiles": "256",
+            "quota": "4000000000",
+            "rootoverrides": {
+              "0": {
+                "addpath": "",
+                "os": "MacOS",
+                "oscompare": "=",
+                "root": "WinAppDataLocalLow",
+                "useinstead": "MacAppSupport"
+              }
+            },
+            "savefiles": {
+              "0": {
+                "path": "Unruled Games/No Asteroids Unity/saves/{64BitSteamID}",
+                "pattern": "*.nasave",
+                "root": "WinAppDataLocalLow"
+              },
+              "copied_from_parent": "1"
+            }
           }
         },
         "depots": {
@@ -751,7 +813,7 @@
           }
         }
       },
-      "observed_at": "2026-12-17T17:38:24.640Z",
+      "observed_at": "2026-12-18T12:12:48.142Z",
       "tracked": true
     },
     "steam_store": {
@@ -822,5 +884,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T11:38:15.136Z"
+  "updated_at": "2026-12-18T12:12:48.142Z"
 }
