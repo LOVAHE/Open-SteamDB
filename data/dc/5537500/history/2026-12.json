@@ -333,11 +333,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T21:38:37.871Z",
+      "change_number": 42416824,
+      "changes": [
+        {
+          "after": "27516657",
+          "before": "27466324",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797629724,
+          "before": 1797494166,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797629804,
+          "before": 1797494206,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "7700741241542749450",
+          "before": "66139868649484242",
+          "op": "replace",
+          "path": "/depots/depots/5537501/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42338981,
+      "change_number": 42416824,
       "data": {
         "appinfo": {
           "common": {
@@ -504,21 +536,21 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27466324",
-              "timebuildupdated": 1797494166,
-              "timeupdated": 1797494206
+              "buildid": "27516657",
+              "timebuildupdated": 1797629724,
+              "timeupdated": 1797629804
             }
           },
           "depots": {
             "5537501": {
               "manifests": {
-                "public": "66139868649484242"
+                "public": "7700741241542749450"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T18:46:33.294Z",
+      "observed_at": "2026-12-18T21:38:37.871Z",
       "tracked": true
     },
     "steam_store": {
@@ -655,5 +687,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T14:38:43.046Z"
+  "updated_at": "2026-12-18T21:38:37.871Z"
 }

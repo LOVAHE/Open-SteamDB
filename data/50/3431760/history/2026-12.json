@@ -634,11 +634,55 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T21:38:37.871Z",
+      "change_number": 42416831,
+      "changes": [
+        {
+          "after": "27516694",
+          "before": "27491292",
+          "op": "replace",
+          "path": "/depots/branches/nightly/buildid"
+        },
+        {
+          "after": 1797629833,
+          "before": 1797558021,
+          "op": "replace",
+          "path": "/depots/branches/nightly/timebuildupdated"
+        },
+        {
+          "after": 1797629833,
+          "before": 1797558021,
+          "op": "replace",
+          "path": "/depots/branches/nightly/timeupdated"
+        },
+        {
+          "after": "3059344159794662443",
+          "before": "1347313923067435043",
+          "op": "replace",
+          "path": "/depots/depots/3431761/manifests/nightly"
+        },
+        {
+          "after": "6829829424566056199",
+          "before": "1065773845787989840",
+          "op": "replace",
+          "path": "/depots/depots/3431762/manifests/nightly"
+        },
+        {
+          "after": "764274476403515401",
+          "before": "7900990546907251795",
+          "op": "replace",
+          "path": "/depots/depots/3431763/manifests/nightly"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42372523,
+      "change_number": 42416831,
       "data": {
         "appinfo": {
           "common": {
@@ -805,10 +849,10 @@
         "depots": {
           "branches": {
             "nightly": {
-              "buildid": "27491292",
+              "buildid": "27516694",
               "description": "testing branch",
-              "timebuildupdated": 1797558021,
-              "timeupdated": 1797558021
+              "timebuildupdated": 1797629833,
+              "timeupdated": 1797629833
             },
             "public": {
               "buildid": "27454707",
@@ -822,7 +866,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "nightly": "1347313923067435043",
+                "nightly": "3059344159794662443",
                 "public": "944905747310838688"
               }
             },
@@ -831,7 +875,7 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "nightly": "1065773845787989840",
+                "nightly": "6829829424566056199",
                 "public": "891733774267006833"
               }
             },
@@ -840,7 +884,7 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "nightly": "7900990546907251795",
+                "nightly": "764274476403515401",
                 "public": "1451613295234312209"
               }
             },
@@ -861,7 +905,7 @@
           }
         }
       },
-      "observed_at": "2026-12-18T01:53:21.175Z",
+      "observed_at": "2026-12-18T21:38:37.871Z",
       "tracked": true
     },
     "steam_store": {
@@ -974,5 +1018,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T04:23:53.742Z"
+  "updated_at": "2026-12-18T21:38:37.871Z"
 }
