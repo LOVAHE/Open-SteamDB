@@ -514,11 +514,30 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T15:08:46.422Z",
+      "change_number": 42400903,
+      "changes": [
+        {
+          "after": {
+            "config": {
+              "osarch": "64",
+              "oslist": "linux"
+            },
+            "manifests": {}
+          },
+          "op": "add",
+          "path": "/depots/depots/4247172"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42398498,
+      "change_number": 42400903,
       "data": {
         "appinfo": {
           "common": {
@@ -745,11 +764,18 @@
               "manifests": {
                 "public": "2001749908694415667"
               }
+            },
+            "4247172": {
+              "config": {
+                "osarch": "64",
+                "oslist": "linux"
+              },
+              "manifests": {}
             }
           }
         }
       },
-      "observed_at": "2026-12-18T14:23:34.243Z",
+      "observed_at": "2026-12-18T15:08:46.422Z",
       "tracked": true
     },
     "steam_store": {
@@ -909,5 +935,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T14:23:34.243Z"
+  "updated_at": "2026-12-18T15:08:46.422Z"
 }
