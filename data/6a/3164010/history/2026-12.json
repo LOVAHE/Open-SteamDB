@@ -734,11 +734,58 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T16:53:32.244Z",
+      "change_number": null,
+      "changes": [
+        {
+          "after": [
+            5847640
+          ],
+          "op": "add",
+          "path": "/demo_appids"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T16:53:32.244Z",
+      "change_number": 42404353,
+      "changes": [
+        {
+          "after": "27509824",
+          "before": "27475160",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797611314,
+          "before": 1797516559,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797611476,
+          "before": 1797516666,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "8922290916814285594",
+          "before": "3633114149425194674",
+          "op": "replace",
+          "path": "/depots/depots/3164011/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42344483,
+      "change_number": 42404353,
       "data": {
         "appinfo": {
           "common": {
@@ -874,9 +921,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27475160",
-              "timebuildupdated": 1797516559,
-              "timeupdated": 1797516666
+              "buildid": "27509824",
+              "timebuildupdated": 1797611314,
+              "timeupdated": 1797611476
             }
           },
           "depots": {
@@ -903,13 +950,13 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "3633114149425194674"
+                "public": "8922290916814285594"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T17:23:09.626Z",
+      "observed_at": "2026-12-18T16:53:32.244Z",
       "tracked": true
     },
     "steam_store": {
@@ -988,6 +1035,9 @@
             "name_zh": ""
           }
         ],
+        "demo_appids": [
+          5847640
+        ],
         "genres": [
           {
             "id": "1",
@@ -1014,11 +1064,11 @@
         "steam_stage": "release",
         "steam_url": "https://store.steampowered.com/app/3164010/"
       },
-      "observed_at": "2026-12-18T11:08:36.425Z",
+      "observed_at": "2026-12-18T16:53:32.244Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T11:08:36.425Z"
+  "updated_at": "2026-12-18T16:53:32.244Z"
 }
