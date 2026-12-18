@@ -737,11 +737,54 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T18:25:45.435Z",
+      "change_number": 42408959,
+      "changes": [
+        {
+          "after": {
+            "0": {
+              "path": "Godot/app_userdata/Penis Bird/steam_progress/{64BitSteamID}",
+              "pattern": "*.pbcloud",
+              "root": "WinAppDataRoaming"
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles"
+        },
+        {
+          "after": "27512341",
+          "before": "27351616",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797617672,
+          "before": 1797129680,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797618036,
+          "before": 1797129753,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "8410104779439221822",
+          "before": "2516951099058521307",
+          "op": "replace",
+          "path": "/depots/depots/5102981/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42365843,
+      "change_number": 42408959,
       "data": {
         "appinfo": {
           "common": {
@@ -1026,21 +1069,28 @@
           },
           "ufs": {
             "maxnumfiles": "1000",
-            "quota": "104857600"
+            "quota": "104857600",
+            "savefiles": {
+              "0": {
+                "path": "Godot/app_userdata/Penis Bird/steam_progress/{64BitSteamID}",
+                "pattern": "*.pbcloud",
+                "root": "WinAppDataRoaming"
+              }
+            }
           }
         },
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27351616",
-              "timebuildupdated": 1797129680,
-              "timeupdated": 1797129753
+              "buildid": "27512341",
+              "timebuildupdated": 1797617672,
+              "timeupdated": 1797618036
             }
           },
           "depots": {
             "5102981": {
               "manifests": {
-                "public": "2516951099058521307"
+                "public": "8410104779439221822"
               }
             },
             "5102982": {
@@ -1052,7 +1102,7 @@
           }
         }
       },
-      "observed_at": "2026-12-17T22:38:42.972Z",
+      "observed_at": "2026-12-18T18:25:45.435Z",
       "tracked": true
     },
     "steam_store": {
@@ -1229,5 +1279,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T04:06:52.382Z"
+  "updated_at": "2026-12-18T18:25:45.435Z"
 }
