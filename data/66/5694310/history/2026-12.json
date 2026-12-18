@@ -731,11 +731,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T18:13:10.057Z",
+      "change_number": 42407950,
+      "changes": [
+        {
+          "after": "27511502",
+          "before": "27363409",
+          "op": "replace",
+          "path": "/depots/branches/beta/buildid"
+        },
+        {
+          "after": 1797615413,
+          "before": 1797188863,
+          "op": "replace",
+          "path": "/depots/branches/beta/timebuildupdated"
+        },
+        {
+          "after": 1797616788,
+          "before": 1797190426,
+          "op": "replace",
+          "path": "/depots/branches/beta/timeupdated"
+        },
+        {
+          "after": "3843039185161273613",
+          "before": "4082398820438691609",
+          "op": "replace",
+          "path": "/depots/depots/5694311/manifests/beta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42361211,
+      "change_number": 42407950,
       "data": {
         "appinfo": {
           "common": {
@@ -928,10 +960,10 @@
         "depots": {
           "branches": {
             "beta": {
-              "buildid": "27363409",
+              "buildid": "27511502",
               "description": "Closed beta branch",
-              "timebuildupdated": 1797188863,
-              "timeupdated": 1797190426
+              "timebuildupdated": 1797615413,
+              "timeupdated": 1797616788
             },
             "public": {
               "buildid": "27363409",
@@ -958,14 +990,14 @@
             },
             "5694311": {
               "manifests": {
-                "beta": "4082398820438691609",
+                "beta": "3843039185161273613",
                 "public": "4082398820438691609"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T20:24:03.654Z",
+      "observed_at": "2026-12-18T18:13:10.057Z",
       "tracked": true
     },
     "steam_store": {
@@ -1177,5 +1209,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T14:23:34.243Z"
+  "updated_at": "2026-12-18T18:13:10.057Z"
 }
