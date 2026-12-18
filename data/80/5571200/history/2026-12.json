@@ -308,11 +308,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-18T18:38:30.384Z",
+      "change_number": 42409531,
+      "changes": [
+        {
+          "after": "27512362",
+          "before": "26507798",
+          "op": "replace",
+          "path": "/depots/branches/preview/buildid"
+        },
+        {
+          "after": 1797617741,
+          "before": 1794066224,
+          "op": "replace",
+          "path": "/depots/branches/preview/timebuildupdated"
+        },
+        {
+          "after": 1797619070,
+          "before": 1794068103,
+          "op": "replace",
+          "path": "/depots/branches/preview/timeupdated"
+        },
+        {
+          "after": "4383687388296664114",
+          "before": "840169501636219454",
+          "op": "replace",
+          "path": "/depots/depots/5571201/manifests/preview"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41898635,
+      "change_number": 42409531,
       "data": {
         "appinfo": {
           "common": {
@@ -442,10 +474,10 @@
         "depots": {
           "branches": {
             "preview": {
-              "buildid": "26507798",
+              "buildid": "27512362",
               "description": "Internal QA - unreleased candidate",
-              "timebuildupdated": 1794066224,
-              "timeupdated": 1794068103
+              "timebuildupdated": 1797617741,
+              "timeupdated": 1797619070
             },
             "public": {
               "buildid": "26507798",
@@ -456,14 +488,14 @@
           "depots": {
             "5571201": {
               "manifests": {
-                "preview": "840169501636219454",
+                "preview": "4383687388296664114",
                 "public": "840169501636219454"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-06T17:23:06.376Z",
+      "observed_at": "2026-12-18T18:38:30.384Z",
       "tracked": true
     },
     "steam_store": {
@@ -538,5 +570,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T12:38:37.391Z"
+  "updated_at": "2026-12-18T18:38:30.384Z"
 }
