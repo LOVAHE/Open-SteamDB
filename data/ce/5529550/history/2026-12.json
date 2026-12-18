@@ -448,11 +448,34 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-18T18:53:52.587Z",
+      "change_number": 42409690,
+      "changes": [
+        {
+          "before": {
+            "buildid": "27512826",
+            "description": "hot fix test",
+            "timebuildupdated": 1797619011,
+            "timeupdated": 1797619063
+          },
+          "op": "remove",
+          "path": "/depots/branches/hotfix-test"
+        },
+        {
+          "before": "8642055077980667020",
+          "op": "remove",
+          "path": "/depots/depots/5529551/manifests/hotfix-test"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42409542,
+      "change_number": 42409690,
       "data": {
         "appinfo": {
           "common": {
@@ -608,12 +631,6 @@
         },
         "depots": {
           "branches": {
-            "hotfix-test": {
-              "buildid": "27512826",
-              "description": "hot fix test",
-              "timebuildupdated": 1797619011,
-              "timeupdated": 1797619063
-            },
             "public": {
               "buildid": "27049082",
               "timebuildupdated": 1796093886,
@@ -623,14 +640,13 @@
           "depots": {
             "5529551": {
               "manifests": {
-                "hotfix-test": "8642055077980667020",
                 "public": "6505484031338905647"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T18:38:30.384Z",
+      "observed_at": "2026-12-18T18:53:52.587Z",
       "tracked": true
     },
     "steam_store": {
@@ -764,5 +780,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T18:38:30.384Z"
+  "updated_at": "2026-12-18T18:53:52.587Z"
 }
