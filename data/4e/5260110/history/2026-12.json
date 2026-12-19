@@ -597,11 +597,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T00:09:24.580Z",
+      "change_number": 42421454,
+      "changes": [
+        {
+          "after": "27519369",
+          "before": "27390104",
+          "op": "replace",
+          "path": "/depots/branches/stage/buildid"
+        },
+        {
+          "after": 1797638747,
+          "before": 1797277085,
+          "op": "replace",
+          "path": "/depots/branches/stage/timebuildupdated"
+        },
+        {
+          "after": 1797638774,
+          "before": 1797278577,
+          "op": "replace",
+          "path": "/depots/branches/stage/timeupdated"
+        },
+        {
+          "after": "3732278310350490327",
+          "before": "972605113342747281",
+          "op": "replace",
+          "path": "/depots/depots/5260111/manifests/stage"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42226054,
+      "change_number": 42421454,
       "data": {
         "appinfo": {
           "common": {
@@ -774,10 +806,10 @@
               "timeupdated": 1797278577
             },
             "stage": {
-              "buildid": "27390104",
+              "buildid": "27519369",
               "description": "Private staging branch",
-              "timebuildupdated": 1797277085,
-              "timeupdated": 1797278577
+              "timebuildupdated": 1797638747,
+              "timeupdated": 1797638774
             }
           },
           "depots": {
@@ -792,13 +824,13 @@
             "5260111": {
               "manifests": {
                 "public": "972605113342747281",
-                "stage": "972605113342747281"
+                "stage": "3732278310350490327"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T15:08:14.415Z",
+      "observed_at": "2026-12-19T00:09:24.580Z",
       "tracked": true
     },
     "steam_store": {
@@ -952,5 +984,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T06:08:23.261Z"
+  "updated_at": "2026-12-19T00:09:24.580Z"
 }

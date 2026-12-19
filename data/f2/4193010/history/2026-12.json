@@ -1156,11 +1156,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T00:09:24.580Z",
+      "change_number": 42421432,
+      "changes": [
+        {
+          "after": "27519228",
+          "before": "27488547",
+          "op": "replace",
+          "path": "/depots/branches/nighty/buildid"
+        },
+        {
+          "after": 1797638284,
+          "before": 1797549647,
+          "op": "replace",
+          "path": "/depots/branches/nighty/timebuildupdated"
+        },
+        {
+          "after": 1797638726,
+          "before": 1797550376,
+          "op": "replace",
+          "path": "/depots/branches/nighty/timeupdated"
+        },
+        {
+          "after": "3313392792176510859",
+          "before": "7165577540157640066",
+          "op": "replace",
+          "path": "/depots/depots/4193011/manifests/nighty"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42368406,
+      "change_number": 42421432,
       "data": {
         "appinfo": {
           "common": {
@@ -1367,10 +1399,10 @@
         "depots": {
           "branches": {
             "nighty": {
-              "buildid": "27488547",
+              "buildid": "27519228",
               "description": "Latest unstable builds",
-              "timebuildupdated": 1797549647,
-              "timeupdated": 1797550376
+              "timebuildupdated": 1797638284,
+              "timeupdated": 1797638726
             },
             "public": {
               "buildid": "27488547",
@@ -1393,14 +1425,14 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "nighty": "7165577540157640066",
+                "nighty": "3313392792176510859",
                 "public": "7165577540157640066"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T23:53:57.444Z",
+      "observed_at": "2026-12-19T00:09:24.580Z",
       "tracked": true
     },
     "steam_store": {
@@ -1544,5 +1576,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T10:38:17.285Z"
+  "updated_at": "2026-12-19T00:09:24.580Z"
 }

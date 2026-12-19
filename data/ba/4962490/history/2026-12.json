@@ -939,11 +939,28 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-19T00:09:24.580Z",
+      "change_number": 42421360,
+      "changes": [
+        {
+          "after": {
+            "path": "Old Money/cloud",
+            "pattern": "profil.json",
+            "root": "WinAppDataRoaming"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles/1"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42409473,
+      "change_number": 42421360,
       "data": {
         "appinfo": {
           "common": {
@@ -1125,6 +1142,11 @@
                 "path": "Old Money/cloud",
                 "pattern": "slot?.json",
                 "root": "WinAppDataRoaming"
+              },
+              "1": {
+                "path": "Old Money/cloud",
+                "pattern": "profil.json",
+                "root": "WinAppDataRoaming"
               }
             }
           }
@@ -1146,7 +1168,7 @@
           }
         }
       },
-      "observed_at": "2026-12-18T18:38:30.384Z",
+      "observed_at": "2026-12-19T00:09:24.580Z",
       "tracked": true
     },
     "steam_store": {
@@ -1284,5 +1306,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T18:38:30.384Z"
+  "updated_at": "2026-12-19T00:09:24.580Z"
 }

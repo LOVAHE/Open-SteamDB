@@ -708,11 +708,39 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-19T00:09:24.580Z",
+      "change_number": 42421177,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27518117",
+            "description": "A beta for custom input bindings in Stage Tour",
+            "timebuildupdated": 1797634546,
+            "timeupdated": 1797634639
+          },
+          "op": "add",
+          "path": "/depots/branches/custom-input-bindings"
+        },
+        {
+          "after": "5664297658163669531",
+          "op": "add",
+          "path": "/depots/depots/4452701/manifests/custom-input-bindings"
+        },
+        {
+          "after": "7988442602870043664",
+          "op": "add",
+          "path": "/depots/depots/4452702/manifests/custom-input-bindings"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42419044,
+      "change_number": 42421177,
       "data": {
         "appinfo": {
           "common": {
@@ -998,6 +1026,12 @@
         },
         "depots": {
           "branches": {
+            "custom-input-bindings": {
+              "buildid": "27518117",
+              "description": "A beta for custom input bindings in Stage Tour",
+              "timebuildupdated": 1797634546,
+              "timeupdated": 1797634639
+            },
             "public": {
               "buildid": "27382270",
               "timebuildupdated": 1797257676,
@@ -1011,6 +1045,7 @@
                 "oslist": "windows"
               },
               "manifests": {
+                "custom-input-bindings": "5664297658163669531",
                 "public": "9156929437758410139"
               }
             },
@@ -1020,13 +1055,14 @@
                 "oslist": "linux"
               },
               "manifests": {
+                "custom-input-bindings": "7988442602870043664",
                 "public": "6558464514989752066"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T23:09:05.379Z",
+      "observed_at": "2026-12-19T00:09:24.580Z",
       "tracked": true
     },
     "steam_store": {
@@ -1172,5 +1208,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T23:09:05.379Z"
+  "updated_at": "2026-12-19T00:09:24.580Z"
 }
