@@ -438,11 +438,28 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T07:08:45.706Z",
+      "change_number": 42430911,
+      "changes": [
+        {
+          "after": {
+            "path": "Ruslan Sharipov/Do I Feel/Saves",
+            "pattern": "*.jpg",
+            "root": "WinAppDataLocalLow"
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/savefiles/2"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42239376,
+      "change_number": 42430911,
       "data": {
         "appinfo": {
           "common": {
@@ -615,6 +632,11 @@
                 "path": "Ruslan Sharipov/Do I Feel/Saves",
                 "pattern": "*.png",
                 "root": "WinAppDataLocalLow"
+              },
+              "2": {
+                "path": "Ruslan Sharipov/Do I Feel/Saves",
+                "pattern": "*.jpg",
+                "root": "WinAppDataLocalLow"
               }
             }
           }
@@ -647,7 +669,7 @@
           }
         }
       },
-      "observed_at": "2026-12-17T16:54:37.625Z",
+      "observed_at": "2026-12-19T07:08:45.706Z",
       "tracked": true
     },
     "steam_store": {
@@ -790,5 +812,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T11:38:15.136Z"
+  "updated_at": "2026-12-19T07:08:45.706Z"
 }
