@@ -528,11 +528,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T02:08:22.300Z",
+      "change_number": 42423814,
+      "changes": [
+        {
+          "after": "27520893",
+          "before": "27429355",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797644281,
+          "before": 1797385023,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797644418,
+          "before": 1797385292,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "8314048943905526822",
+          "before": "302250054521169435",
+          "op": "replace",
+          "path": "/depots/depots/4988231/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42273227,
+      "change_number": 42423814,
       "data": {
         "appinfo": {
           "common": {
@@ -715,9 +747,9 @@
               "timeupdated": 1797113757
             },
             "public": {
-              "buildid": "27429355",
-              "timebuildupdated": 1797385023,
-              "timeupdated": 1797385292
+              "buildid": "27520893",
+              "timebuildupdated": 1797644281,
+              "timeupdated": 1797644418
             }
           },
           "depots": {
@@ -732,13 +764,13 @@
             "4988231": {
               "manifests": {
                 "beta": "6339639298888165427",
-                "public": "302250054521169435"
+                "public": "8314048943905526822"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T13:53:21.688Z",
+      "observed_at": "2026-12-19T02:08:22.300Z",
       "tracked": true
     },
     "steam_store": {
@@ -861,5 +893,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T14:23:34.243Z"
+  "updated_at": "2026-12-19T02:08:22.300Z"
 }
