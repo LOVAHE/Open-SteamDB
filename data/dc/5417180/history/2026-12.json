@@ -300,11 +300,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T03:08:38.273Z",
+      "change_number": 42425883,
+      "changes": [
+        {
+          "after": "27522072",
+          "before": "26737783",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797649126,
+          "before": 1794938417,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797649611,
+          "before": 1794939628,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "4858050474555986900",
+          "before": "5792309831115341762",
+          "op": "replace",
+          "path": "/depots/depots/5417181/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41155133,
+      "change_number": 42425883,
       "data": {
         "appinfo": {
           "common": {
@@ -458,9 +490,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26737783",
-              "timebuildupdated": 1794938417,
-              "timeupdated": 1794939628
+              "buildid": "27522072",
+              "timebuildupdated": 1797649126,
+              "timeupdated": 1797649611
             }
           },
           "depots": {
@@ -469,7 +501,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "5792309831115341762"
+                "public": "4858050474555986900"
               }
             },
             "5417182": {
@@ -483,7 +515,7 @@
           }
         }
       },
-      "observed_at": "2026-11-18T04:38:33.208Z",
+      "observed_at": "2026-12-19T03:08:38.273Z",
       "tracked": true
     },
     "steam_store": {
@@ -596,5 +628,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T04:23:53.742Z"
+  "updated_at": "2026-12-19T03:08:38.273Z"
 }

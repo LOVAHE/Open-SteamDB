@@ -469,11 +469,49 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T03:08:38.273Z",
+      "change_number": 42425907,
+      "changes": [
+        {
+          "after": "27511546",
+          "before": "27384320",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797615538,
+          "before": 1797262791,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797649661,
+          "before": 1797271233,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "591963474106027019",
+          "before": "6994441573816694161",
+          "op": "replace",
+          "path": "/depots/depots/5053551/manifests/public"
+        },
+        {
+          "after": "8015858680368512880",
+          "before": "2924397453028663212",
+          "op": "replace",
+          "path": "/depots/depots/5053552/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42211283,
+      "change_number": 42425907,
       "data": {
         "appinfo": {
           "common": {
@@ -665,9 +703,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27384320",
-              "timebuildupdated": 1797262791,
-              "timeupdated": 1797271233
+              "buildid": "27511546",
+              "timebuildupdated": 1797615538,
+              "timeupdated": 1797649661
             }
           },
           "depots": {
@@ -676,7 +714,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "6994441573816694161"
+                "public": "591963474106027019"
               }
             },
             "5053552": {
@@ -684,13 +722,13 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "2924397453028663212"
+                "public": "8015858680368512880"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T14:08:27.927Z",
+      "observed_at": "2026-12-19T03:08:38.273Z",
       "tracked": true
     },
     "steam_store": {
@@ -808,5 +846,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T12:12:48.142Z"
+  "updated_at": "2026-12-19T03:08:38.273Z"
 }
