@@ -805,11 +805,58 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-19T13:08:46.067Z",
+      "change_number": 42439812,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27501242",
+            "description": "1.0.2",
+            "timebuildupdated": 1797589407,
+            "timeupdated": 1797589436
+          },
+          "op": "add",
+          "path": "/depots/branches/1.0.2"
+        },
+        {
+          "after": "27529787",
+          "before": "27501242",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797685193,
+          "before": 1797589407,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797685277,
+          "before": 1797589436,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "5665012881784502831",
+          "op": "add",
+          "path": "/depots/depots/4873131/manifests/1.0.2"
+        },
+        {
+          "after": "1074765329026488545",
+          "before": "5665012881784502831",
+          "op": "replace",
+          "path": "/depots/depots/4873131/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42439265,
+      "change_number": 42439812,
       "data": {
         "appinfo": {
           "common": {
@@ -1040,22 +1087,29 @@
         },
         "depots": {
           "branches": {
-            "public": {
+            "1.0.2": {
               "buildid": "27501242",
+              "description": "1.0.2",
               "timebuildupdated": 1797589407,
               "timeupdated": 1797589436
+            },
+            "public": {
+              "buildid": "27529787",
+              "timebuildupdated": 1797685193,
+              "timeupdated": 1797685277
             }
           },
           "depots": {
             "4873131": {
               "manifests": {
-                "public": "5665012881784502831"
+                "1.0.2": "5665012881784502831",
+                "public": "1074765329026488545"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-19T12:53:37.783Z",
+      "observed_at": "2026-12-19T13:08:46.067Z",
       "tracked": true
     },
     "steam_store": {
@@ -1266,5 +1320,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-19T12:53:37.783Z"
+  "updated_at": "2026-12-19T13:08:46.067Z"
 }
