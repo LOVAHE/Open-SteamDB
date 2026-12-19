@@ -529,11 +529,39 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T01:38:30.402Z",
+      "change_number": 42423725,
+      "changes": [
+        {
+          "before": {
+            "buildid": "27422287",
+            "description": "Very experimental native Linux version of ParelVR",
+            "timebuildupdated": 1797364810,
+            "timeupdated": 1797364810
+          },
+          "op": "remove",
+          "path": "/depots/branches/linux-experimental"
+        },
+        {
+          "before": "6367394731976693653",
+          "op": "remove",
+          "path": "/depots/depots/4657851/manifests/linux-experimental"
+        },
+        {
+          "before": "3400013629499169008",
+          "op": "remove",
+          "path": "/depots/depots/4657852/manifests/linux-experimental"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42289469,
+      "change_number": 42423725,
       "data": {
         "appinfo": {
           "common": {
@@ -686,12 +714,6 @@
         },
         "depots": {
           "branches": {
-            "linux-experimental": {
-              "buildid": "27422287",
-              "description": "Very experimental native Linux version of ParelVR",
-              "timebuildupdated": 1797364810,
-              "timeupdated": 1797364810
-            },
             "public": {
               "buildid": "27440078",
               "timebuildupdated": 1797419936,
@@ -720,7 +742,6 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "linux-experimental": "6367394731976693653",
                 "public": "4096197759304810511"
               }
             },
@@ -729,14 +750,12 @@
                 "osarch": "64",
                 "oslist": "linux"
               },
-              "manifests": {
-                "linux-experimental": "3400013629499169008"
-              }
+              "manifests": {}
             }
           }
         }
       },
-      "observed_at": "2026-12-17T13:23:37.807Z",
+      "observed_at": "2026-12-19T01:38:30.402Z",
       "tracked": true
     },
     "steam_store": {
@@ -901,5 +920,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T14:23:34.243Z"
+  "updated_at": "2026-12-19T01:38:30.402Z"
 }

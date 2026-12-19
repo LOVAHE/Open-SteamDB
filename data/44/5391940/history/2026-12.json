@@ -729,11 +729,34 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-19T01:38:30.402Z",
+      "change_number": 42423478,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27520699",
+            "description": "Public Beta - Test upcoming features and updates",
+            "timebuildupdated": 1797643586,
+            "timeupdated": 1797643598
+          },
+          "op": "add",
+          "path": "/depots/branches/public_beta"
+        },
+        {
+          "after": "5366940387471330654",
+          "op": "add",
+          "path": "/depots/depots/5391941/manifests/public_beta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42416812,
+      "change_number": 42423478,
       "data": {
         "appinfo": {
           "common": {
@@ -924,6 +947,12 @@
               "buildid": "27493941",
               "timebuildupdated": 1797566564,
               "timeupdated": 1797566636
+            },
+            "public_beta": {
+              "buildid": "27520699",
+              "description": "Public Beta - Test upcoming features and updates",
+              "timebuildupdated": 1797643586,
+              "timeupdated": 1797643598
             }
           },
           "depots": {
@@ -932,7 +961,8 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "8333096725720898325"
+                "public": "8333096725720898325",
+                "public_beta": "5366940387471330654"
               }
             },
             "5398170": {
@@ -952,7 +982,7 @@
           }
         }
       },
-      "observed_at": "2026-12-18T21:38:37.871Z",
+      "observed_at": "2026-12-19T01:38:30.402Z",
       "tracked": true
     },
     "steam_store": {
@@ -1047,5 +1077,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T21:38:37.871Z"
+  "updated_at": "2026-12-19T01:38:30.402Z"
 }
