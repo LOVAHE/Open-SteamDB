@@ -489,11 +489,27 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T07:38:24.946Z",
+      "change_number": 42431588,
+      "changes": [
+        {
+          "after": {
+            "dlcappid": 5918280,
+            "manifests": {}
+          },
+          "op": "add",
+          "path": "/depots/depots/5918280"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42164638,
+      "change_number": 42431588,
       "data": {
         "appinfo": {
           "common": {
@@ -660,11 +676,15 @@
               "manifests": {
                 "public": "6215450484791474214"
               }
+            },
+            "5918280": {
+              "dlcappid": 5918280,
+              "manifests": {}
             }
           }
         }
       },
-      "observed_at": "2026-12-13T12:09:18.902Z",
+      "observed_at": "2026-12-19T07:38:24.946Z",
       "tracked": true
     },
     "steam_store": {
@@ -770,5 +790,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T12:23:43.491Z"
+  "updated_at": "2026-12-19T07:38:24.946Z"
 }
