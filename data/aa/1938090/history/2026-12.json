@@ -6872,11 +6872,42 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-19T07:23:29.897Z",
+      "change_number": 42431278,
+      "changes": [
+        {
+          "after": "27520794",
+          "before": "26884249",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797643944,
+          "before": 1795491873,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797663596,
+          "before": 1796230818,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "2229842480532093564",
+          "op": "add",
+          "path": "/depots/depots/5613820/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42427753,
+      "change_number": 42431278,
       "data": {
         "appinfo": {
           "common": {
@@ -7244,9 +7275,9 @@
               "timeupdated": 1649372846
             },
             "public": {
-              "buildid": "26884249",
-              "timebuildupdated": 1795491873,
-              "timeupdated": 1796230818
+              "buildid": "27520794",
+              "timebuildupdated": 1797643944,
+              "timeupdated": 1797663596
             }
           },
           "depots": {
@@ -10349,7 +10380,9 @@
             "5613820": {
               "config": {},
               "dlcappid": 5613820,
-              "manifests": {}
+              "manifests": {
+                "public": "2229842480532093564"
+              }
             },
             "5613821": {
               "config": {
@@ -10513,7 +10546,7 @@
           }
         }
       },
-      "observed_at": "2026-12-19T04:38:53.389Z",
+      "observed_at": "2026-12-19T07:23:29.897Z",
       "tracked": true
     },
     "steam_store": {
@@ -11119,5 +11152,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-19T04:38:53.389Z"
+  "updated_at": "2026-12-19T07:23:29.897Z"
 }
