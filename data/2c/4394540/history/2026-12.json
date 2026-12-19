@@ -909,11 +909,82 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-19T13:53:50.069Z",
+      "change_number": 42440990,
+      "changes": [
+        {
+          "after": "27530460",
+          "before": "27523900",
+          "op": "replace",
+          "path": "/depots/branches/multiplayertestpublic/buildid"
+        },
+        {
+          "after": 1797688111,
+          "before": 1797656896,
+          "op": "replace",
+          "path": "/depots/branches/multiplayertestpublic/timebuildupdated"
+        },
+        {
+          "after": 1797688111,
+          "before": 1797656896,
+          "op": "replace",
+          "path": "/depots/branches/multiplayertestpublic/timeupdated"
+        },
+        {
+          "after": "27530449",
+          "before": "27529785",
+          "op": "replace",
+          "path": "/depots/branches/server/buildid"
+        },
+        {
+          "after": 1797688063,
+          "before": 1797685190,
+          "op": "replace",
+          "path": "/depots/branches/server/timebuildupdated"
+        },
+        {
+          "after": 1797688063,
+          "before": 1797685190,
+          "op": "replace",
+          "path": "/depots/branches/server/timeupdated"
+        },
+        {
+          "after": {
+            "buildid": "27530452",
+            "description": "only test",
+            "timebuildupdated": 1797688092,
+            "timeupdated": 1797688092
+          },
+          "op": "add",
+          "path": "/depots/branches/test"
+        },
+        {
+          "after": "8163884565636668627",
+          "before": "6395028665789003545",
+          "op": "replace",
+          "path": "/depots/depots/4394541/manifests/multiplayertestpublic"
+        },
+        {
+          "after": "4320562301043936519",
+          "before": "8774512427419117642",
+          "op": "replace",
+          "path": "/depots/depots/4394541/manifests/server"
+        },
+        {
+          "after": "8163884565636668627",
+          "op": "add",
+          "path": "/depots/depots/4394541/manifests/test"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42439764,
+      "change_number": 42440990,
       "data": {
         "appinfo": {
           "common": {
@@ -1055,10 +1126,10 @@
         "depots": {
           "branches": {
             "multiplayertestpublic": {
-              "buildid": "27523900",
+              "buildid": "27530460",
               "description": "Test public Multiplayer",
-              "timebuildupdated": 1797656896,
-              "timeupdated": 1797656896
+              "timebuildupdated": 1797688111,
+              "timeupdated": 1797688111
             },
             "public": {
               "buildid": "27080703",
@@ -1066,10 +1137,16 @@
               "timeupdated": 1796197945
             },
             "server": {
-              "buildid": "27529785",
+              "buildid": "27530449",
               "description": "BAMServer",
-              "timebuildupdated": 1797685190,
-              "timeupdated": 1797685190
+              "timebuildupdated": 1797688063,
+              "timeupdated": 1797688063
+            },
+            "test": {
+              "buildid": "27530452",
+              "description": "only test",
+              "timebuildupdated": 1797688092,
+              "timeupdated": 1797688092
             }
           },
           "depots": {
@@ -1083,15 +1160,16 @@
             },
             "4394541": {
               "manifests": {
-                "multiplayertestpublic": "6395028665789003545",
+                "multiplayertestpublic": "8163884565636668627",
                 "public": "2184326163221205710",
-                "server": "8774512427419117642"
+                "server": "4320562301043936519",
+                "test": "8163884565636668627"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-19T13:00:09.481Z",
+      "observed_at": "2026-12-19T13:53:50.069Z",
       "tracked": true
     },
     "steam_store": {
@@ -1178,5 +1256,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-19T13:00:09.481Z"
+  "updated_at": "2026-12-19T13:53:50.069Z"
 }
