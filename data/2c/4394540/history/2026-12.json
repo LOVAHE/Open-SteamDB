@@ -816,11 +816,49 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-19T04:38:53.389Z",
+      "change_number": 42427545,
+      "changes": [
+        {
+          "before": {
+            "buildid": "27254330",
+            "description": "server",
+            "timebuildupdated": 1796806655,
+            "timeupdated": 1796806735
+          },
+          "op": "remove",
+          "path": "/depots/branches/server"
+        },
+        {
+          "before": {
+            "buildid": "27510114",
+            "description": "only test",
+            "timebuildupdated": 1797611987,
+            "timeupdated": 1797611987
+          },
+          "op": "remove",
+          "path": "/depots/branches/test"
+        },
+        {
+          "before": "8466738941856075848",
+          "op": "remove",
+          "path": "/depots/depots/4394541/manifests/server"
+        },
+        {
+          "before": "2590107373048398101",
+          "op": "remove",
+          "path": "/depots/depots/4394541/manifests/test"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42426488,
+      "change_number": 42427545,
       "data": {
         "appinfo": {
           "common": {
@@ -971,18 +1009,6 @@
               "buildid": "27080703",
               "timebuildupdated": 1796193863,
               "timeupdated": 1796197945
-            },
-            "server": {
-              "buildid": "27254330",
-              "description": "server",
-              "timebuildupdated": 1796806655,
-              "timeupdated": 1796806735
-            },
-            "test": {
-              "buildid": "27510114",
-              "description": "only test",
-              "timebuildupdated": 1797611987,
-              "timeupdated": 1797611987
             }
           },
           "depots": {
@@ -997,15 +1023,13 @@
             "4394541": {
               "manifests": {
                 "multiplayertestpublic": "2590107373048398101",
-                "public": "2184326163221205710",
-                "server": "8466738941856075848",
-                "test": "2590107373048398101"
+                "public": "2184326163221205710"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-19T03:53:33.089Z",
+      "observed_at": "2026-12-19T04:38:53.389Z",
       "tracked": true
     },
     "steam_store": {
@@ -1092,5 +1116,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-19T03:53:33.089Z"
+  "updated_at": "2026-12-19T04:38:53.389Z"
 }
