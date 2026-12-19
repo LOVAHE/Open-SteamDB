@@ -585,11 +585,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T13:38:48.508Z",
+      "change_number": 42440072,
+      "changes": [
+        {
+          "after": "27529825",
+          "before": "27356589",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797685383,
+          "before": 1797159055,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797685956,
+          "before": 1797159121,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "8988959340189795851",
+          "before": "8112476304868938895",
+          "op": "replace",
+          "path": "/depots/depots/5645991/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42270704,
+      "change_number": 42440072,
       "data": {
         "appinfo": {
           "common": {
@@ -761,9 +793,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27356589",
-              "timebuildupdated": 1797159055,
-              "timeupdated": 1797159121
+              "buildid": "27529825",
+              "timebuildupdated": 1797685383,
+              "timeupdated": 1797685956
             }
           },
           "depots": {
@@ -777,13 +809,13 @@
             },
             "5645991": {
               "manifests": {
-                "public": "8112476304868938895"
+                "public": "8988959340189795851"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T17:08:29.412Z",
+      "observed_at": "2026-12-19T13:38:48.508Z",
       "tracked": true
     },
     "steam_store": {
@@ -967,5 +999,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T13:23:32.207Z"
+  "updated_at": "2026-12-19T13:38:48.508Z"
 }
