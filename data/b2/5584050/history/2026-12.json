@@ -749,11 +749,48 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T05:38:35.996Z",
+      "change_number": 42429236,
+      "changes": [
+        {
+          "after": "5884910",
+          "op": "add",
+          "path": "/appinfo/extended/listofdlc"
+        },
+        {
+          "after": "27524146",
+          "before": "27397979",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797658009,
+          "before": 1797297043,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797658167,
+          "before": 1797297103,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "8613163405234253740",
+          "before": "4696961154595330795",
+          "op": "replace",
+          "path": "/depots/depots/5584051/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42361204,
+      "change_number": 42429236,
       "data": {
         "appinfo": {
           "common": {
@@ -937,6 +974,7 @@
           },
           "extended": {
             "developer": "komya",
+            "listofdlc": "5884910",
             "publisher": "komya"
           }
         },
@@ -949,9 +987,9 @@
               "timeupdated": 1796696653
             },
             "public": {
-              "buildid": "27397979",
-              "timebuildupdated": 1797297043,
-              "timeupdated": 1797297103
+              "buildid": "27524146",
+              "timebuildupdated": 1797658009,
+              "timeupdated": 1797658167
             }
           },
           "depots": {
@@ -961,13 +999,13 @@
               },
               "manifests": {
                 "1.0.11": "7153554636789879357",
-                "public": "4696961154595330795"
+                "public": "8613163405234253740"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T20:24:03.654Z",
+      "observed_at": "2026-12-19T05:38:35.996Z",
       "tracked": true
     },
     "steam_store": {
@@ -1070,5 +1108,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T12:23:43.491Z"
+  "updated_at": "2026-12-19T05:38:35.996Z"
 }
