@@ -565,11 +565,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T10:08:49.440Z",
+      "change_number": 42435326,
+      "changes": [
+        {
+          "after": "27527442",
+          "before": "27481943",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797674288,
+          "before": 1797531287,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797674566,
+          "before": 1797531343,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "2607364718382452993",
+          "before": "3447907799923502232",
+          "op": "replace",
+          "path": "/depots/depots/4801831/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42356178,
+      "change_number": 42435326,
       "data": {
         "appinfo": {
           "common": {
@@ -744,21 +776,21 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27481943",
-              "timebuildupdated": 1797531287,
-              "timeupdated": 1797531343
+              "buildid": "27527442",
+              "timebuildupdated": 1797674288,
+              "timeupdated": 1797674566
             }
           },
           "depots": {
             "4801831": {
               "manifests": {
-                "public": "3447907799923502232"
+                "public": "2607364718382452993"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T18:16:23.358Z",
+      "observed_at": "2026-12-19T10:08:49.440Z",
       "tracked": true
     },
     "steam_store": {
@@ -851,5 +883,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T13:53:31.589Z"
+  "updated_at": "2026-12-19T10:08:49.440Z"
 }
