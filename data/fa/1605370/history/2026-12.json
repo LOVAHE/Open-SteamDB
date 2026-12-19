@@ -498,11 +498,49 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T05:08:23.714Z",
+      "change_number": 42428701,
+      "changes": [
+        {
+          "after": "27523847",
+          "before": "27291720",
+          "op": "replace",
+          "path": "/depots/branches/testing/buildid"
+        },
+        {
+          "after": 1797656676,
+          "before": 1796916187,
+          "op": "replace",
+          "path": "/depots/branches/testing/timebuildupdated"
+        },
+        {
+          "after": 1797656676,
+          "before": 1796916187,
+          "op": "replace",
+          "path": "/depots/branches/testing/timeupdated"
+        },
+        {
+          "after": "6126902247516928896",
+          "before": "4396887317175706655",
+          "op": "replace",
+          "path": "/depots/depots/1605371/manifests/testing"
+        },
+        {
+          "after": "7866990551246997616",
+          "before": "5582884655653966735",
+          "op": "replace",
+          "path": "/depots/depots/1605372/manifests/testing"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42259142,
+      "change_number": 42428701,
       "data": {
         "appinfo": {
           "common": {
@@ -689,17 +727,17 @@
               "timeupdated": 1796935488
             },
             "testing": {
-              "buildid": "27291720",
+              "buildid": "27523847",
               "description": "testing branch",
-              "timebuildupdated": 1796916187,
-              "timeupdated": 1796916187
+              "timebuildupdated": 1797656676,
+              "timeupdated": 1797656676
             }
           },
           "depots": {
             "1605371": {
               "manifests": {
                 "public": "4396887317175706655",
-                "testing": "4396887317175706655"
+                "testing": "6126902247516928896"
               }
             },
             "1605372": {
@@ -710,13 +748,13 @@
               },
               "manifests": {
                 "public": "5582884655653966735",
-                "testing": "5582884655653966735"
+                "testing": "7866990551246997616"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-16T08:45:01.176Z",
+      "observed_at": "2026-12-19T05:08:23.714Z",
       "tracked": true
     },
     "steam_store": {
@@ -858,5 +896,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T08:53:18.870Z"
+  "updated_at": "2026-12-19T05:08:23.714Z"
 }
