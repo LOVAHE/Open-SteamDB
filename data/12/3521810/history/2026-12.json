@@ -893,11 +893,31 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T12:08:29.591Z",
+      "change_number": 42437896,
+      "changes": [
+        {
+          "after": "1000",
+          "before": "20",
+          "op": "replace",
+          "path": "/appinfo/ufs/maxnumfiles"
+        },
+        {
+          "after": "100000000",
+          "before": "10000000",
+          "op": "replace",
+          "path": "/appinfo/ufs/quota"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42365399,
+      "change_number": 42437896,
       "data": {
         "appinfo": {
           "common": {
@@ -1079,8 +1099,8 @@
             "publisher": "Kaeru Interactive"
           },
           "ufs": {
-            "maxnumfiles": "20",
-            "quota": "10000000",
+            "maxnumfiles": "1000",
+            "quota": "100000000",
             "savefiles": {
               "0": {
                 "path": "Kawasaki Studios/Team Buddies/MemoryCards",
@@ -1155,7 +1175,7 @@
           }
         }
       },
-      "observed_at": "2026-12-17T22:23:24.864Z",
+      "observed_at": "2026-12-19T12:08:29.591Z",
       "tracked": true
     },
     "steam_store": {
@@ -1316,5 +1336,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T13:23:32.207Z"
+  "updated_at": "2026-12-19T12:08:29.591Z"
 }
