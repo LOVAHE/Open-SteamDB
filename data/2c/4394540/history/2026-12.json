@@ -793,11 +793,34 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-19T03:53:33.089Z",
+      "change_number": 42426488,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27510114",
+            "description": "Test public Multiplayer",
+            "timebuildupdated": 1797611987,
+            "timeupdated": 1797651108
+          },
+          "op": "add",
+          "path": "/depots/branches/multiplayertestpublic"
+        },
+        {
+          "after": "2590107373048398101",
+          "op": "add",
+          "path": "/depots/depots/4394541/manifests/multiplayertestpublic"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42404677,
+      "change_number": 42426488,
       "data": {
         "appinfo": {
           "common": {
@@ -938,6 +961,12 @@
         },
         "depots": {
           "branches": {
+            "multiplayertestpublic": {
+              "buildid": "27510114",
+              "description": "Test public Multiplayer",
+              "timebuildupdated": 1797611987,
+              "timeupdated": 1797651108
+            },
             "public": {
               "buildid": "27080703",
               "timebuildupdated": 1796193863,
@@ -967,6 +996,7 @@
             },
             "4394541": {
               "manifests": {
+                "multiplayertestpublic": "2590107373048398101",
                 "public": "2184326163221205710",
                 "server": "8466738941856075848",
                 "test": "2590107373048398101"
@@ -975,7 +1005,7 @@
           }
         }
       },
-      "observed_at": "2026-12-18T17:08:28.235Z",
+      "observed_at": "2026-12-19T03:53:33.089Z",
       "tracked": true
     },
     "steam_store": {
@@ -1062,5 +1092,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T17:08:28.235Z"
+  "updated_at": "2026-12-19T03:53:33.089Z"
 }
