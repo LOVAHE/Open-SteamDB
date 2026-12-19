@@ -260,11 +260,72 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T11:23:37.486Z",
+      "change_number": 42437439,
+      "changes": [
+        {
+          "after": {
+            "maxnumfiles": "10",
+            "quota": "100000000",
+            "rootoverrides": {
+              "0": {
+                "addpath": "",
+                "os": "MacOS",
+                "oscompare": "=",
+                "root": "WinAppDataRoaming",
+                "useinstead": "MacAppSupport"
+              }
+            },
+            "savefiles": {
+              "0": {
+                "path": "Dark Well",
+                "pattern": "tjsettings.tres",
+                "root": "WinAppDataRoaming"
+              },
+              "1": {
+                "path": "Dark Well/saves",
+                "pattern": "*.tres",
+                "root": "WinAppDataRoaming"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs"
+        },
+        {
+          "after": "27528521",
+          "before": "26977990",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797679222,
+          "before": 1795796928,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797679348,
+          "before": 1795797025,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "5781902069546762863",
+          "before": "4625893059539110854",
+          "op": "replace",
+          "path": "/depots/depots/5313911/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41570535,
+      "change_number": 42437439,
       "data": {
         "appinfo": {
           "common": {
@@ -384,14 +445,39 @@
           "extended": {
             "developer": "灯泡头工作室",
             "publisher": "灯泡头工作室"
+          },
+          "ufs": {
+            "maxnumfiles": "10",
+            "quota": "100000000",
+            "rootoverrides": {
+              "0": {
+                "addpath": "",
+                "os": "MacOS",
+                "oscompare": "=",
+                "root": "WinAppDataRoaming",
+                "useinstead": "MacAppSupport"
+              }
+            },
+            "savefiles": {
+              "0": {
+                "path": "Dark Well",
+                "pattern": "tjsettings.tres",
+                "root": "WinAppDataRoaming"
+              },
+              "1": {
+                "path": "Dark Well/saves",
+                "pattern": "*.tres",
+                "root": "WinAppDataRoaming"
+              }
+            }
           }
         },
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26977990",
-              "timebuildupdated": 1795796928,
-              "timeupdated": 1795797025
+              "buildid": "27528521",
+              "timebuildupdated": 1797679222,
+              "timeupdated": 1797679348
             }
           },
           "depots": {
@@ -400,7 +486,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "4625893059539110854"
+                "public": "5781902069546762863"
               }
             },
             "5313912": {
@@ -412,7 +498,7 @@
           }
         }
       },
-      "observed_at": "2026-11-27T16:38:59.871Z",
+      "observed_at": "2026-12-19T11:23:37.486Z",
       "tracked": true
     },
     "steam_store": {
@@ -516,5 +602,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T05:38:25.629Z"
+  "updated_at": "2026-12-19T11:23:37.486Z"
 }

@@ -610,11 +610,31 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T11:23:37.486Z",
+      "change_number": 42437039,
+      "changes": [
+        {
+          "after": "200",
+          "before": "20",
+          "op": "replace",
+          "path": "/appinfo/ufs/maxnumfiles"
+        },
+        {
+          "after": "100000000",
+          "before": "10000000",
+          "op": "replace",
+          "path": "/appinfo/ufs/quota"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42328912,
+      "change_number": 42437039,
       "data": {
         "appinfo": {
           "common": {
@@ -758,8 +778,8 @@
             "publisher": "HumanGen Games"
           },
           "ufs": {
-            "maxnumfiles": "20",
-            "quota": "10000000",
+            "maxnumfiles": "200",
+            "quota": "100000000",
             "rootoverrides": {
               "0": {
                 "addpath": "Epic/",
@@ -810,7 +830,7 @@
           }
         }
       },
-      "observed_at": "2026-12-17T14:38:23.026Z",
+      "observed_at": "2026-12-19T11:23:37.486Z",
       "tracked": true
     },
     "steam_store": {
@@ -975,5 +995,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T12:38:37.391Z"
+  "updated_at": "2026-12-19T11:23:37.486Z"
 }
