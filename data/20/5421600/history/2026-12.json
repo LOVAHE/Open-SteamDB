@@ -288,11 +288,34 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T01:23:36.093Z",
+      "change_number": 42423210,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27520495",
+            "description": "Public Beta Branch",
+            "timebuildupdated": 1797642840,
+            "timeupdated": 1797642919
+          },
+          "op": "add",
+          "path": "/depots/branches/public_beta"
+        },
+        {
+          "after": "6229132886098815042",
+          "op": "add",
+          "path": "/depots/depots/5421601/manifests/public_beta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41989846,
+      "change_number": 42423210,
       "data": {
         "appinfo": {
           "common": {
@@ -449,18 +472,25 @@
               "buildid": "26227771",
               "timebuildupdated": 1793048348,
               "timeupdated": 1793048420
+            },
+            "public_beta": {
+              "buildid": "27520495",
+              "description": "Public Beta Branch",
+              "timebuildupdated": 1797642840,
+              "timeupdated": 1797642919
             }
           },
           "depots": {
             "5421601": {
               "manifests": {
-                "public": "546727057796704894"
+                "public": "546727057796704894",
+                "public_beta": "6229132886098815042"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-10T13:23:07.695Z",
+      "observed_at": "2026-12-19T01:23:36.093Z",
       "tracked": true
     },
     "steam_store": {
@@ -560,5 +590,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T07:53:21.565Z"
+  "updated_at": "2026-12-19T01:23:36.093Z"
 }

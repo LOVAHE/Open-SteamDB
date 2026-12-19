@@ -601,11 +601,58 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T01:23:36.093Z",
+      "change_number": 42423142,
+      "changes": [
+        {
+          "after": {
+            "buildid": "26556060",
+            "description": "Legacy Patch 1.0.3-Kennedy for finishing older campaigns",
+            "timebuildupdated": 1794279763,
+            "timeupdated": 1794280032
+          },
+          "op": "add",
+          "path": "/depots/branches/1.0.3-legacy"
+        },
+        {
+          "after": "27520405",
+          "before": "26556060",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797642465,
+          "before": 1794279763,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797642747,
+          "before": 1794280032,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "3193795069607805859",
+          "op": "add",
+          "path": "/depots/depots/3859181/manifests/1.0.3-legacy"
+        },
+        {
+          "after": "9001592524054973387",
+          "before": "3193795069607805859",
+          "op": "replace",
+          "path": "/depots/depots/3859181/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42257934,
+      "change_number": 42423142,
       "data": {
         "appinfo": {
           "common": {
@@ -905,10 +952,16 @@
         },
         "depots": {
           "branches": {
-            "public": {
+            "1.0.3-legacy": {
               "buildid": "26556060",
+              "description": "Legacy Patch 1.0.3-Kennedy for finishing older campaigns",
               "timebuildupdated": 1794279763,
               "timeupdated": 1794280032
+            },
+            "public": {
+              "buildid": "27520405",
+              "timebuildupdated": 1797642465,
+              "timeupdated": 1797642747
             }
           },
           "depots": {
@@ -933,13 +986,14 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "3193795069607805859"
+                "1.0.3-legacy": "3193795069607805859",
+                "public": "9001592524054973387"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-16T14:49:32.753Z",
+      "observed_at": "2026-12-19T01:23:36.093Z",
       "tracked": true
     },
     "steam_store": {
@@ -1068,5 +1122,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T07:08:15.383Z"
+  "updated_at": "2026-12-19T01:23:36.093Z"
 }
