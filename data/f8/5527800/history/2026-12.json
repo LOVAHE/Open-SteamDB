@@ -1914,11 +1914,39 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-19T09:53:39.867Z",
+      "change_number": 42434451,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27527051",
+            "description": "Compatibility Mode (Windows, Mono)",
+            "timebuildupdated": 1797672559,
+            "timeupdated": 1797672559
+          },
+          "op": "add",
+          "path": "/depots/branches/compatibility"
+        },
+        {
+          "after": "6319896901810341935",
+          "op": "add",
+          "path": "/depots/depots/5527801/manifests/compatibility"
+        },
+        {
+          "after": "490340699961633588",
+          "op": "add",
+          "path": "/depots/depots/5527802/manifests/compatibility"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42420391,
+      "change_number": 42434451,
       "data": {
         "appinfo": {
           "common": {
@@ -2237,6 +2265,12 @@
               "timebuildupdated": 1797608491,
               "timeupdated": 1797608491
             },
+            "compatibility": {
+              "buildid": "27527051",
+              "description": "Compatibility Mode (Windows, Mono)",
+              "timebuildupdated": 1797672559,
+              "timeupdated": 1797672559
+            },
             "public": {
               "buildid": "27508908",
               "timebuildupdated": 1797609126,
@@ -2258,6 +2292,7 @@
               },
               "manifests": {
                 "beta": "6919785115010998108",
+                "compatibility": "6319896901810341935",
                 "public": "4497773196595714337"
               }
             },
@@ -2267,13 +2302,14 @@
               },
               "manifests": {
                 "beta": "8651350434816187812",
+                "compatibility": "490340699961633588",
                 "public": "490340699961633588"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-18T23:54:01.285Z",
+      "observed_at": "2026-12-19T09:53:39.867Z",
       "tracked": true
     },
     "steam_store": {
@@ -2475,5 +2511,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T23:54:01.285Z"
+  "updated_at": "2026-12-19T09:53:39.867Z"
 }
