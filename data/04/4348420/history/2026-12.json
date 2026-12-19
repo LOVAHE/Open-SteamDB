@@ -716,11 +716,67 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T04:53:38.559Z",
+      "change_number": 42428281,
+      "changes": [
+        {
+          "after": "27411033",
+          "before": "27116788",
+          "op": "replace",
+          "path": "/depots/branches/old_version/buildid"
+        },
+        {
+          "after": 1797338486,
+          "before": 1796304464,
+          "op": "replace",
+          "path": "/depots/branches/old_version/timebuildupdated"
+        },
+        {
+          "after": 1797521507,
+          "before": 1796304748,
+          "op": "replace",
+          "path": "/depots/branches/old_version/timeupdated"
+        },
+        {
+          "after": "27523551",
+          "before": "27411033",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797655294,
+          "before": 1797338486,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797655587,
+          "before": 1797521507,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "5285403225114710741",
+          "before": "7414254682424043801",
+          "op": "replace",
+          "path": "/depots/depots/4348421/manifests/old_version"
+        },
+        {
+          "after": "6457863209000192313",
+          "before": "5285403225114710741",
+          "op": "replace",
+          "path": "/depots/depots/4348421/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42348026,
+      "change_number": 42428281,
       "data": {
         "appinfo": {
           "common": {
@@ -940,28 +996,28 @@
         "depots": {
           "branches": {
             "old_version": {
-              "buildid": "27116788",
-              "description": "ひとつ前のバージョンです。アップデートに問題があった場合はこちらをご利用ください",
-              "timebuildupdated": 1796304464,
-              "timeupdated": 1796304748
-            },
-            "public": {
               "buildid": "27411033",
+              "description": "ひとつ前のバージョンです。アップデートに問題があった場合はこちらをご利用ください",
               "timebuildupdated": 1797338486,
               "timeupdated": 1797521507
+            },
+            "public": {
+              "buildid": "27523551",
+              "timebuildupdated": 1797655294,
+              "timeupdated": 1797655587
             }
           },
           "depots": {
             "4348421": {
               "manifests": {
-                "old_version": "7414254682424043801",
-                "public": "5285403225114710741"
+                "old_version": "5285403225114710741",
+                "public": "6457863209000192313"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T17:38:24.640Z",
+      "observed_at": "2026-12-19T04:53:38.559Z",
       "tracked": true
     },
     "steam_store": {
@@ -1129,5 +1185,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T09:53:25.937Z"
+  "updated_at": "2026-12-19T04:53:38.559Z"
 }

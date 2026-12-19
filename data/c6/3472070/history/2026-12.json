@@ -722,11 +722,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-19T04:53:38.559Z",
+      "change_number": 42428077,
+      "changes": [
+        {
+          "after": "27523418",
+          "before": "27401190",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1797654554,
+          "before": 1797307374,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1797654972,
+          "before": 1797307759,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "300703110404502196",
+          "before": "2196679930206167598",
+          "op": "replace",
+          "path": "/depots/depots/3472071/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42230797,
+      "change_number": 42428077,
       "data": {
         "appinfo": {
           "common": {
@@ -905,9 +937,9 @@
               "timeupdated": 1797152057
             },
             "public": {
-              "buildid": "27401190",
-              "timebuildupdated": 1797307374,
-              "timeupdated": 1797307759
+              "buildid": "27523418",
+              "timebuildupdated": 1797654554,
+              "timeupdated": 1797654972
             }
           },
           "depots": {
@@ -933,7 +965,7 @@
               },
               "manifests": {
                 "playtest": "168165417611021221",
-                "public": "2196679930206167598"
+                "public": "300703110404502196"
               }
             },
             "3472072": {
@@ -945,7 +977,7 @@
           }
         }
       },
-      "observed_at": "2026-12-16T14:49:32.753Z",
+      "observed_at": "2026-12-19T04:53:38.559Z",
       "tracked": true
     },
     "steam_store": {
@@ -1082,5 +1114,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T06:23:38.607Z"
+  "updated_at": "2026-12-19T04:53:38.559Z"
 }
