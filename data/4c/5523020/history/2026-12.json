@@ -636,11 +636,43 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-25T11:02:37.487Z",
+      "change_number": 42668056,
+      "changes": [
+        {
+          "after": "27669623",
+          "before": "27339442",
+          "op": "replace",
+          "path": "/depots/branches/test/buildid"
+        },
+        {
+          "after": 1798195358,
+          "before": 1797073867,
+          "op": "replace",
+          "path": "/depots/branches/test/timebuildupdated"
+        },
+        {
+          "after": 1798195497,
+          "before": 1797073916,
+          "op": "replace",
+          "path": "/depots/branches/test/timeupdated"
+        },
+        {
+          "after": "1404106171335314086",
+          "before": "8419192750608919643",
+          "op": "replace",
+          "path": "/depots/depots/5523021/manifests/test"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42649588,
+      "change_number": 42668056,
       "data": {
         "appinfo": {
           "common": {
@@ -881,23 +913,23 @@
               "timeupdated": 1797074127
             },
             "test": {
-              "buildid": "27339442",
+              "buildid": "27669623",
               "description": "Test Branch For New Updates",
-              "timebuildupdated": 1797073867,
-              "timeupdated": 1797073916
+              "timebuildupdated": 1798195358,
+              "timeupdated": 1798195497
             }
           },
           "depots": {
             "5523021": {
               "manifests": {
                 "public": "8419192750608919643",
-                "test": "8419192750608919643"
+                "test": "1404106171335314086"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-24T20:39:07.376Z",
+      "observed_at": "2026-12-25T11:02:37.487Z",
       "tracked": true
     },
     "steam_store": {
@@ -1129,5 +1161,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-24T20:39:07.376Z"
+  "updated_at": "2026-12-25T11:02:37.487Z"
 }
