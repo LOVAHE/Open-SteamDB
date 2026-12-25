@@ -529,11 +529,53 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-25T10:04:49.517Z",
+      "change_number": 42666470,
+      "changes": [
+        {
+          "after": "70",
+          "op": "add",
+          "path": "/appinfo/common/review_percentage"
+        },
+        {
+          "after": "6",
+          "op": "add",
+          "path": "/appinfo/common/review_score"
+        },
+        {
+          "after": "7332",
+          "before": "493",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/15"
+        },
+        {
+          "after": "493",
+          "before": "7332",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/16"
+        },
+        {
+          "after": "492",
+          "before": "113",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/17"
+        },
+        {
+          "after": "113",
+          "before": "492",
+          "op": "replace",
+          "path": "/appinfo/common/store_tags/18"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42269037,
+      "change_number": 42666470,
       "data": {
         "appinfo": {
           "common": {
@@ -635,6 +677,8 @@
             "osextended": "",
             "oslist": "windows",
             "primary_genre": "37",
+            "review_percentage": "70",
+            "review_score": "6",
             "small_capsule": {
               "english": "45a22c233ee70aa4562aab5c5edb07d3aab9c039/capsule_231x87.jpg"
             },
@@ -656,10 +700,10 @@
               "12": "4057",
               "13": "128",
               "14": "4004",
-              "15": "493",
-              "16": "7332",
-              "17": "113",
-              "18": "492",
+              "15": "7332",
+              "16": "493",
+              "17": "492",
+              "18": "113",
               "19": "4747"
             },
             "supported_languages": {
@@ -724,7 +768,7 @@
           }
         }
       },
-      "observed_at": "2026-12-17T13:08:45.618Z",
+      "observed_at": "2026-12-25T10:04:49.517Z",
       "tracked": true
     },
     "steam_store": {
@@ -882,5 +926,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T07:38:40.575Z"
+  "updated_at": "2026-12-25T10:04:49.517Z"
 }
