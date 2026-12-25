@@ -408,11 +408,25 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-25T10:29:35.364Z",
+      "change_number": 42667591,
+      "changes": [
+        {
+          "after": "Sheer/StoneGame/Saves/{64BitSteamID}",
+          "before": "Demo/ActivityDemo/Saves/{64BitSteamID}",
+          "op": "replace",
+          "path": "/appinfo/ufs/savefiles/0/path"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42657612,
+      "change_number": 42667591,
       "data": {
         "appinfo": {
           "common": {
@@ -542,7 +556,7 @@
             "quota": "1000000000",
             "savefiles": {
               "0": {
-                "path": "Demo/ActivityDemo/Saves/{64BitSteamID}",
+                "path": "Sheer/StoneGame/Saves/{64BitSteamID}",
                 "pattern": "*",
                 "recursive": "1",
                 "root": "WinAppDataLocalLow"
@@ -575,7 +589,7 @@
           }
         }
       },
-      "observed_at": "2026-12-25T02:29:42.017Z",
+      "observed_at": "2026-12-25T10:29:35.364Z",
       "tracked": true
     },
     "steam_store": {
@@ -677,5 +691,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-25T02:29:42.017Z"
+  "updated_at": "2026-12-25T10:29:35.364Z"
 }
