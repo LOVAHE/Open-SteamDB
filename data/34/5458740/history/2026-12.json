@@ -1712,11 +1712,48 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-25T16:59:42.492Z",
+      "change_number": 42676905,
+      "changes": [
+        {
+          "after": "1",
+          "op": "add",
+          "path": "/appinfo/common/workshop_visible"
+        },
+        {
+          "after": "27671594",
+          "before": "27475435",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798204123,
+          "before": 1797517247,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798217559,
+          "before": 1797538068,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "5477925245432514168",
+          "before": "7682563143098581638",
+          "op": "replace",
+          "path": "/depots/depots/5458741/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42672746,
+      "change_number": 42676905,
       "data": {
         "appinfo": {
           "common": {
@@ -1924,7 +1961,8 @@
                 "supported": "true"
               }
             },
-            "type": "Game"
+            "type": "Game",
+            "workshop_visible": "1"
           },
           "config": {
             "installdir": "DataCenter Tycoon"
@@ -1948,9 +1986,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27475435",
-              "timebuildupdated": 1797517247,
-              "timeupdated": 1797538068
+              "buildid": "27671594",
+              "timebuildupdated": 1798204123,
+              "timeupdated": 1798217559
             }
           },
           "depots": {
@@ -1976,13 +2014,13 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "7682563143098581638"
+                "public": "5477925245432514168"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-25T15:01:44.321Z",
+      "observed_at": "2026-12-25T16:59:42.492Z",
       "tracked": true
     },
     "steam_store": {
@@ -2284,5 +2322,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-25T15:01:44.321Z"
+  "updated_at": "2026-12-25T16:59:42.492Z"
 }

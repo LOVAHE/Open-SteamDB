@@ -1090,11 +1090,67 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-25T16:59:42.492Z",
+      "change_number": 42676384,
+      "changes": [
+        {
+          "after": "27411327",
+          "before": "26344249",
+          "op": "replace",
+          "path": "/depots/branches/previous_version/buildid"
+        },
+        {
+          "after": 1797339243,
+          "before": 1793443979,
+          "op": "replace",
+          "path": "/depots/branches/previous_version/timebuildupdated"
+        },
+        {
+          "after": 1797345417,
+          "before": 1798215406,
+          "op": "replace",
+          "path": "/depots/branches/previous_version/timeupdated"
+        },
+        {
+          "after": "27627897",
+          "before": "27411327",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798039264,
+          "before": 1797339243,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798216133,
+          "before": 1797345417,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "5828476585465173953",
+          "before": "8435032817189242641",
+          "op": "replace",
+          "path": "/depots/depots/3295811/manifests/previous_version"
+        },
+        {
+          "after": "6404073780413172488",
+          "before": "5828476585465173953",
+          "op": "replace",
+          "path": "/depots/depots/3295811/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42676022,
+      "change_number": 42676384,
       "data": {
         "appinfo": {
           "common": {
@@ -1393,15 +1449,15 @@
         "depots": {
           "branches": {
             "previous_version": {
-              "buildid": "26344249",
-              "description": "Previous stable version of the game",
-              "timebuildupdated": 1793443979,
-              "timeupdated": 1798215406
-            },
-            "public": {
               "buildid": "27411327",
+              "description": "Previous stable version of the game",
               "timebuildupdated": 1797339243,
               "timeupdated": 1797345417
+            },
+            "public": {
+              "buildid": "27627897",
+              "timebuildupdated": 1798039264,
+              "timeupdated": 1798216133
             },
             "version_0.7.5": {
               "buildid": "21621384",
@@ -1435,8 +1491,8 @@
             },
             "3295811": {
               "manifests": {
-                "previous_version": "8435032817189242641",
-                "public": "5828476585465173953",
+                "previous_version": "5828476585465173953",
+                "public": "6404073780413172488",
                 "version_0.7.5": "8199730689269332631",
                 "version_0.8.2": "3517196046781412084"
               }
@@ -1444,7 +1500,7 @@
           }
         }
       },
-      "observed_at": "2026-12-25T16:21:40.635Z",
+      "observed_at": "2026-12-25T16:59:42.492Z",
       "tracked": true
     },
     "steam_store": {
@@ -1646,5 +1702,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-25T16:21:40.635Z"
+  "updated_at": "2026-12-25T16:59:42.492Z"
 }
