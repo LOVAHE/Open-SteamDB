@@ -598,11 +598,64 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-25T19:23:18.346Z",
+      "change_number": 42679437,
+      "changes": [
+        {
+          "after": {
+            "category": "1",
+            "configuration": {
+              "gamescope_frame_limiter_not_supported": "0",
+              "hdr_support": "0",
+              "non_deck_display_glyphs": "0",
+              "primary_player_is_controller_slot_0": "0",
+              "recommended_runtime": "proton-stable",
+              "requires_h264": "0",
+              "requires_internet_for_setup": "0",
+              "requires_internet_for_singleplayer": "0",
+              "requires_manual_keyboard_invoke": "0",
+              "requires_non_controller_launcher_nav": "0",
+              "requires_proton_soundfonts": "0",
+              "requires_voice_files": "0",
+              "small_text": "0",
+              "supported_input": "other"
+            },
+            "steam_machine_compatibility": "1",
+            "steam_machine_tests": {
+              "0": {
+                "display": "2",
+                "token": "#SteamMachine_TestResult_SteamOSDoesNotSupport"
+              }
+            },
+            "steamos_compatibility": "1",
+            "steamos_tests": {
+              "0": {
+                "display": "2",
+                "token": "#SteamOS_TestResult_SteamOSDoesNotSupport"
+              }
+            },
+            "test_timestamp": "1797617528",
+            "tested_build_id": "26453836",
+            "tests": {
+              "0": {
+                "display": "2",
+                "token": "#SteamDeckVerified_TestResult_SteamOSDoesNotSupport"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/common/steam_deck_compatibility"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42293007,
+      "change_number": 42679437,
       "data": {
         "appinfo": {
           "common": {
@@ -747,6 +800,47 @@
               "koreana": "c54157328b552a6b633bab811d293dd7aa1c96b1/capsule_231x87_koreana.jpg",
               "tchinese": "acf403d6dfeb6842c54af154262a9f5c49fb4110/capsule_231x87_tchinese.jpg"
             },
+            "steam_deck_compatibility": {
+              "category": "1",
+              "configuration": {
+                "gamescope_frame_limiter_not_supported": "0",
+                "hdr_support": "0",
+                "non_deck_display_glyphs": "0",
+                "primary_player_is_controller_slot_0": "0",
+                "recommended_runtime": "proton-stable",
+                "requires_h264": "0",
+                "requires_internet_for_setup": "0",
+                "requires_internet_for_singleplayer": "0",
+                "requires_manual_keyboard_invoke": "0",
+                "requires_non_controller_launcher_nav": "0",
+                "requires_proton_soundfonts": "0",
+                "requires_voice_files": "0",
+                "small_text": "0",
+                "supported_input": "other"
+              },
+              "steam_machine_compatibility": "1",
+              "steam_machine_tests": {
+                "0": {
+                  "display": "2",
+                  "token": "#SteamMachine_TestResult_SteamOSDoesNotSupport"
+                }
+              },
+              "steamos_compatibility": "1",
+              "steamos_tests": {
+                "0": {
+                  "display": "2",
+                  "token": "#SteamOS_TestResult_SteamOSDoesNotSupport"
+                }
+              },
+              "test_timestamp": "1797617528",
+              "tested_build_id": "26453836",
+              "tests": {
+                "0": {
+                  "display": "2",
+                  "token": "#SteamDeckVerified_TestResult_SteamOSDoesNotSupport"
+                }
+              }
+            },
             "steam_release_date": "1793256459",
             "store_asset_mtime": "1796900671",
             "store_tags": {
@@ -850,7 +944,7 @@
           }
         }
       },
-      "observed_at": "2026-12-17T13:53:21.688Z",
+      "observed_at": "2026-12-25T19:23:18.346Z",
       "tracked": true
     },
     "steam_store": {
@@ -1018,5 +1112,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T07:08:15.383Z"
+  "updated_at": "2026-12-25T19:23:18.346Z"
 }

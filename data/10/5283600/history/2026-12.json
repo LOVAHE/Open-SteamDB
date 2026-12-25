@@ -860,11 +860,73 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-25T19:23:18.346Z",
+      "change_number": 42680471,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27676167",
+            "description": "new scale, aa, fps settings",
+            "timebuildupdated": 1798225023,
+            "timeupdated": 1798225023
+          },
+          "op": "add",
+          "path": "/depots/branches/30_bestgraphics"
+        },
+        {
+          "after": {
+            "buildid": "27676480",
+            "description": "graphics or fps compromise",
+            "timebuildupdated": 1798226404,
+            "timeupdated": 1798226404
+          },
+          "op": "add",
+          "path": "/depots/branches/31_bestfps"
+        },
+        {
+          "after": "27676167",
+          "before": "27569397",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798225023,
+          "before": 1797854379,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798225919,
+          "before": 1797923214,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "8039831058064297920",
+          "op": "add",
+          "path": "/depots/depots/5283601/manifests/30_bestgraphics"
+        },
+        {
+          "after": "2511627680676161591",
+          "op": "add",
+          "path": "/depots/depots/5283601/manifests/31_bestfps"
+        },
+        {
+          "after": "8039831058064297920",
+          "before": "4404277879251061125",
+          "op": "replace",
+          "path": "/depots/depots/5283601/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42541945,
+      "change_number": 42680471,
       "data": {
         "appinfo": {
           "common": {
@@ -1028,10 +1090,22 @@
               "timebuildupdated": 1797854379,
               "timeupdated": 1797854379
             },
+            "30_bestgraphics": {
+              "buildid": "27676167",
+              "description": "new scale, aa, fps settings",
+              "timebuildupdated": 1798225023,
+              "timeupdated": 1798225023
+            },
+            "31_bestfps": {
+              "buildid": "27676480",
+              "description": "graphics or fps compromise",
+              "timebuildupdated": 1798226404,
+              "timeupdated": 1798226404
+            },
             "public": {
-              "buildid": "27569397",
-              "timebuildupdated": 1797854379,
-              "timeupdated": 1797923214
+              "buildid": "27676167",
+              "timebuildupdated": 1798225023,
+              "timeupdated": 1798225919
             }
           },
           "depots": {
@@ -1045,13 +1119,15 @@
                 "27_candies_rainbow": "7917425603858408351",
                 "28_caterpillar": "5655108536500109091",
                 "29_portals": "4404277879251061125",
-                "public": "4404277879251061125"
+                "30_bestgraphics": "8039831058064297920",
+                "31_bestfps": "2511627680676161591",
+                "public": "8039831058064297920"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-22T07:23:51.782Z",
+      "observed_at": "2026-12-25T19:23:18.346Z",
       "tracked": true
     },
     "steam_store": {
@@ -1267,5 +1343,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-22T07:23:51.782Z"
+  "updated_at": "2026-12-25T19:23:18.346Z"
 }
