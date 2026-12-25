@@ -255,11 +255,73 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-25T18:11:55.420Z",
+      "change_number": 42678296,
+      "changes": [
+        {
+          "before": {
+            "buildid": "26891016",
+            "description": "debug_old",
+            "timebuildupdated": 1795517621,
+            "timeupdated": 1796079303
+          },
+          "op": "remove",
+          "path": "/depots/branches/debug_old"
+        },
+        {
+          "after": "27675120",
+          "before": "26361573",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798220403,
+          "before": 1793544633,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798220928,
+          "before": 1793544979,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "before": {
+            "buildid": "27044527",
+            "description": "Review build - All stages accessible from NEW GAME",
+            "timebuildupdated": 1796078400,
+            "timeupdated": 1796079320
+          },
+          "op": "remove",
+          "path": "/depots/branches/review-all-stages"
+        },
+        {
+          "before": "1414921837291099879",
+          "op": "remove",
+          "path": "/depots/depots/5538801/manifests/debug_old"
+        },
+        {
+          "after": "7210968131436960548",
+          "before": "5764149290844089640",
+          "op": "replace",
+          "path": "/depots/depots/5538801/manifests/public"
+        },
+        {
+          "before": "1916847853422784449",
+          "op": "remove",
+          "path": "/depots/depots/5538801/manifests/review-all-stages"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42326496,
+      "change_number": 42678296,
       "data": {
         "appinfo": {
           "common": {
@@ -396,36 +458,22 @@
         },
         "depots": {
           "branches": {
-            "debug_old": {
-              "buildid": "26891016",
-              "description": "debug_old",
-              "timebuildupdated": 1795517621,
-              "timeupdated": 1796079303
-            },
             "public": {
-              "buildid": "26361573",
-              "timebuildupdated": 1793544633,
-              "timeupdated": 1793544979
-            },
-            "review-all-stages": {
-              "buildid": "27044527",
-              "description": "Review build - All stages accessible from NEW GAME",
-              "timebuildupdated": 1796078400,
-              "timeupdated": 1796079320
+              "buildid": "27675120",
+              "timebuildupdated": 1798220403,
+              "timeupdated": 1798220928
             }
           },
           "depots": {
             "5538801": {
               "manifests": {
-                "debug_old": "1414921837291099879",
-                "public": "5764149290844089640",
-                "review-all-stages": "1916847853422784449"
+                "public": "7210968131436960548"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T17:23:09.626Z",
+      "observed_at": "2026-12-25T18:11:55.420Z",
       "tracked": true
     },
     "steam_store": {
@@ -499,5 +547,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T14:38:43.046Z"
+  "updated_at": "2026-12-25T18:11:55.420Z"
 }
