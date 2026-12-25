@@ -357,11 +357,47 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-25T21:22:41.595Z",
+      "change_number": 42683152,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27678159",
+            "description": "Beta macOS support",
+            "timebuildupdated": 1798233440,
+            "timeupdated": 1798233440
+          },
+          "op": "add",
+          "path": "/depots/branches/macos"
+        },
+        {
+          "after": "6554105157672376142",
+          "op": "add",
+          "path": "/depots/depots/5384361/manifests/macos"
+        },
+        {
+          "after": {
+            "config": {
+              "osarch": "64",
+              "oslist": "macos"
+            },
+            "manifests": {
+              "macos": "7863727901427148316"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/5384362"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41374028,
+      "change_number": 42683152,
       "data": {
         "appinfo": {
           "common": {
@@ -520,6 +556,12 @@
         },
         "depots": {
           "branches": {
+            "macos": {
+              "buildid": "27678159",
+              "description": "Beta macOS support",
+              "timebuildupdated": 1798233440,
+              "timeupdated": 1798233440
+            },
             "public": {
               "buildid": "26858555",
               "timebuildupdated": 1795399630,
@@ -533,13 +575,23 @@
                 "oslist": "windows"
               },
               "manifests": {
+                "macos": "6554105157672376142",
                 "public": "1040728374987419376"
+              }
+            },
+            "5384362": {
+              "config": {
+                "osarch": "64",
+                "oslist": "macos"
+              },
+              "manifests": {
+                "macos": "7863727901427148316"
               }
             }
           }
         }
       },
-      "observed_at": "2026-11-23T04:09:08.234Z",
+      "observed_at": "2026-12-25T21:22:41.595Z",
       "tracked": true
     },
     "steam_store": {
@@ -710,5 +762,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T11:23:29.936Z"
+  "updated_at": "2026-12-25T21:22:41.595Z"
 }
