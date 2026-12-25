@@ -1923,11 +1923,58 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-25T07:43:49.309Z",
+      "change_number": 42663746,
+      "changes": [
+        {
+          "after": "27665618",
+          "before": "27545346",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798176250,
+          "before": 1797756242,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798184328,
+          "before": 1797839067,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "before": {
+            "buildid": "27665618",
+            "description": "存在大量漏洞和不平衡状态",
+            "timebuildupdated": 1798176250,
+            "timeupdated": 1798176250
+          },
+          "op": "remove",
+          "path": "/depots/branches/thisisbugbeta"
+        },
+        {
+          "after": "6461563849708945239",
+          "before": "6353643870897829780",
+          "op": "replace",
+          "path": "/depots/depots/5264931/manifests/public"
+        },
+        {
+          "before": "6461563849708945239",
+          "op": "remove",
+          "path": "/depots/depots/5264931/manifests/thisisbugbeta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42661288,
+      "change_number": 42663746,
       "data": {
         "appinfo": {
           "common": {
@@ -2145,28 +2192,21 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27545346",
-              "timebuildupdated": 1797756242,
-              "timeupdated": 1797839067
-            },
-            "thisisbugbeta": {
               "buildid": "27665618",
-              "description": "存在大量漏洞和不平衡状态",
               "timebuildupdated": 1798176250,
-              "timeupdated": 1798176250
+              "timeupdated": 1798184328
             }
           },
           "depots": {
             "5264931": {
               "manifests": {
-                "public": "6353643870897829780",
-                "thisisbugbeta": "6461563849708945239"
+                "public": "6461563849708945239"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-25T05:39:33.418Z",
+      "observed_at": "2026-12-25T07:43:49.309Z",
       "tracked": true
     },
     "steam_store": {
@@ -2373,5 +2413,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-25T05:39:33.418Z"
+  "updated_at": "2026-12-25T07:43:49.309Z"
 }
