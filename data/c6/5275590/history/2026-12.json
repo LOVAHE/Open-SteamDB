@@ -2463,11 +2463,39 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-25T22:54:09.554Z",
+      "change_number": 42684717,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27678834",
+            "description": "The next build, before everyone gets it",
+            "timebuildupdated": 1798236243,
+            "timeupdated": 1798237866
+          },
+          "op": "add",
+          "path": "/depots/branches/staging5"
+        },
+        {
+          "after": "560045480120974506",
+          "op": "add",
+          "path": "/depots/depots/5275591/manifests/staging5"
+        },
+        {
+          "after": "8976155137431236861",
+          "op": "add",
+          "path": "/depots/depots/5275592/manifests/staging5"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42616637,
+      "change_number": 42684717,
       "data": {
         "appinfo": {
           "common": {
@@ -2818,6 +2846,12 @@
               "description": "The next build, before everyone gets it",
               "timebuildupdated": 1798058669,
               "timeupdated": 1798058706
+            },
+            "staging5": {
+              "buildid": "27678834",
+              "description": "The next build, before everyone gets it",
+              "timebuildupdated": 1798236243,
+              "timeupdated": 1798237866
             }
           },
           "depots": {
@@ -2828,7 +2862,8 @@
               },
               "manifests": {
                 "public": "5518596220273961455",
-                "staging4": "5107211409127580869"
+                "staging4": "5107211409127580869",
+                "staging5": "560045480120974506"
               }
             },
             "5275592": {
@@ -2838,13 +2873,14 @@
               },
               "manifests": {
                 "public": "2520130970313846549",
-                "staging4": "2729497272747123342"
+                "staging4": "2729497272747123342",
+                "staging5": "8976155137431236861"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-23T23:53:52.067Z",
+      "observed_at": "2026-12-25T22:54:09.554Z",
       "tracked": true
     },
     "steam_store": {
@@ -2981,5 +3017,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-23T23:53:52.067Z"
+  "updated_at": "2026-12-25T22:54:09.554Z"
 }

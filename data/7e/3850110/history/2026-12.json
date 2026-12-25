@@ -359,11 +359,43 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-25T22:54:09.554Z",
+      "change_number": 42684360,
+      "changes": [
+        {
+          "after": "27678175",
+          "before": "27311186",
+          "op": "replace",
+          "path": "/depots/branches/beta/buildid"
+        },
+        {
+          "after": 1798233530,
+          "before": 1796977588,
+          "op": "replace",
+          "path": "/depots/branches/beta/timebuildupdated"
+        },
+        {
+          "after": 1798236906,
+          "before": 1796977680,
+          "op": "replace",
+          "path": "/depots/branches/beta/timeupdated"
+        },
+        {
+          "after": "7977627791914873297",
+          "before": "4923713508778242187",
+          "op": "replace",
+          "path": "/depots/depots/3850112/manifests/beta"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42206755,
+      "change_number": 42684360,
       "data": {
         "appinfo": {
           "common": {
@@ -537,10 +569,10 @@
         "depots": {
           "branches": {
             "beta": {
-              "buildid": "27311186",
+              "buildid": "27678175",
               "description": "Staging builds (Windows 64-bit, depot 3850112)",
-              "timebuildupdated": 1796977588,
-              "timeupdated": 1796977680
+              "timebuildupdated": 1798233530,
+              "timeupdated": 1798236906
             },
             "public": {
               "buildid": "27311186",
@@ -555,14 +587,14 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "beta": "4923713508778242187",
+                "beta": "7977627791914873297",
                 "public": "4923713508778242187"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-16T14:49:32.753Z",
+      "observed_at": "2026-12-25T22:54:09.554Z",
       "tracked": true
     },
     "steam_store": {
@@ -687,5 +719,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T14:08:33.686Z"
+  "updated_at": "2026-12-25T22:54:09.554Z"
 }
