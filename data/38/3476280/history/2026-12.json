@@ -6288,11 +6288,61 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-25T15:01:44.321Z",
+      "change_number": 42674265,
+      "changes": [
+        {
+          "after": "macosapplesilicon",
+          "before": "",
+          "op": "replace",
+          "path": "/appinfo/common/osextended"
+        },
+        {
+          "after": "windows,macos",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": "27673029",
+          "before": "27671397",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798210687,
+          "before": 1798203289,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798210717,
+          "before": 1798203302,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "4275669148993380934",
+          "before": "1380075866386639509",
+          "op": "replace",
+          "path": "/depots/depots/3476281/manifests/public"
+        },
+        {
+          "after": "4454409922334190474",
+          "before": "5237963514362695497",
+          "op": "replace",
+          "path": "/depots/depots/3476282/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42672425,
+      "change_number": 42674265,
       "data": {
         "appinfo": {
           "common": {
@@ -6392,8 +6442,8 @@
               "japanese": "レンガリウム"
             },
             "osarch": "64",
-            "osextended": "",
-            "oslist": "windows",
+            "osextended": "macosapplesilicon",
+            "oslist": "windows,macos",
             "primary_genre": "4",
             "review_percentage": "100",
             "review_score": "7",
@@ -6451,9 +6501,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27671397",
-              "timebuildupdated": 1798203289,
-              "timeupdated": 1798203302
+              "buildid": "27673029",
+              "timebuildupdated": 1798210687,
+              "timeupdated": 1798210717
             }
           },
           "depots": {
@@ -6462,7 +6512,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "1380075866386639509"
+                "public": "4275669148993380934"
               }
             },
             "3476282": {
@@ -6470,13 +6520,13 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "5237963514362695497"
+                "public": "4454409922334190474"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-25T14:11:14.435Z",
+      "observed_at": "2026-12-25T15:01:44.321Z",
       "tracked": true
     },
     "steam_store": {
@@ -6830,5 +6880,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-25T14:11:14.435Z"
+  "updated_at": "2026-12-25T15:01:44.321Z"
 }
