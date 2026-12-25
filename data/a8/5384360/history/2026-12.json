@@ -393,11 +393,76 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-25T21:57:52.166Z",
+      "change_number": 42683569,
+      "changes": [
+        {
+          "after": {
+            "0": {
+              "addpath": "",
+              "os": "MacOS",
+              "oscompare": "=",
+              "root": "WinAppDataRoaming",
+              "useinstead": "MacAppSupport"
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/ufs/rootoverrides"
+        },
+        {
+          "before": {
+            "1": "Windows"
+          },
+          "op": "remove",
+          "path": "/appinfo/ufs/savefiles/0/platforms"
+        },
+        {
+          "before": {
+            "1": "Windows"
+          },
+          "op": "remove",
+          "path": "/appinfo/ufs/savefiles/1/platforms"
+        },
+        {
+          "after": "27678467",
+          "before": "27678159",
+          "op": "replace",
+          "path": "/depots/branches/macos/buildid"
+        },
+        {
+          "after": 1798234673,
+          "before": 1798233440,
+          "op": "replace",
+          "path": "/depots/branches/macos/timebuildupdated"
+        },
+        {
+          "after": 1798234673,
+          "before": 1798233440,
+          "op": "replace",
+          "path": "/depots/branches/macos/timeupdated"
+        },
+        {
+          "after": "8377577240044779708",
+          "before": "6554105157672376142",
+          "op": "replace",
+          "path": "/depots/depots/5384361/manifests/macos"
+        },
+        {
+          "after": "9135208828176544376",
+          "before": "7863727901427148316",
+          "op": "replace",
+          "path": "/depots/depots/5384362/manifests/macos"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42683152,
+      "change_number": 42683569,
       "data": {
         "appinfo": {
           "common": {
@@ -534,21 +599,24 @@
           "ufs": {
             "maxnumfiles": "2000",
             "quota": "50000000",
+            "rootoverrides": {
+              "0": {
+                "addpath": "",
+                "os": "MacOS",
+                "oscompare": "=",
+                "root": "WinAppDataRoaming",
+                "useinstead": "MacAppSupport"
+              }
+            },
             "savefiles": {
               "0": {
                 "path": "Buzzwire/packs",
                 "pattern": "*",
-                "platforms": {
-                  "1": "Windows"
-                },
                 "root": "WinAppDataRoaming"
               },
               "1": {
                 "path": "Buzzwire/saves",
                 "pattern": "*.json",
-                "platforms": {
-                  "1": "Windows"
-                },
                 "root": "WinAppDataRoaming"
               }
             }
@@ -557,10 +625,10 @@
         "depots": {
           "branches": {
             "macos": {
-              "buildid": "27678159",
+              "buildid": "27678467",
               "description": "Beta macOS support",
-              "timebuildupdated": 1798233440,
-              "timeupdated": 1798233440
+              "timebuildupdated": 1798234673,
+              "timeupdated": 1798234673
             },
             "public": {
               "buildid": "26858555",
@@ -575,7 +643,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "macos": "6554105157672376142",
+                "macos": "8377577240044779708",
                 "public": "1040728374987419376"
               }
             },
@@ -585,13 +653,13 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "macos": "7863727901427148316"
+                "macos": "9135208828176544376"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-25T21:22:41.595Z",
+      "observed_at": "2026-12-25T21:57:52.166Z",
       "tracked": true
     },
     "steam_store": {
@@ -762,5 +830,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-25T21:22:41.595Z"
+  "updated_at": "2026-12-25T21:57:52.166Z"
 }

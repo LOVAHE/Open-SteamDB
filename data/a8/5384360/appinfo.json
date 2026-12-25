@@ -1,8 +1,8 @@
 {
   "appid": 5384360,
   "source": "steam_pics",
-  "updated_at": "2026-12-25T21:22:41.595Z",
-  "change_number": 42683152,
+  "updated_at": "2026-12-25T21:57:52.166Z",
+  "change_number": 42683569,
   "data": {
     "common": {
       "associations": {
@@ -138,21 +138,24 @@
     "ufs": {
       "maxnumfiles": "2000",
       "quota": "50000000",
+      "rootoverrides": {
+        "0": {
+          "addpath": "",
+          "os": "MacOS",
+          "oscompare": "=",
+          "root": "WinAppDataRoaming",
+          "useinstead": "MacAppSupport"
+        }
+      },
       "savefiles": {
         "0": {
           "path": "Buzzwire/packs",
           "pattern": "*",
-          "platforms": {
-            "1": "Windows"
-          },
           "root": "WinAppDataRoaming"
         },
         "1": {
           "path": "Buzzwire/saves",
           "pattern": "*.json",
-          "platforms": {
-            "1": "Windows"
-          },
           "root": "WinAppDataRoaming"
         }
       }
