@@ -349,11 +349,108 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-25T09:12:52.729Z",
+      "change_number": null,
+      "changes": [
+        {
+          "after": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/9494ebea9927923883e4c332952191bb0d8c2c5e/capsule_184x69.jpg?t=1793256512",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/9494ebea9927923883e4c332952191bb0d8c2c5e/capsule_184x69.jpg?t=1798189165",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/9494ebea9927923883e4c332952191bb0d8c2c5e/capsule_231x87.jpg?t=1793256512",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/9494ebea9927923883e4c332952191bb0d8c2c5e/capsule_231x87.jpg?t=1798189165",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/c25dd85ef0178034410fe70f657467a2710f00be/header.jpg?t=1793256512",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/c25dd85ef0178034410fe70f657467a2710f00be/header.jpg?t=1798189165",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5177470?t=1793256512",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5177470?t=1798189165"
+          ],
+          "before": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/9494ebea9927923883e4c332952191bb0d8c2c5e/capsule_184x69.jpg?t=1793256512",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/9494ebea9927923883e4c332952191bb0d8c2c5e/capsule_231x87.jpg?t=1793256512",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/c25dd85ef0178034410fe70f657467a2710f00be/header.jpg?t=1793256512",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5177470?t=1793256512"
+          ],
+          "op": "replace",
+          "path": "/asset_urls"
+        },
+        {
+          "after": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/c25dd85ef0178034410fe70f657467a2710f00be/header.jpg?t=1798189165",
+          "before": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/c25dd85ef0178034410fe70f657467a2710f00be/header.jpg?t=1793256512",
+          "op": "replace",
+          "path": "/header_url"
+        },
+        {
+          "after": "三国重塑 试玩版",
+          "before": "",
+          "op": "replace",
+          "path": "/names/zh"
+        },
+        {
+          "after": "三国重塑 试玩版",
+          "op": "add",
+          "path": "/names/zh-CN"
+        },
+        {
+          "after": "三國重塑 試玩版",
+          "op": "add",
+          "path": "/names/zh-TW"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_store"
+    },
+    {
+      "at": "2026-12-25T09:12:52.729Z",
+      "change_number": 42665565,
+      "changes": [
+        {
+          "after": {
+            "full_audio": "true",
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/koreana"
+        },
+        {
+          "after": {
+            "supported": "true"
+          },
+          "op": "add",
+          "path": "/appinfo/common/supported_languages/schinese"
+        },
+        {
+          "after": "27668115",
+          "before": "27641272",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798188822,
+          "before": 1798081891,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798188946,
+          "before": 1798087135,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6129736220220249803",
+          "before": "7547002151052401770",
+          "op": "replace",
+          "path": "/depots/depots/5177471/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42624199,
+      "change_number": 42665565,
       "data": {
         "appinfo": {
           "common": {
@@ -455,6 +552,13 @@
             "supported_languages": {
               "english": {
                 "supported": "true"
+              },
+              "koreana": {
+                "full_audio": "true",
+                "supported": "true"
+              },
+              "schinese": {
+                "supported": "true"
               }
             },
             "type": "Demo"
@@ -471,21 +575,21 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27641272",
-              "timebuildupdated": 1798081891,
-              "timeupdated": 1798087135
+              "buildid": "27668115",
+              "timebuildupdated": 1798188822,
+              "timeupdated": 1798188946
             }
           },
           "depots": {
             "5177471": {
               "manifests": {
-                "public": "7547002151052401770"
+                "public": "6129736220220249803"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-24T04:54:19.394Z",
+      "observed_at": "2026-12-25T09:12:52.729Z",
       "tracked": true
     },
     "steam_store": {
@@ -493,9 +597,13 @@
       "data": {
         "asset_urls": [
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/9494ebea9927923883e4c332952191bb0d8c2c5e/capsule_184x69.jpg?t=1793256512",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/9494ebea9927923883e4c332952191bb0d8c2c5e/capsule_184x69.jpg?t=1798189165",
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/9494ebea9927923883e4c332952191bb0d8c2c5e/capsule_231x87.jpg?t=1793256512",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/9494ebea9927923883e4c332952191bb0d8c2c5e/capsule_231x87.jpg?t=1798189165",
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/c25dd85ef0178034410fe70f657467a2710f00be/header.jpg?t=1793256512",
-          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5177470?t=1793256512"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/c25dd85ef0178034410fe70f657467a2710f00be/header.jpg?t=1798189165",
+          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5177470?t=1793256512",
+          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5177470?t=1798189165"
         ],
         "categories": [
           {
@@ -576,20 +684,22 @@
             "name_zh": ""
           }
         ],
-        "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/c25dd85ef0178034410fe70f657467a2710f00be/header.jpg?t=1793256512",
+        "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/c25dd85ef0178034410fe70f657467a2710f00be/header.jpg?t=1798189165",
         "is_free": true,
         "names": {
           "en": "Three Kingdoms Reimagined Demo",
-          "zh": ""
+          "zh": "三国重塑 试玩版",
+          "zh-CN": "三国重塑 试玩版",
+          "zh-TW": "三國重塑 試玩版"
         },
         "steam_stage": "demo",
         "steam_url": "https://store.steampowered.com/app/5177470/"
       },
-      "observed_at": "2026-12-19T00:23:08.995Z",
+      "observed_at": "2026-12-25T09:12:52.729Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-24T04:54:19.394Z"
+  "updated_at": "2026-12-25T09:12:52.729Z"
 }

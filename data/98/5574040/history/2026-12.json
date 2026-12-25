@@ -504,11 +504,65 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-25T09:12:52.729Z",
+      "change_number": 42665852,
+      "changes": [
+        {
+          "after": "5876050",
+          "op": "add",
+          "path": "/appinfo/extended/listofdlc"
+        },
+        {
+          "after": "27668080",
+          "before": "26504961",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798188648,
+          "before": 1794051401,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798189235,
+          "before": 1794051736,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "3912993405716221148",
+          "before": "1352086657232118196",
+          "op": "replace",
+          "path": "/depots/depots/5574041/manifests/public"
+        },
+        {
+          "after": "5975671607080927995",
+          "before": "2154567883549871236",
+          "op": "replace",
+          "path": "/depots/depots/5574042/manifests/public"
+        },
+        {
+          "after": "7829274840770724797",
+          "before": "430517515589934182",
+          "op": "replace",
+          "path": "/depots/depots/5574043/manifests/public"
+        },
+        {
+          "after": "7996336511118896445",
+          "op": "add",
+          "path": "/depots/depots/5876050/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42635098,
+      "change_number": 42665852,
       "data": {
         "appinfo": {
           "common": {
@@ -721,6 +775,7 @@
           "extended": {
             "developer": "Camis Publishers",
             "homepage": "https://www.camisai.com/gymsquad",
+            "listofdlc": "5876050",
             "publisher": "Camis Publishers"
           },
           "ufs": {
@@ -759,9 +814,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "26504961",
-              "timebuildupdated": 1794051401,
-              "timeupdated": 1794051736
+              "buildid": "27668080",
+              "timebuildupdated": 1798188648,
+              "timeupdated": 1798189235
             }
           },
           "depots": {
@@ -770,7 +825,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "1352086657232118196"
+                "public": "3912993405716221148"
               }
             },
             "5574042": {
@@ -778,7 +833,7 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "2154567883549871236"
+                "public": "5975671607080927995"
               }
             },
             "5574043": {
@@ -786,17 +841,19 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "430517515589934182"
+                "public": "7829274840770724797"
               }
             },
             "5876050": {
               "dlcappid": 5876050,
-              "manifests": {}
+              "manifests": {
+                "public": "7996336511118896445"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-24T11:38:44.894Z",
+      "observed_at": "2026-12-25T09:12:52.729Z",
       "tracked": true
     },
     "steam_store": {
@@ -973,5 +1030,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-24T11:38:44.894Z"
+  "updated_at": "2026-12-25T09:12:52.729Z"
 }
