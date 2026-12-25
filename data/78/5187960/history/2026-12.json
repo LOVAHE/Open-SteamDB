@@ -329,11 +329,49 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-25T18:58:51.887Z",
+      "change_number": 42679721,
+      "changes": [
+        {
+          "after": "5531040,5531050,5531060,5785830",
+          "before": "5531040,5531050,5531060",
+          "op": "replace",
+          "path": "/appinfo/extended/listofdlc"
+        },
+        {
+          "after": "27675216",
+          "before": "27430102",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798220877,
+          "before": 1797387585,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798221555,
+          "before": 1797408207,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "2409867203685607371",
+          "before": "5600847653465665296",
+          "op": "replace",
+          "path": "/depots/depots/5187961/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42283184,
+      "change_number": 42679721,
       "data": {
         "appinfo": {
           "common": {
@@ -483,7 +521,7 @@
           },
           "extended": {
             "developer": "Studio63",
-            "listofdlc": "5531040,5531050,5531060",
+            "listofdlc": "5531040,5531050,5531060,5785830",
             "publisher": "Studio63"
           },
           "ufs": {
@@ -494,21 +532,21 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27430102",
-              "timebuildupdated": 1797387585,
-              "timeupdated": 1797408207
+              "buildid": "27675216",
+              "timebuildupdated": 1798220877,
+              "timeupdated": 1798221555
             }
           },
           "depots": {
             "5187961": {
               "manifests": {
-                "public": "5600847653465665296"
+                "public": "2409867203685607371"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-17T17:38:24.640Z",
+      "observed_at": "2026-12-25T18:58:51.887Z",
       "tracked": true
     },
     "steam_store": {
@@ -647,5 +685,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T14:38:43.046Z"
+  "updated_at": "2026-12-25T18:58:51.887Z"
 }
