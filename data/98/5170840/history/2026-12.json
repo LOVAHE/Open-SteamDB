@@ -877,11 +877,44 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-26T14:23:35.828Z",
+      "change_number": 42703296,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27690533",
+            "description": "Test build. Not compatible with the public version in multiplayer.",
+            "timebuildupdated": 1798294922,
+            "timeupdated": 1798294922
+          },
+          "op": "add",
+          "path": "/depots/branches/preview"
+        },
+        {
+          "after": "5904607967863626027",
+          "op": "add",
+          "path": "/depots/depots/5170841/manifests/preview"
+        },
+        {
+          "after": "2974186907411544443",
+          "op": "add",
+          "path": "/depots/depots/5170842/manifests/preview"
+        },
+        {
+          "after": "1483706047392914514",
+          "op": "add",
+          "path": "/depots/depots/5170843/manifests/preview"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42702960,
+      "change_number": 42703296,
       "data": {
         "appinfo": {
           "common": {
@@ -1329,6 +1362,12 @@
         },
         "depots": {
           "branches": {
+            "preview": {
+              "buildid": "27690533",
+              "description": "Test build. Not compatible with the public version in multiplayer.",
+              "timebuildupdated": 1798294922,
+              "timeupdated": 1798294922
+            },
             "public": {
               "buildid": "25907308",
               "timebuildupdated": 1791895084,
@@ -1341,6 +1380,7 @@
                 "oslist": "windows"
               },
               "manifests": {
+                "preview": "5904607967863626027",
                 "public": "7236825482248818713"
               }
             },
@@ -1349,6 +1389,7 @@
                 "oslist": "macos"
               },
               "manifests": {
+                "preview": "2974186907411544443",
                 "public": "3467200496367982221"
               }
             },
@@ -1357,12 +1398,14 @@
                 "osarch": "64",
                 "oslist": "linux"
               },
-              "manifests": {}
+              "manifests": {
+                "preview": "1483706047392914514"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-26T14:09:16.085Z",
+      "observed_at": "2026-12-26T14:23:35.828Z",
       "tracked": true
     },
     "steam_store": {
@@ -1463,5 +1506,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-26T14:09:16.085Z"
+  "updated_at": "2026-12-26T14:23:35.828Z"
 }
