@@ -368,11 +368,31 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-26T03:11:52.489Z",
+      "change_number": 42689867,
+      "changes": [
+        {
+          "after": "32",
+          "before": "256",
+          "op": "replace",
+          "path": "/appinfo/ufs/maxnumfiles"
+        },
+        {
+          "after": "16777216",
+          "before": "1048576",
+          "op": "replace",
+          "path": "/appinfo/ufs/quota"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 40182219,
+      "change_number": 42689867,
       "data": {
         "appinfo": {
           "common": {
@@ -516,8 +536,8 @@
             "publisher": "Nightfox Digital"
           },
           "ufs": {
-            "maxnumfiles": "256",
-            "quota": "1048576",
+            "maxnumfiles": "32",
+            "quota": "16777216",
             "rootoverrides": {
               "0": {
                 "addpath": "",
@@ -577,7 +597,7 @@
           }
         }
       },
-      "observed_at": "2026-12-21T03:53:45.759Z",
+      "observed_at": "2026-12-26T03:11:52.489Z",
       "tracked": true
     },
     "steam_store": {
@@ -725,5 +745,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-21T03:53:45.759Z"
+  "updated_at": "2026-12-26T03:11:52.489Z"
 }
