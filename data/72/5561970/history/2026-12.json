@@ -386,11 +386,58 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-26T04:37:59.164Z",
+      "change_number": 42691191,
+      "changes": [
+        {
+          "before": {
+            "buildid": "27679004",
+            "description": "Beta branch",
+            "timebuildupdated": 1798236922,
+            "timeupdated": 1798237121
+          },
+          "op": "remove",
+          "path": "/depots/branches/beta"
+        },
+        {
+          "after": "27679004",
+          "before": "27155076",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798236922,
+          "before": 1796420402,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798258078,
+          "before": 1796429033,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "before": "1718220165512155030",
+          "op": "remove",
+          "path": "/depots/depots/5561971/manifests/beta"
+        },
+        {
+          "after": "1718220165512155030",
+          "before": "4690892240922147001",
+          "op": "replace",
+          "path": "/depots/depots/5561971/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42684454,
+      "change_number": 42691191,
       "data": {
         "appinfo": {
           "common": {
@@ -530,29 +577,22 @@
         },
         "depots": {
           "branches": {
-            "beta": {
-              "buildid": "27679004",
-              "description": "Beta branch",
-              "timebuildupdated": 1798236922,
-              "timeupdated": 1798237121
-            },
             "public": {
-              "buildid": "27155076",
-              "timebuildupdated": 1796420402,
-              "timeupdated": 1796429033
+              "buildid": "27679004",
+              "timebuildupdated": 1798236922,
+              "timeupdated": 1798258078
             }
           },
           "depots": {
             "5561971": {
               "manifests": {
-                "beta": "1718220165512155030",
-                "public": "4690892240922147001"
+                "public": "1718220165512155030"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-25T22:54:09.554Z",
+      "observed_at": "2026-12-26T04:37:59.164Z",
       "tracked": true
     },
     "steam_store": {
@@ -618,5 +658,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-25T22:54:09.554Z"
+  "updated_at": "2026-12-26T04:37:59.164Z"
 }
