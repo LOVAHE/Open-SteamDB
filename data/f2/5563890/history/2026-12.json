@@ -558,11 +558,80 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-26T02:11:30.552Z",
+      "change_number": null,
+      "changes": [
+        {
+          "after": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/0899790141b188f93277deaed35980bf017b9c46/header.jpg?t=1795912208",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/0899790141b188f93277deaed35980bf017b9c46/header.jpg?t=1798235762",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/a59cdc1861cb5c8f1f5c78c675caf2dd63e851bd/capsule_184x69.jpg?t=1795912208",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/a59cdc1861cb5c8f1f5c78c675caf2dd63e851bd/capsule_184x69.jpg?t=1798235762",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/a59cdc1861cb5c8f1f5c78c675caf2dd63e851bd/capsule_231x87.jpg?t=1795912208",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/a59cdc1861cb5c8f1f5c78c675caf2dd63e851bd/capsule_231x87.jpg?t=1798235762",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/b0b4a0bbdfabc4a8657b9b309e6ee6341329a3f8/page_bg_raw.jpg?t=1795912208",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/b0b4a0bbdfabc4a8657b9b309e6ee6341329a3f8/page_bg_raw.jpg?t=1798235762",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5563890?t=1795912208",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5563890?t=1798235762"
+          ],
+          "before": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/0899790141b188f93277deaed35980bf017b9c46/header.jpg?t=1795912208",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/a59cdc1861cb5c8f1f5c78c675caf2dd63e851bd/capsule_184x69.jpg?t=1795912208",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/a59cdc1861cb5c8f1f5c78c675caf2dd63e851bd/capsule_231x87.jpg?t=1795912208",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/b0b4a0bbdfabc4a8657b9b309e6ee6341329a3f8/page_bg_raw.jpg?t=1795912208",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5563890?t=1795912208"
+          ],
+          "op": "replace",
+          "path": "/asset_urls"
+        },
+        {
+          "after": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/0899790141b188f93277deaed35980bf017b9c46/header.jpg?t=1798235762",
+          "before": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/0899790141b188f93277deaed35980bf017b9c46/header.jpg?t=1795912208",
+          "op": "replace",
+          "path": "/header_url"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_store"
+    },
+    {
+      "at": "2026-12-26T02:11:30.552Z",
+      "change_number": 42689086,
+      "changes": [
+        {
+          "after": "27682052",
+          "before": "27662173",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798250888,
+          "before": 1798160280,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798250980,
+          "before": 1798160316,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "8265775996786485557",
+          "before": "1758552816199670831",
+          "op": "replace",
+          "path": "/depots/depots/5563891/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42656125,
+      "change_number": 42689086,
       "data": {
         "appinfo": {
           "common": {
@@ -717,9 +786,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27662173",
-              "timebuildupdated": 1798160280,
-              "timeupdated": 1798160316
+              "buildid": "27682052",
+              "timebuildupdated": 1798250888,
+              "timeupdated": 1798250980
             }
           },
           "depots": {
@@ -729,13 +798,13 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "1758552816199670831"
+                "public": "8265775996786485557"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-25T01:02:43.955Z",
+      "observed_at": "2026-12-26T02:11:30.552Z",
       "tracked": true
     },
     "steam_store": {
@@ -743,10 +812,15 @@
       "data": {
         "asset_urls": [
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/0899790141b188f93277deaed35980bf017b9c46/header.jpg?t=1795912208",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/0899790141b188f93277deaed35980bf017b9c46/header.jpg?t=1798235762",
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/a59cdc1861cb5c8f1f5c78c675caf2dd63e851bd/capsule_184x69.jpg?t=1795912208",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/a59cdc1861cb5c8f1f5c78c675caf2dd63e851bd/capsule_184x69.jpg?t=1798235762",
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/a59cdc1861cb5c8f1f5c78c675caf2dd63e851bd/capsule_231x87.jpg?t=1795912208",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/a59cdc1861cb5c8f1f5c78c675caf2dd63e851bd/capsule_231x87.jpg?t=1798235762",
           "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/b0b4a0bbdfabc4a8657b9b309e6ee6341329a3f8/page_bg_raw.jpg?t=1795912208",
-          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5563890?t=1795912208"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/b0b4a0bbdfabc4a8657b9b309e6ee6341329a3f8/page_bg_raw.jpg?t=1798235762",
+          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5563890?t=1795912208",
+          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5563890?t=1798235762"
         ],
         "categories": [
           {
@@ -802,7 +876,7 @@
             "name_zh": ""
           }
         ],
-        "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/0899790141b188f93277deaed35980bf017b9c46/header.jpg?t=1795912208",
+        "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563890/0899790141b188f93277deaed35980bf017b9c46/header.jpg?t=1798235762",
         "is_free": true,
         "names": {
           "en": "Sincerely, Your Diary Demo",
@@ -811,11 +885,11 @@
         "steam_stage": "demo",
         "steam_url": "https://store.steampowered.com/app/5563890/"
       },
-      "observed_at": "2026-12-18T12:38:37.391Z",
+      "observed_at": "2026-12-26T02:11:30.552Z",
       "tracked": true
     }
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-25T01:02:43.955Z"
+  "updated_at": "2026-12-26T02:11:30.552Z"
 }
