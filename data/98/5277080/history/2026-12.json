@@ -415,11 +415,48 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-26T10:39:28.676Z",
+      "change_number": 42696886,
+      "changes": [
+        {
+          "after": "27686985",
+          "before": "27205528",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798278200,
+          "before": 1796653479,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798278891,
+          "before": 1796654622,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "284873434058224265",
+          "before": "1858047021246370755",
+          "op": "replace",
+          "path": "/depots/depots/5277081/manifests/public"
+        },
+        {
+          "after": "4586925640407384717",
+          "op": "add",
+          "path": "/depots/depots/5553590/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42696696,
+      "change_number": 42696886,
       "data": {
         "appinfo": {
           "common": {
@@ -589,9 +626,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27205528",
-              "timebuildupdated": 1796653479,
-              "timeupdated": 1796654622
+              "buildid": "27686985",
+              "timebuildupdated": 1798278200,
+              "timeupdated": 1798278891
             }
           },
           "depots": {
@@ -605,7 +642,7 @@
             },
             "5277081": {
               "manifests": {
-                "public": "1858047021246370755"
+                "public": "284873434058224265"
               }
             },
             "5379370": {
@@ -622,12 +659,14 @@
                 "oslist": "windows"
               },
               "dlcappid": 5553590,
-              "manifests": {}
+              "manifests": {
+                "public": "4586925640407384717"
+              }
             }
           }
         }
       },
-      "observed_at": "2026-12-26T09:53:42.504Z",
+      "observed_at": "2026-12-26T10:39:28.676Z",
       "tracked": true
     },
     "steam_store": {
@@ -722,5 +761,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-26T09:53:42.504Z"
+  "updated_at": "2026-12-26T10:39:28.676Z"
 }
