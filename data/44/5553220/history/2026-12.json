@@ -270,11 +270,67 @@
       ],
       "kind": "initial",
       "source": "steam_store"
+    },
+    {
+      "at": "2026-12-26T11:12:51.194Z",
+      "change_number": 42698444,
+      "changes": [
+        {
+          "after": "27687825",
+          "before": "27011722",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798282331,
+          "before": 1795963640,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798283471,
+          "before": 1795964246,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "27687825",
+          "before": "27011722",
+          "op": "replace",
+          "path": "/depots/branches/test/buildid"
+        },
+        {
+          "after": 1798282331,
+          "before": 1795963640,
+          "op": "replace",
+          "path": "/depots/branches/test/timebuildupdated"
+        },
+        {
+          "after": 1798283083,
+          "before": 1795963722,
+          "op": "replace",
+          "path": "/depots/branches/test/timeupdated"
+        },
+        {
+          "after": "3494371170703981470",
+          "before": "7516848119763852662",
+          "op": "replace",
+          "path": "/depots/depots/5553221/manifests/public"
+        },
+        {
+          "after": "3494371170703981470",
+          "before": "7516848119763852662",
+          "op": "replace",
+          "path": "/depots/depots/5553221/manifests/test"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 41790463,
+      "change_number": 42698444,
       "data": {
         "appinfo": {
           "common": {
@@ -417,28 +473,28 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "27011722",
-              "timebuildupdated": 1795963640,
-              "timeupdated": 1795964246
+              "buildid": "27687825",
+              "timebuildupdated": 1798282331,
+              "timeupdated": 1798283471
             },
             "test": {
-              "buildid": "27011722",
+              "buildid": "27687825",
               "description": "テスト用ブランチ",
-              "timebuildupdated": 1795963640,
-              "timeupdated": 1795963722
+              "timebuildupdated": 1798282331,
+              "timeupdated": 1798283083
             }
           },
           "depots": {
             "5553221": {
               "manifests": {
-                "public": "7516848119763852662",
-                "test": "7516848119763852662"
+                "public": "3494371170703981470",
+                "test": "3494371170703981470"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-03T21:53:40.369Z",
+      "observed_at": "2026-12-26T11:12:51.194Z",
       "tracked": true
     },
     "steam_store": {
@@ -522,5 +578,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-18T11:54:00.647Z"
+  "updated_at": "2026-12-26T11:12:51.194Z"
 }
