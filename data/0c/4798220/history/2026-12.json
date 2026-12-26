@@ -302,11 +302,61 @@
       ],
       "kind": "initial",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-26T11:03:31.326Z",
+      "change_number": 42697332,
+      "changes": [
+        {
+          "after": "64",
+          "before": "",
+          "op": "replace",
+          "path": "/appinfo/common/osarch"
+        },
+        {
+          "after": "27687300",
+          "before": "23800029",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798279800,
+          "before": 1781776349,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798279800,
+          "before": 1781776350,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "3982415099333310585",
+          "before": "7418731603286438334",
+          "op": "replace",
+          "path": "/depots/depots/4798222/manifests/public"
+        },
+        {
+          "after": "71618474440295228",
+          "before": "3317027037073892204",
+          "op": "replace",
+          "path": "/depots/depots/4798224/manifests/public"
+        },
+        {
+          "after": "2062397442120239153",
+          "before": "8433421371088742161",
+          "op": "replace",
+          "path": "/depots/depots/4798225/manifests/public"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 36990783,
+      "change_number": 42697332,
       "data": {
         "appinfo": {
           "common": {
@@ -394,7 +444,7 @@
               }
             },
             "name": "Flexible Frosty Demo",
-            "osarch": "",
+            "osarch": "64",
             "osextended": "",
             "oslist": "windows,macos,linux",
             "parent": "3256890",
@@ -476,9 +526,9 @@
         "depots": {
           "branches": {
             "public": {
-              "buildid": "23800029",
-              "timebuildupdated": 1781776349,
-              "timeupdated": 1781776350
+              "buildid": "27687300",
+              "timebuildupdated": 1798279800,
+              "timeupdated": 1798279800
             }
           },
           "depots": {
@@ -488,7 +538,7 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "public": "7418731603286438334"
+                "public": "3982415099333310585"
               }
             },
             "4798224": {
@@ -497,7 +547,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "3317027037073892204"
+                "public": "71618474440295228"
               }
             },
             "4798225": {
@@ -506,13 +556,13 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "8433421371088742161"
+                "public": "2062397442120239153"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-20T21:38:39.161Z",
+      "observed_at": "2026-12-26T11:03:31.326Z",
       "tracked": true
     },
     "steam_store": {
@@ -593,5 +643,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-20T21:38:39.161Z"
+  "updated_at": "2026-12-26T11:03:31.326Z"
 }

@@ -3905,11 +3905,95 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-26T11:03:31.326Z",
+      "change_number": 42697049,
+      "changes": [
+        {
+          "before": {
+            "buildid": "27358712",
+            "description": "1.2.5",
+            "timebuildupdated": 1797169885,
+            "timeupdated": 1797169885
+          },
+          "op": "remove",
+          "path": "/depots/branches/1.2.5"
+        },
+        {
+          "before": {
+            "buildid": "27445662",
+            "description": "1.2.6",
+            "timebuildupdated": 1797434204,
+            "timeupdated": 1797434204
+          },
+          "op": "remove",
+          "path": "/depots/branches/1.2.6"
+        },
+        {
+          "after": "27653674",
+          "before": "27629646",
+          "op": "replace",
+          "path": "/depots/branches/1.3.0/buildid"
+        },
+        {
+          "after": "1.3.0",
+          "before": "1.3.0 without multiplayer",
+          "op": "replace",
+          "path": "/depots/branches/1.3.0/description"
+        },
+        {
+          "after": 1798127945,
+          "before": 1798044256,
+          "op": "replace",
+          "path": "/depots/branches/1.3.0/timebuildupdated"
+        },
+        {
+          "after": 1798130227,
+          "before": 1798044256,
+          "op": "replace",
+          "path": "/depots/branches/1.3.0/timeupdated"
+        },
+        {
+          "before": "2241664092801870515",
+          "op": "remove",
+          "path": "/depots/depots/940231/manifests/1.2.5"
+        },
+        {
+          "before": "534014267380675166",
+          "op": "remove",
+          "path": "/depots/depots/940231/manifests/1.2.6"
+        },
+        {
+          "after": "2252195747799485406",
+          "before": "1527616888553207334",
+          "op": "replace",
+          "path": "/depots/depots/940231/manifests/1.3.0"
+        },
+        {
+          "before": "4560983352525606261",
+          "op": "remove",
+          "path": "/depots/depots/940232/manifests/1.2.5"
+        },
+        {
+          "before": "1696638899209002884",
+          "op": "remove",
+          "path": "/depots/depots/940232/manifests/1.2.6"
+        },
+        {
+          "after": "6953562544460494945",
+          "before": "2401293891658036260",
+          "op": "replace",
+          "path": "/depots/depots/940232/manifests/1.3.0"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42677968,
+      "change_number": 42697049,
       "data": {
         "appinfo": {
           "common": {
@@ -4230,18 +4314,6 @@
         },
         "depots": {
           "branches": {
-            "1.2.5": {
-              "buildid": "27358712",
-              "description": "1.2.5",
-              "timebuildupdated": 1797169885,
-              "timeupdated": 1797169885
-            },
-            "1.2.6": {
-              "buildid": "27445662",
-              "description": "1.2.6",
-              "timebuildupdated": 1797434204,
-              "timeupdated": 1797434204
-            },
             "1.2.7": {
               "buildid": "27483098",
               "description": "1.2.7",
@@ -4261,10 +4333,10 @@
               "timeupdated": 1797872750
             },
             "1.3.0": {
-              "buildid": "27629646",
-              "description": "1.3.0 without multiplayer",
-              "timebuildupdated": 1798044256,
-              "timeupdated": 1798044256
+              "buildid": "27653674",
+              "description": "1.3.0",
+              "timebuildupdated": 1798127945,
+              "timeupdated": 1798130227
             },
             "public": {
               "buildid": "27653674",
@@ -4294,12 +4366,10 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "1.2.5": "2241664092801870515",
-                "1.2.6": "534014267380675166",
                 "1.2.7": "3312786715953073488",
                 "1.2.8": "6489347635860448868",
                 "1.2.9": "2280322723786490696",
-                "1.3.0": "1527616888553207334",
+                "1.3.0": "2252195747799485406",
                 "public": "2252195747799485406"
               }
             },
@@ -4308,19 +4378,17 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "1.2.5": "4560983352525606261",
-                "1.2.6": "1696638899209002884",
                 "1.2.7": "6298739083436889387",
                 "1.2.8": "6070617561068892755",
                 "1.2.9": "4387868594003709514",
-                "1.3.0": "2401293891658036260",
+                "1.3.0": "6953562544460494945",
                 "public": "6953562544460494945"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-25T18:11:55.420Z",
+      "observed_at": "2026-12-26T11:03:31.326Z",
       "tracked": true
     },
     "steam_store": {
@@ -4775,5 +4843,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-25T18:11:55.420Z"
+  "updated_at": "2026-12-26T11:03:31.326Z"
 }
