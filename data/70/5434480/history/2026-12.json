@@ -707,11 +707,39 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-26T12:24:34.563Z",
+      "change_number": 42699942,
+      "changes": [
+        {
+          "before": {
+            "buildid": "27688234",
+            "description": "replace unity with our engine",
+            "timebuildupdated": 1798284399,
+            "timeupdated": 1798284399
+          },
+          "op": "remove",
+          "path": "/depots/branches/tiltshift"
+        },
+        {
+          "before": "8108861411293469216",
+          "op": "remove",
+          "path": "/depots/depots/5434481/manifests/tiltshift"
+        },
+        {
+          "before": "2297281419611684156",
+          "op": "remove",
+          "path": "/depots/depots/5434482/manifests/tiltshift"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42699564,
+      "change_number": 42699942,
       "data": {
         "appinfo": {
           "common": {
@@ -930,12 +958,6 @@
               "buildid": "27482865",
               "timebuildupdated": 1797533750,
               "timeupdated": 1797534012
-            },
-            "tiltshift": {
-              "buildid": "27688234",
-              "description": "replace unity with our engine",
-              "timebuildupdated": 1798284399,
-              "timeupdated": 1798284399
             }
           },
           "depots": {
@@ -945,8 +967,7 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "public": "1789712944158878635",
-                "tiltshift": "8108861411293469216"
+                "public": "1789712944158878635"
               }
             },
             "5434482": {
@@ -955,14 +976,13 @@
                 "oslist": "macos"
               },
               "manifests": {
-                "public": "2361509344267719746",
-                "tiltshift": "2297281419611684156"
+                "public": "2361509344267719746"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-26T12:08:32.557Z",
+      "observed_at": "2026-12-26T12:24:34.563Z",
       "tracked": true
     },
     "steam_store": {
@@ -1172,5 +1192,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-26T12:08:32.557Z"
+  "updated_at": "2026-12-26T12:24:34.563Z"
 }
