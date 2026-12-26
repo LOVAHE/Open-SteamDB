@@ -387,11 +387,34 @@
       "changes": [],
       "kind": "changelist",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-26T11:53:31.426Z",
+      "change_number": 42699123,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27688215",
+            "description": "test - new engine 0.4",
+            "timebuildupdated": 1798284347,
+            "timeupdated": 1798285425
+          },
+          "op": "add",
+          "path": "/depots/branches/newengine"
+        },
+        {
+          "after": "1156378992872823129",
+          "op": "add",
+          "path": "/depots/depots/5011961/manifests/newengine"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42698747,
+      "change_number": 42699123,
       "data": {
         "appinfo": {
           "common": {
@@ -588,6 +611,12 @@
         },
         "depots": {
           "branches": {
+            "newengine": {
+              "buildid": "27688215",
+              "description": "test - new engine 0.4",
+              "timebuildupdated": 1798284347,
+              "timeupdated": 1798285425
+            },
             "public": {
               "buildid": "26862504",
               "timebuildupdated": 1795420234,
@@ -597,13 +626,14 @@
           "depots": {
             "5011961": {
               "manifests": {
+                "newengine": "1156378992872823129",
                 "public": "1589937618004610160"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-26T11:38:48.155Z",
+      "observed_at": "2026-12-26T11:53:31.426Z",
       "tracked": true
     },
     "steam_store": {
@@ -749,5 +779,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-26T11:38:48.155Z"
+  "updated_at": "2026-12-26T11:53:31.426Z"
 }
