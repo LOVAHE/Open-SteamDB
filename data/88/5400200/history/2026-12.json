@@ -1603,11 +1603,39 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-26T09:53:42.504Z",
+      "change_number": 42696851,
+      "changes": [
+        {
+          "after": "20",
+          "before": "10",
+          "op": "replace",
+          "path": "/appinfo/ufs/maxnumfiles"
+        },
+        {
+          "after": "52428800",
+          "before": "20971520",
+          "op": "replace",
+          "path": "/appinfo/ufs/quota"
+        },
+        {
+          "after": {
+            "dlcappid": 5975980,
+            "manifests": {}
+          },
+          "op": "add",
+          "path": "/depots/depots/5975980"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42685793,
+      "change_number": 42696851,
       "data": {
         "appinfo": {
           "common": {
@@ -1789,8 +1817,8 @@
             "publisher": "AOYUE DESIGN"
           },
           "ufs": {
-            "maxnumfiles": "10",
-            "quota": "20971520"
+            "maxnumfiles": "20",
+            "quota": "52428800"
           }
         },
         "depots": {
@@ -1817,11 +1845,15 @@
               "manifests": {
                 "public": "7040499684526841848"
               }
+            },
+            "5975980": {
+              "dlcappid": 5975980,
+              "manifests": {}
             }
           }
         }
       },
-      "observed_at": "2026-12-25T23:37:36.475Z",
+      "observed_at": "2026-12-26T09:53:42.504Z",
       "tracked": true
     },
     "steam_store": {
@@ -2042,5 +2074,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-25T23:37:36.475Z"
+  "updated_at": "2026-12-26T09:53:42.504Z"
 }

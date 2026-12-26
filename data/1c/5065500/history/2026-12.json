@@ -1259,11 +1259,69 @@
       ],
       "kind": "change",
       "source": "steam_pics"
+    },
+    {
+      "at": "2026-12-26T09:53:42.504Z",
+      "change_number": 42696761,
+      "changes": [
+        {
+          "after": {
+            "buildid": "27687040",
+            "description": "unstable beta branch",
+            "timebuildupdated": 1798278450,
+            "timeupdated": 1798278484
+          },
+          "op": "add",
+          "path": "/depots/branches/beta-branch"
+        },
+        {
+          "after": "27687040",
+          "before": "27621881",
+          "op": "replace",
+          "path": "/depots/branches/develop/buildid"
+        },
+        {
+          "after": 1798278450,
+          "before": 1798020159,
+          "op": "replace",
+          "path": "/depots/branches/develop/timebuildupdated"
+        },
+        {
+          "after": 1798278477,
+          "before": 1798020200,
+          "op": "replace",
+          "path": "/depots/branches/develop/timeupdated"
+        },
+        {
+          "after": "3249028832347505995",
+          "op": "add",
+          "path": "/depots/depots/5065502/manifests/beta-branch"
+        },
+        {
+          "after": "3249028832347505995",
+          "before": "1684574016645771041",
+          "op": "replace",
+          "path": "/depots/depots/5065502/manifests/develop"
+        },
+        {
+          "after": "4794970414449625558",
+          "op": "add",
+          "path": "/depots/depots/5065503/manifests/beta-branch"
+        },
+        {
+          "after": "4794970414449625558",
+          "before": "4322740070899644679",
+          "op": "replace",
+          "path": "/depots/depots/5065503/manifests/develop"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
     }
   ],
   "latest": {
     "steam_pics": {
-      "change_number": 42590326,
+      "change_number": 42696761,
       "data": {
         "appinfo": {
           "common": {
@@ -1471,11 +1529,17 @@
         },
         "depots": {
           "branches": {
+            "beta-branch": {
+              "buildid": "27687040",
+              "description": "unstable beta branch",
+              "timebuildupdated": 1798278450,
+              "timeupdated": 1798278484
+            },
             "develop": {
-              "buildid": "27621881",
+              "buildid": "27687040",
               "description": "Private testing branch",
-              "timebuildupdated": 1798020159,
-              "timeupdated": 1798020200
+              "timebuildupdated": 1798278450,
+              "timeupdated": 1798278477
             },
             "public": {
               "buildid": "27531715",
@@ -1490,7 +1554,8 @@
                 "oslist": "windows"
               },
               "manifests": {
-                "develop": "1684574016645771041",
+                "beta-branch": "3249028832347505995",
+                "develop": "3249028832347505995",
                 "public": "1580382284663278222"
               }
             },
@@ -1500,14 +1565,15 @@
                 "oslist": "linux"
               },
               "manifests": {
-                "develop": "4322740070899644679",
+                "beta-branch": "4794970414449625558",
+                "develop": "4794970414449625558",
                 "public": "871860084209876618"
               }
             }
           }
         }
       },
-      "observed_at": "2026-12-23T10:08:55.853Z",
+      "observed_at": "2026-12-26T09:53:42.504Z",
       "tracked": true
     },
     "steam_store": {
@@ -1678,5 +1744,5 @@
   },
   "month": "2026-12",
   "schema": 1,
-  "updated_at": "2026-12-23T10:08:55.853Z"
+  "updated_at": "2026-12-26T09:53:42.504Z"
 }
