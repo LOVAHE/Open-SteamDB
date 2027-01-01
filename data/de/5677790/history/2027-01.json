@@ -1,0 +1,772 @@
+{
+  "appid": 5677790,
+  "base": {},
+  "events": [
+    {
+      "at": "2027-01-01T05:38:14.798Z",
+      "change_number": 42937312,
+      "changes": [
+        {
+          "after": {
+            "appinfo": {
+              "common": {
+                "aicontenttype": "1",
+                "associations": {
+                  "0": {
+                    "name": "Out of Memory Studios",
+                    "type": "developer"
+                  },
+                  "1": {
+                    "name": "Out of Memory Studios",
+                    "type": "publisher"
+                  }
+                },
+                "category": {
+                  "category_2": "1"
+                },
+                "clienticon": "fed62678cc4cceb8d481e76cda33be22c98c0681",
+                "exfgls": "6",
+                "gameid": "5677790",
+                "genres": {
+                  "0": "23",
+                  "1": "3",
+                  "2": "2"
+                },
+                "header_image": {
+                  "english": "d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg"
+                },
+                "icon": "5d5bb958a945ef231099c9917c04921d93e3442d",
+                "library_assets": {
+                  "library_capsule": "en",
+                  "library_header": "en",
+                  "library_hero": "en",
+                  "library_hero_blur": "en",
+                  "library_logo": "en",
+                  "logo_position": {
+                    "height_pct": "100",
+                    "pinned_position": "BottomLeft",
+                    "width_pct": "43.837209302325576"
+                  }
+                },
+                "library_assets_full": {
+                  "library_capsule": {
+                    "image": {
+                      "english": "f9bd1b643f485e5bfd67957f8c285a90e8c503ef/library_capsule.jpg"
+                    },
+                    "image2x": {
+                      "english": "f9bd1b643f485e5bfd67957f8c285a90e8c503ef/library_capsule_2x.jpg"
+                    }
+                  },
+                  "library_header": {
+                    "image": {
+                      "english": "d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/library_header.jpg"
+                    },
+                    "image2x": {
+                      "english": "d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/library_header_2x.jpg"
+                    }
+                  },
+                  "library_hero": {
+                    "image": {
+                      "english": "aa10fd83c3f8f9b94c2df43c03f6ac0ecfd067b3/library_hero.jpg"
+                    },
+                    "image2x": {
+                      "english": "aa10fd83c3f8f9b94c2df43c03f6ac0ecfd067b3/library_hero_2x.jpg"
+                    }
+                  },
+                  "library_hero_blur": {
+                    "image": {
+                      "english": "aa10fd83c3f8f9b94c2df43c03f6ac0ecfd067b3/library_hero_blur.jpg"
+                    }
+                  },
+                  "library_logo": {
+                    "image": {
+                      "english": "5017a9f9842d172052e14835e902c5e3578c2b80/logo.png"
+                    },
+                    "image2x": {
+                      "english": "5017a9f9842d172052e14835e902c5e3578c2b80/logo_2x.png"
+                    },
+                    "logo_position": {
+                      "height_pct": "100",
+                      "pinned_position": "BottomLeft",
+                      "width_pct": "43.837209302325576"
+                    }
+                  }
+                },
+                "name": "天堂之路 Demo",
+                "osarch": "",
+                "oscpu": "",
+                "osextended": "",
+                "oslist": "windows",
+                "parent": "2628220",
+                "primary_genre": "0",
+                "releasestate": "prerelease",
+                "small_capsule": {
+                  "english": "2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg"
+                },
+                "store_asset_mtime": "1795317638",
+                "supported_languages": {
+                  "schinese": {
+                    "full_audio": "true",
+                    "subtitles": "true",
+                    "supported": "true"
+                  }
+                },
+                "type": "Demo"
+              },
+              "public_only": "1"
+            }
+          },
+          "before": null,
+          "op": "replace",
+          "path": "/"
+        }
+      ],
+      "kind": "initial",
+      "source": "steam_pics"
+    },
+    {
+      "at": "2027-01-01T06:19:14.871Z",
+      "change_number": 42938051,
+      "changes": [],
+      "kind": "changelist",
+      "source": "steam_pics"
+    },
+    {
+      "at": "2027-01-01T07:06:14.392Z",
+      "change_number": 42938815,
+      "changes": [],
+      "kind": "changelist",
+      "source": "steam_pics"
+    },
+    {
+      "at": "2027-01-01T07:07:14.892Z",
+      "change_number": 42938817,
+      "changes": [
+        {
+          "after": "released",
+          "before": "prerelease",
+          "op": "replace",
+          "path": "/appinfo/common/releasestate"
+        },
+        {
+          "after": "1798704000",
+          "op": "add",
+          "path": "/appinfo/common/steam_release_date"
+        },
+        {
+          "after": {
+            "installdir": "天堂之路 Demo",
+            "launch": {
+              "0": {
+                "executable": "POH_Demo.exe"
+              }
+            }
+          },
+          "op": "add",
+          "path": "/appinfo/config"
+        },
+        {
+          "after": {
+            "developer": "Out of Memory Studios",
+            "publisher": "Out of Memory Studios"
+          },
+          "op": "add",
+          "path": "/appinfo/extended"
+        },
+        {
+          "before": "1",
+          "op": "remove",
+          "path": "/appinfo/public_only"
+        },
+        {
+          "after": {
+            "baselanguages": "schinese",
+            "branches": {
+              "public": {
+                "buildid": "27828714",
+                "timebuildupdated": 1798787146,
+                "timeupdated": 1798787154
+              }
+            },
+            "depots": {
+              "5677791": {
+                "manifests": {
+                  "public": "983579915421312601"
+                },
+                "sizes": {
+                  "public": {
+                    "download": "92453616",
+                    "size": "204096999"
+                  }
+                }
+              }
+            },
+            "nocommonredists": "1"
+          },
+          "op": "add",
+          "path": "/depots"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
+    },
+    {
+      "at": "2027-01-01T07:18:20.573Z",
+      "change_number": null,
+      "changes": [
+        {
+          "after": {
+            "asset_urls": [
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_184x69.jpg?t=1798787175",
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg?t=1798787175",
+              "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798787175",
+              "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798787175"
+            ],
+            "categories": [
+              {
+                "id": "2",
+                "name_en": "Single-player",
+                "name_zh": ""
+              },
+              {
+                "id": "10",
+                "name_en": "Game demo",
+                "name_zh": ""
+              }
+            ],
+            "genres": [
+              {
+                "id": "23",
+                "name_en": "Indie",
+                "name_zh": ""
+              },
+              {
+                "id": "3",
+                "name_en": "RPG",
+                "name_zh": ""
+              },
+              {
+                "id": "2",
+                "name_en": "Strategy",
+                "name_zh": ""
+              }
+            ],
+            "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798787175",
+            "is_free": true,
+            "names": {
+              "en": "天堂之路 Demo",
+              "zh": ""
+            },
+            "steam_stage": "demo",
+            "steam_url": "https://store.steampowered.com/app/5677790/"
+          },
+          "before": null,
+          "op": "replace",
+          "path": "/"
+        }
+      ],
+      "kind": "initial",
+      "source": "steam_store"
+    },
+    {
+      "at": "2027-01-01T11:34:15.077Z",
+      "change_number": 42944186,
+      "changes": [
+        {
+          "after": "windows,macos",
+          "before": "windows",
+          "op": "replace",
+          "path": "/appinfo/common/oslist"
+        },
+        {
+          "after": {
+            "oslist": "windows"
+          },
+          "op": "add",
+          "path": "/appinfo/config/launch/0/config"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "macos"
+            },
+            "executable": "Pixel Floating Text.app/Contents/MacOS/Pixel Floating Text"
+          },
+          "op": "add",
+          "path": "/appinfo/config/launch/1"
+        },
+        {
+          "after": {
+            "oslist": "windows"
+          },
+          "op": "add",
+          "path": "/depots/depots/5677791/config"
+        },
+        {
+          "after": {
+            "config": {
+              "oslist": "macos"
+            },
+            "manifests": {}
+          },
+          "op": "add",
+          "path": "/depots/depots/5677792"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
+    },
+    {
+      "at": "2027-01-01T11:52:14.706Z",
+      "change_number": 42944671,
+      "changes": [
+        {
+          "after": "27832220",
+          "before": "27828714",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798804276,
+          "before": 1798787146,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798804276,
+          "before": 1798787154,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "6845457520217966571",
+          "op": "add",
+          "path": "/depots/depots/5677792/manifests/public"
+        },
+        {
+          "after": {
+            "public": {
+              "download": "111781168",
+              "size": "265961056"
+            }
+          },
+          "op": "add",
+          "path": "/depots/depots/5677792/sizes"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
+    },
+    {
+      "at": "2027-01-01T11:54:14.708Z",
+      "change_number": 42944724,
+      "changes": [
+        {
+          "after": "1798787174",
+          "before": "1798704000",
+          "op": "replace",
+          "path": "/appinfo/common/steam_release_date"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
+    },
+    {
+      "at": "2027-01-01T11:54:16.856Z",
+      "change_number": null,
+      "changes": [
+        {
+          "after": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_184x69.jpg?t=1798787175",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_184x69.jpg?t=1798804390",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg?t=1798787175",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg?t=1798804390",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798787175",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798804390",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798787175",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798804390"
+          ],
+          "before": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_184x69.jpg?t=1798787175",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg?t=1798787175",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798787175",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798787175"
+          ],
+          "op": "replace",
+          "path": "/asset_urls"
+        },
+        {
+          "after": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798804390",
+          "before": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798787175",
+          "op": "replace",
+          "path": "/header_url"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_store"
+    },
+    {
+      "at": "2027-01-01T13:14:14.809Z",
+      "change_number": 42946836,
+      "changes": [
+        {
+          "after": "27833468",
+          "before": "27832220",
+          "op": "replace",
+          "path": "/depots/branches/public/buildid"
+        },
+        {
+          "after": 1798809244,
+          "before": 1798804276,
+          "op": "replace",
+          "path": "/depots/branches/public/timebuildupdated"
+        },
+        {
+          "after": 1798809244,
+          "before": 1798804276,
+          "op": "replace",
+          "path": "/depots/branches/public/timeupdated"
+        },
+        {
+          "after": "1107165055670145377",
+          "before": "6845457520217966571",
+          "op": "replace",
+          "path": "/depots/depots/5677792/manifests/public"
+        },
+        {
+          "after": "111778992",
+          "before": "111781168",
+          "op": "replace",
+          "path": "/depots/depots/5677792/sizes/public/download"
+        },
+        {
+          "after": "265963120",
+          "before": "265961056",
+          "op": "replace",
+          "path": "/depots/depots/5677792/sizes/public/size"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
+    },
+    {
+      "at": "2027-01-01T13:20:14.814Z",
+      "change_number": 42946980,
+      "changes": [
+        {
+          "after": "c62404cde9aa9effb9ab019fa4f9784f4f9290af/header.jpg",
+          "before": "d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg",
+          "op": "replace",
+          "path": "/appinfo/common/header_image/english"
+        },
+        {
+          "after": "c62404cde9aa9effb9ab019fa4f9784f4f9290af/library_header.jpg",
+          "before": "d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/library_header.jpg",
+          "op": "replace",
+          "path": "/appinfo/common/library_assets_full/library_header/image/english"
+        },
+        {
+          "after": "c62404cde9aa9effb9ab019fa4f9784f4f9290af/library_header_2x.jpg",
+          "before": "d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/library_header_2x.jpg",
+          "op": "replace",
+          "path": "/appinfo/common/library_assets_full/library_header/image2x/english"
+        },
+        {
+          "after": "4937a55acef47d145e1552891e4448b06a84537e/capsule_231x87.jpg",
+          "before": "2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg",
+          "op": "replace",
+          "path": "/appinfo/common/small_capsule/english"
+        },
+        {
+          "after": "1798809312",
+          "before": "1795317638",
+          "op": "replace",
+          "path": "/appinfo/common/store_asset_mtime"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_pics"
+    },
+    {
+      "at": "2027-01-01T13:20:19.510Z",
+      "change_number": null,
+      "changes": [
+        {
+          "after": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_184x69.jpg?t=1798787175",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_184x69.jpg?t=1798804390",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg?t=1798787175",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg?t=1798804390",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/4937a55acef47d145e1552891e4448b06a84537e/capsule_184x69.jpg?t=1798809560",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/4937a55acef47d145e1552891e4448b06a84537e/capsule_231x87.jpg?t=1798809560",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/c62404cde9aa9effb9ab019fa4f9784f4f9290af/header.jpg?t=1798809560",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798787175",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798804390",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798787175",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798804390",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798809560"
+          ],
+          "before": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_184x69.jpg?t=1798787175",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_184x69.jpg?t=1798804390",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg?t=1798787175",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg?t=1798804390",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798787175",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798804390",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798787175",
+            "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798804390"
+          ],
+          "op": "replace",
+          "path": "/asset_urls"
+        },
+        {
+          "after": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/c62404cde9aa9effb9ab019fa4f9784f4f9290af/header.jpg?t=1798809560",
+          "before": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798804390",
+          "op": "replace",
+          "path": "/header_url"
+        }
+      ],
+      "kind": "change",
+      "source": "steam_store"
+    }
+  ],
+  "latest": {
+    "steam_pics": {
+      "change_number": 42946980,
+      "data": {
+        "appinfo": {
+          "common": {
+            "aicontenttype": "1",
+            "associations": {
+              "0": {
+                "name": "Out of Memory Studios",
+                "type": "developer"
+              },
+              "1": {
+                "name": "Out of Memory Studios",
+                "type": "publisher"
+              }
+            },
+            "category": {
+              "category_2": "1"
+            },
+            "clienticon": "fed62678cc4cceb8d481e76cda33be22c98c0681",
+            "exfgls": "6",
+            "gameid": "5677790",
+            "genres": {
+              "0": "23",
+              "1": "3",
+              "2": "2"
+            },
+            "header_image": {
+              "english": "c62404cde9aa9effb9ab019fa4f9784f4f9290af/header.jpg"
+            },
+            "icon": "5d5bb958a945ef231099c9917c04921d93e3442d",
+            "library_assets": {
+              "library_capsule": "en",
+              "library_header": "en",
+              "library_hero": "en",
+              "library_hero_blur": "en",
+              "library_logo": "en",
+              "logo_position": {
+                "height_pct": "100",
+                "pinned_position": "BottomLeft",
+                "width_pct": "43.837209302325576"
+              }
+            },
+            "library_assets_full": {
+              "library_capsule": {
+                "image": {
+                  "english": "f9bd1b643f485e5bfd67957f8c285a90e8c503ef/library_capsule.jpg"
+                },
+                "image2x": {
+                  "english": "f9bd1b643f485e5bfd67957f8c285a90e8c503ef/library_capsule_2x.jpg"
+                }
+              },
+              "library_header": {
+                "image": {
+                  "english": "c62404cde9aa9effb9ab019fa4f9784f4f9290af/library_header.jpg"
+                },
+                "image2x": {
+                  "english": "c62404cde9aa9effb9ab019fa4f9784f4f9290af/library_header_2x.jpg"
+                }
+              },
+              "library_hero": {
+                "image": {
+                  "english": "aa10fd83c3f8f9b94c2df43c03f6ac0ecfd067b3/library_hero.jpg"
+                },
+                "image2x": {
+                  "english": "aa10fd83c3f8f9b94c2df43c03f6ac0ecfd067b3/library_hero_2x.jpg"
+                }
+              },
+              "library_hero_blur": {
+                "image": {
+                  "english": "aa10fd83c3f8f9b94c2df43c03f6ac0ecfd067b3/library_hero_blur.jpg"
+                }
+              },
+              "library_logo": {
+                "image": {
+                  "english": "5017a9f9842d172052e14835e902c5e3578c2b80/logo.png"
+                },
+                "image2x": {
+                  "english": "5017a9f9842d172052e14835e902c5e3578c2b80/logo_2x.png"
+                },
+                "logo_position": {
+                  "height_pct": "100",
+                  "pinned_position": "BottomLeft",
+                  "width_pct": "43.837209302325576"
+                }
+              }
+            },
+            "name": "天堂之路 Demo",
+            "osarch": "",
+            "oscpu": "",
+            "osextended": "",
+            "oslist": "windows,macos",
+            "parent": "2628220",
+            "primary_genre": "0",
+            "releasestate": "released",
+            "small_capsule": {
+              "english": "4937a55acef47d145e1552891e4448b06a84537e/capsule_231x87.jpg"
+            },
+            "steam_release_date": "1798787174",
+            "store_asset_mtime": "1798809312",
+            "supported_languages": {
+              "schinese": {
+                "full_audio": "true",
+                "subtitles": "true",
+                "supported": "true"
+              }
+            },
+            "type": "Demo"
+          },
+          "config": {
+            "installdir": "天堂之路 Demo",
+            "launch": {
+              "0": {
+                "config": {
+                  "oslist": "windows"
+                },
+                "executable": "POH_Demo.exe"
+              },
+              "1": {
+                "config": {
+                  "oslist": "macos"
+                },
+                "executable": "Pixel Floating Text.app/Contents/MacOS/Pixel Floating Text"
+              }
+            }
+          },
+          "extended": {
+            "developer": "Out of Memory Studios",
+            "publisher": "Out of Memory Studios"
+          }
+        },
+        "depots": {
+          "baselanguages": "schinese",
+          "branches": {
+            "public": {
+              "buildid": "27833468",
+              "timebuildupdated": 1798809244,
+              "timeupdated": 1798809244
+            }
+          },
+          "depots": {
+            "5677791": {
+              "config": {
+                "oslist": "windows"
+              },
+              "manifests": {
+                "public": "983579915421312601"
+              },
+              "sizes": {
+                "public": {
+                  "download": "92453616",
+                  "size": "204096999"
+                }
+              }
+            },
+            "5677792": {
+              "config": {
+                "oslist": "macos"
+              },
+              "manifests": {
+                "public": "1107165055670145377"
+              },
+              "sizes": {
+                "public": {
+                  "download": "111778992",
+                  "size": "265963120"
+                }
+              }
+            }
+          },
+          "nocommonredists": "1"
+        }
+      },
+      "observed_at": "2027-01-01T13:20:14.814Z",
+      "tracked": true
+    },
+    "steam_store": {
+      "change_number": null,
+      "data": {
+        "asset_urls": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_184x69.jpg?t=1798787175",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_184x69.jpg?t=1798804390",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg?t=1798787175",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/2bb35cc651dbda3065c3df1fe335452338ff58ba/capsule_231x87.jpg?t=1798804390",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/4937a55acef47d145e1552891e4448b06a84537e/capsule_184x69.jpg?t=1798809560",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/4937a55acef47d145e1552891e4448b06a84537e/capsule_231x87.jpg?t=1798809560",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/c62404cde9aa9effb9ab019fa4f9784f4f9290af/header.jpg?t=1798809560",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798787175",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/d20d897c37cdb1e77dedb29cbbbd789e7c9da09b/header.jpg?t=1798804390",
+          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798787175",
+          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798804390",
+          "https://store.akamai.steamstatic.com/images/storepagebackground/app/5677790?t=1798809560"
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "name_en": "Single-player",
+            "name_zh": ""
+          },
+          {
+            "id": "10",
+            "name_en": "Game demo",
+            "name_zh": ""
+          }
+        ],
+        "genres": [
+          {
+            "id": "23",
+            "name_en": "Indie",
+            "name_zh": ""
+          },
+          {
+            "id": "3",
+            "name_en": "RPG",
+            "name_zh": ""
+          },
+          {
+            "id": "2",
+            "name_en": "Strategy",
+            "name_zh": ""
+          }
+        ],
+        "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677790/c62404cde9aa9effb9ab019fa4f9784f4f9290af/header.jpg?t=1798809560",
+        "is_free": true,
+        "names": {
+          "en": "天堂之路 Demo",
+          "zh": ""
+        },
+        "steam_stage": "demo",
+        "steam_url": "https://store.steampowered.com/app/5677790/"
+      },
+      "observed_at": "2027-01-01T13:20:19.510Z",
+      "tracked": true
+    }
+  },
+  "month": "2027-01",
+  "schema": 2,
+  "updated_at": "2027-01-01T13:20:19.510Z"
+}
