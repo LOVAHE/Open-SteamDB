@@ -1,0 +1,169 @@
+name: Collect player history
+on:
+  workflow_dispatch:
+permissions:
+  id-token: write
+concurrency:
+  group: player-history
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1]
+    steps:
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Save player history
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          node --input-type=module <<'PLAYER_HISTORY'
+          import { setTimeout as delay } from 'node:timers/promises';
+
+          const API = 'https://steam.catjuly.dev/v1/internal';
+          const CHARTS = 'https://steamcharts.com/app/';
+          const AGENT = 'Open-SteamDB/1.0 (+https://steam.s-db.org)';
+          const MAX_BODY = 2 * 1024 * 1024;
+          const TIME_UP = Symbol('time up');
+
+          // A token lasts a few minutes, a run lasts hours.
+          function identity(url, secret, { fetcher = fetch, clock = Date.now } = {}) {
+            let token, renewAt = 0;
+            return async () => {
+              if (clock() < renewAt) return token;
+              const response = await fetcher(`${url}&audience=${encodeURIComponent(API)}`, {
+                headers: { Authorization: `Bearer ${secret}` }, redirect: 'error', signal: AbortSignal.timeout(10000) });
+              if (!response.ok) throw new Error('No identity token.');
+              token = (await response.json()).value;
+              renewAt = clock() + 240000;
+              return token;
+            };
+          }
+
+          function monthsTable(html) {
+            return html.match(/<table\b[^>]*>.*?<\/table>/gis)?.find(table => {
+              const heads = [...table.matchAll(/<th\b[^>]*>(.*?)<\/th>/gis)]
+                .map(([, head]) => head.replace(/<[^>]*>/g, '').replace(/&nbsp;|&#160;/gi, ' ').trim().replace(/\s+/g, ' '));
+              return heads[0] === 'Month' && heads[1] === 'Avg. Players' && heads[4] === 'Peak Players';
+            });
+          }
+
+          function isList(text) {
+            try { return Array.isArray(JSON.parse(text)); } catch { return false; }
+          }
+
+          function retryAfter(response, now) {
+            const value = response?.headers.get('Retry-After');
+            if (!value) return 0;
+            return /^\d+$/.test(value) ? Number(value) * 1000 : Math.max(0, Date.parse(value) - now) || 0;
+          }
+
+          async function collectPlayerHistory({ part, parts = 2, getToken, deadline, fetcher = fetch, clock = Date.now,
+            sleep = delay, random = Math.random, log = console.log }) {
+            const counts = { saved: 0, unknown: 0, failed: 0 }, answers = {};
+            let slow = 1, good = 0, notBefore = 0, rejected = 0;
+
+            async function api(path, body) {
+              for (let attempt = 0; ; attempt++) {
+                let status = 0;
+                try {
+                  const token = await getToken();
+                  const response = await fetcher(API + path, { method: body ? 'POST' : 'GET', body, redirect: 'error', signal: AbortSignal.timeout(30000),
+                    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', 'User-Agent': AGENT } });
+                  status = response.status;
+                  const answer = await response.json();
+                  if (status === 200) return answer;
+                } catch {}
+                if (body && [400, 404, 409, 413].includes(status)) return null;
+                if ([400, 401, 403, 404].includes(status) || attempt === 10) throw new Error(`API: ${status || 'no answer'}.`);
+                await sleep(Math.min(15000, 1000 * 2 ** attempt));
+              }
+            }
+
+            function setPace(next, reason) {
+              if (next !== slow || next > 1) log(`${reason}, now ${next * 1.5} to ${next * 3} seconds between requests.`);
+              slow = next;
+              good = 0;
+            }
+
+            async function ask(url) {
+              const wait = Math.max(slow * (1500 + Math.round(random() * 1500)), notBefore - clock());
+              if (clock() + wait >= deadline) throw TIME_UP;
+              await sleep(wait);
+              let response, text;
+              try {
+                response = await fetcher(url, { headers: { 'User-Agent': AGENT }, redirect: 'manual', signal: AbortSignal.timeout(30000) });
+                text = await response.text();
+              } catch {}
+              const status = text === undefined ? 0 : response.status, name = status || 'no answer';
+              answers[name] = (answers[name] ?? 0) + 1;
+              if (!status || [403, 408, 429].includes(status) || status > 500) {
+                notBefore = clock() + retryAfter(response, clock());
+                setPace(Math.min(20, slow * 2), `SteamCharts: ${name}`);
+              } else if (++good === 20) setPace(Math.max(1, slow / 2), '20 good answers');
+              return { status, text };
+            }
+
+            async function save(appid, page, chart) {
+              const body = JSON.stringify({ appid, fetched_at: new Date(clock()).toISOString(), page, chart });
+              if (Buffer.byteLength(body) <= MAX_BODY && (await api('/player-history', body))?.ok === true) counts[page === null ? 'unknown' : 'saved']++;
+              else {
+                counts.failed++;
+                if (++rejected === 20) throw new Error('API: rejected 20 games.');
+              }
+            }
+
+            const { pending } = await api(`/player-history?part=${part}&parts=${parts}`) ?? {};
+            if (!Array.isArray(pending) || !pending.every(id => Number.isSafeInteger(id) && id > 0)) throw new Error('API: no list of games.');
+            log(`Part ${part + 1} of ${parts}: ${pending.length} games.`);
+            const queue = pending.map(id => ({ id, failures: 0 })), again = [];
+
+            async function collect(game) {
+              const page = await ask(CHARTS + game.id);
+              // Games it does not know get 404 or 500, but a 500 can also be a real error.
+              if (page.status === 500 && !game.asked) {
+                again.push({ ...game, asked: true, at: clock() + 300000 });
+                return;
+              }
+              if (page.status === 404 || page.status === 500) return save(game.id, null, null);
+              const table = page.status === 200 && monthsTable(page.text);
+              const chart = table && await ask(`${CHARTS}${game.id}/chart-data.json`);
+              if (chart && chart.status === 200 && isList(chart.text)) return save(game.id, table, chart.text);
+              good = 0;
+              if (++game.failures < 3) queue.push(game);
+              else counts.failed++;
+            }
+
+            try {
+              while (queue.length || again.length) {
+                if (!queue.length) {
+                  const wait = again[0].at - clock();
+                  if (clock() + wait >= deadline) throw TIME_UP;
+                  if (wait > 0) await sleep(wait);
+                }
+                await collect(again[0]?.at <= clock() ? again.shift() : queue.shift());
+              }
+            } catch (error) {
+              if (error !== TIME_UP) throw error;
+              log('Time is up.');
+            } finally {
+              const left = pending.length - counts.saved - counts.unknown - counts.failed;
+              log(`Saved ${counts.saved}, not on SteamCharts ${counts.unknown}, failed ${counts.failed}, left ${left}.`);
+              log(`Answers: ${Object.entries(answers).map(([name, count]) => `${count} x ${name}`).join(', ') || 'none'}.`);
+            }
+            return counts;
+          }
+
+          const { PART, ACTIONS_ID_TOKEN_REQUEST_URL: url, ACTIONS_ID_TOKEN_REQUEST_TOKEN: secret } = process.env;
+          try {
+            await collectPlayerHistory({ part: Number(PART), getToken: identity(url, secret), deadline: Date.now() + 285 * 60000 });
+          } catch (error) {
+            console.error(error.message);
+            process.exitCode = 1;
+          }
+          PLAYER_HISTORY
